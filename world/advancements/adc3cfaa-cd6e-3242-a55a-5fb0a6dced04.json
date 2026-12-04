@@ -18,8 +18,10 @@
       "infernal_holt": "2026-11-24 21:52:09 +0700",
       "cold_boreal_taiga": "2026-11-22 19:02:02 +0700",
       "boreal_taiga": "2026-11-24 18:07:25 +0700",
+      "saguaro_desert": "2026-12-04 17:45:49 +0700",
       "willow_forest": "2026-11-23 21:05:14 +0700",
       "cold_river": "2026-11-24 00:48:57 +0700",
+      "rocky_reef": "2026-12-04 17:45:09 +0700",
       "redstone_caves": "2026-12-03 20:37:35 +0700",
       "pine_slopes": "2026-11-24 18:48:40 +0700",
       "poppy_fields": "2026-11-24 17:45:53 +0700",
@@ -56,8 +58,10 @@
       "old_growth_boreal_taiga": "2026-11-24 18:07:28 +0700",
       "cold_boreal_taiga": "2026-11-22 19:02:02 +0700",
       "boreal_taiga": "2026-11-24 18:07:25 +0700",
+      "saguaro_desert": "2026-12-04 17:45:49 +0700",
       "willow_forest": "2026-11-23 21:05:14 +0700",
       "cold_river": "2026-11-24 00:48:57 +0700",
+      "rocky_reef": "2026-12-04 17:45:09 +0700",
       "pine_slopes": "2026-11-24 18:48:40 +0700",
       "poppy_fields": "2026-11-24 17:45:53 +0700",
       "grassy_beach": "2026-11-23 21:06:25 +0700",
@@ -100,6 +104,7 @@
       "minecraft:frozen_river": "2026-11-22 18:33:06 +0700",
       "minecraft:deep_frozen_ocean": "2026-11-24 17:51:27 +0700",
       "minecraft:ocean": "2026-11-24 23:49:59 +0700",
+      "minecraft:jungle": "2026-12-04 17:57:44 +0700",
       "minecraft:sunflower_plains": "2026-11-24 02:19:31 +0700",
       "minecraft:cherry_grove": "2026-11-24 23:49:43 +0700",
       "minecraft:birch_forest": "2026-11-24 18:09:50 +0700",
@@ -10741,15 +10746,39 @@
     },
     "done": true
   },
-  "tensura:recipes/food/cooked_knight_spider_leg_from_campfire_cooking": {
+  "minecraft:recipes/food/cooked_chicken_from_smoking": {
     "criteria": {
-      "has_knight_spider_leg": "2026-12-03 21:57:07 +0700"
+      "has_chicken": "2026-12-03 21:09:21 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/weathered_cut_copper_slab_from_weathered_cut_copper_stonecutting": {
+  "twilightforest:recipes/drying/chicken_jerky": {
     "criteria": {
-      "has_weathered_cut_copper": "2026-12-03 21:43:10 +0700"
+      "has_meat": "2026-12-03 21:09:21 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken": {
+    "criteria": {
+      "has_chicken": "2026-12-03 21:09:21 +0700"
+    },
+    "done": true
+  },
+  "dungeons_arise:find_illager_campsite": {
+    "criteria": {
+      "location0": "2026-12-03 21:11:02 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/emerald_block": {
+    "criteria": {
+      "has_emerald": "2026-12-03 21:11:18 +0700"
+    },
+    "done": true
+  },
+  "illagerinvasion:recipes/misc/platinum_sheet": {
+    "criteria": {
+      "has_platinum_chunk": "2026-12-03 21:11:18 +0700"
     },
     "done": true
   },
@@ -10765,81 +10794,27 @@
     },
     "done": true
   },
-  "minecraft:recipes/food/cooked_chicken_from_smoking": {
-    "criteria": {
-      "has_chicken": "2026-12-03 21:09:21 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_knight_spider_leg_from_smelting": {
-    "criteria": {
-      "has_knight_spider_leg": "2026-12-03 21:57:07 +0700"
-    },
-    "done": true
-  },
-  "cataclysm:find_frosted_prison": {
-    "criteria": {
-      "prison": "2026-12-03 21:19:21 +0700"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/food/sweet_berry_cookie": {
-    "criteria": {
-      "has_sweet_berries": "2026-12-03 21:18:37 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/emerald_block": {
-    "criteria": {
-      "has_emerald": "2026-12-03 21:11:18 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/prismarine_bricks": {
-    "criteria": {
-      "has_prismarine_shard": "2026-12-03 22:00:20 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/paper": {
-    "criteria": {
-      "has_reeds": "2026-12-03 21:56:51 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/weathered_cut_copper_slab": {
-    "criteria": {
-      "has_weathered_cut_copper": "2026-12-03 21:43:10 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/sugar_from_sugar_cane": {
-    "criteria": {
-      "has_sugar_cane": "2026-12-03 21:56:51 +0700"
-    },
-    "done": true
-  },
-  "dungeons_arise:find_illager_campsite": {
-    "criteria": {
-      "location0": "2026-12-03 21:11:02 +0700"
-    },
-    "done": true
-  },
-  "tensura:goodnight_spider": {
-    "criteria": {
-      "knight_spider_carapace": "2026-12-03 21:57:05 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/waxed_weathered_cut_copper_slab_from_honeycomb": {
-    "criteria": {
-      "has_weathered_cut_copper_slab": "2026-12-03 21:43:10 +0700"
-    },
-    "done": true
-  },
   "tensura:recipes/misc/slime_chunk_from_smoking": {
     "criteria": {
       "has_chilled_slime": "2026-12-03 21:11:55 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/chilled_slime_blockfrom_chilled_slime": {
+    "criteria": {
+      "has_chilled_slime": "2026-12-03 21:11:55 +0700"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/mossy_waystone_from_vines": {
+    "criteria": {
+      "has_waystone": "2026-12-03 21:14:53 +0700"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/mossy_waystone_from_moss_blocks": {
+    "criteria": {
+      "has_waystone": "2026-12-03 21:14:53 +0700"
     },
     "done": true
   },
@@ -10855,39 +10830,33 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/weathered_chiseled_copper": {
-    "criteria": {
-      "has_weathered_cut_copper_slab": "2026-12-03 21:43:10 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/chilled_slime_blockfrom_chilled_slime": {
-    "criteria": {
-      "has_chilled_slime": "2026-12-03 21:11:55 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/weathered_cut_copper_stairs_from_weathered_cut_copper_stonecutting": {
-    "criteria": {
-      "has_weathered_cut_copper": "2026-12-03 21:43:10 +0700"
-    },
-    "done": true
-  },
   "iceandfire:recipes/building_blocks/sea_serpent_scales_green_to_sea_serpent_scale_block_green": {
     "criteria": {
       "has_sea_serpent_scales_green": "2026-12-03 21:15:18 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/waxed_weathered_cut_copper_from_honeycomb": {
+  "iceandfire:recipes/combat/tide_green_leggings": {
     "criteria": {
-      "has_weathered_cut_copper": "2026-12-03 21:43:10 +0700"
+      "has_item": "2026-12-03 21:15:18 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/prismarine": {
+  "iceandfire:recipes/combat/tide_green_helmet": {
     "criteria": {
-      "has_prismarine_shard": "2026-12-03 22:00:20 +0700"
+      "has_item": "2026-12-03 21:15:18 +0700"
+    },
+    "done": true
+  },
+  "friendsandfoes:adventure/kill_barnacle": {
+    "criteria": {
+      "killed_barnacle": "2026-12-03 21:15:32 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/sweet_berry_cookie": {
+    "criteria": {
+      "has_sweet_berries": "2026-12-03 21:18:37 +0700"
     },
     "done": true
   },
@@ -10903,21 +10872,45 @@
     },
     "done": true
   },
-  "iceandfire:recipes/combat/tide_green_leggings": {
+  "cataclysm:find_frosted_prison": {
     "criteria": {
-      "has_item": "2026-12-03 21:15:18 +0700"
+      "prison": "2026-12-03 21:19:21 +0700"
     },
     "done": true
   },
-  "twilightforest:recipes/drying/fugu_jerky": {
+  "minecraft:recipes/building_blocks/weathered_cut_copper_slab_from_weathered_cut_copper_stonecutting": {
     "criteria": {
-      "has_meat": "2026-12-03 22:00:41 +0700"
+      "has_weathered_cut_copper": "2026-12-03 21:43:10 +0700"
     },
     "done": true
   },
-  "twilightforest:recipes/drying/chicken_jerky": {
+  "minecraft:recipes/building_blocks/weathered_cut_copper_slab": {
     "criteria": {
-      "has_meat": "2026-12-03 21:09:21 +0700"
+      "has_weathered_cut_copper": "2026-12-03 21:43:10 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_weathered_cut_copper_slab_from_honeycomb": {
+    "criteria": {
+      "has_weathered_cut_copper_slab": "2026-12-03 21:43:10 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/weathered_chiseled_copper": {
+    "criteria": {
+      "has_weathered_cut_copper_slab": "2026-12-03 21:43:10 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/weathered_cut_copper_stairs_from_weathered_cut_copper_stonecutting": {
+    "criteria": {
+      "has_weathered_cut_copper": "2026-12-03 21:43:10 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/waxed_weathered_cut_copper_from_honeycomb": {
+    "criteria": {
+      "has_weathered_cut_copper": "2026-12-03 21:43:10 +0700"
     },
     "done": true
   },
@@ -10933,33 +10926,33 @@
     },
     "done": true
   },
-  "minecraft:recipes/food/cooked_chicken": {
+  "minecraft:recipes/misc/paper": {
     "criteria": {
-      "has_chicken": "2026-12-03 21:09:21 +0700"
+      "has_reeds": "2026-12-03 21:56:51 +0700"
     },
     "done": true
   },
-  "waystones:recipes/decorations/mossy_waystone_from_vines": {
+  "minecraft:recipes/misc/sugar_from_sugar_cane": {
     "criteria": {
-      "has_waystone": "2026-12-03 21:14:53 +0700"
+      "has_sugar_cane": "2026-12-03 21:56:51 +0700"
     },
     "done": true
   },
-  "illagerinvasion:recipes/misc/platinum_sheet": {
+  "tensura:goodnight_spider": {
     "criteria": {
-      "has_platinum_chunk": "2026-12-03 21:11:18 +0700"
+      "knight_spider_carapace": "2026-12-03 21:57:05 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/dark_prismarine": {
+  "tensura:recipes/food/cooked_knight_spider_leg_from_campfire_cooking": {
     "criteria": {
-      "has_prismarine_shard": "2026-12-03 22:00:20 +0700"
+      "has_knight_spider_leg": "2026-12-03 21:57:07 +0700"
     },
     "done": true
   },
-  "waystones:recipes/decorations/mossy_waystone_from_moss_blocks": {
+  "minecraft:recipes/food/cooked_knight_spider_leg_from_smelting": {
     "criteria": {
-      "has_waystone": "2026-12-03 21:14:53 +0700"
+      "has_knight_spider_leg": "2026-12-03 21:57:07 +0700"
     },
     "done": true
   },
@@ -10969,15 +10962,93 @@
     },
     "done": true
   },
-  "friendsandfoes:adventure/kill_barnacle": {
+  "minecraft:recipes/building_blocks/prismarine_bricks": {
     "criteria": {
-      "killed_barnacle": "2026-12-03 21:15:32 +0700"
+      "has_prismarine_shard": "2026-12-03 22:00:20 +0700"
     },
     "done": true
   },
-  "iceandfire:recipes/combat/tide_green_helmet": {
+  "minecraft:recipes/building_blocks/prismarine": {
     "criteria": {
-      "has_item": "2026-12-03 21:15:18 +0700"
+      "has_prismarine_shard": "2026-12-03 22:00:20 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dark_prismarine": {
+    "criteria": {
+      "has_prismarine_shard": "2026-12-03 22:00:20 +0700"
+    },
+    "done": true
+  },
+  "twilightforest:recipes/drying/fugu_jerky": {
+    "criteria": {
+      "has_meat": "2026-12-03 22:00:41 +0700"
+    },
+    "done": true
+  },
+  "lootr:100loot": {
+    "criteria": {
+      "opened_100": "2026-12-04 17:45:03 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:iceandfire/kill_deathworm": {
+    "criteria": {
+      "killed_fire_dragon": "2026-12-04 17:54:55 +0700"
+    },
+    "done": true
+  },
+  "netherman:enter_maze": {
+    "criteria": {
+      "in_mansion": "2026-12-04 17:59:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dried_kelp_block": {
+    "criteria": {
+      "has_dried_kelp": "2026-12-04 18:02:06 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/kelp_roll": {
+    "criteria": {
+      "has_dried_kelp": "2026-12-04 18:02:06 +0700"
+    },
+    "done": true
+  },
+  "artifacts:chest_slayer": {
+    "criteria": {
+      "kill_mimic": "2026-12-04 18:03:03 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/basalt_warp_pad": {
+    "criteria": {
+      "has_smooth_basalt": "2026-12-04 18:04:38 +0700"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/calcite_pillar_trim": {
+    "criteria": {
+      "has_calcite_pillar_trim": "2026-12-04 18:04:40 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/calcite_warp_pad": {
+    "criteria": {
+      "has_calcite": "2026-12-04 18:04:40 +0700"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/calcite_corner_trim": {
+    "criteria": {
+      "has_calcite_corner_trim": "2026-12-04 18:04:40 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_sandstone": {
+    "criteria": {
+      "has_sandstone_slab": "2026-12-04 18:11:00 +0700"
     },
     "done": true
   },

@@ -1,19 +1,16 @@
 {
   "mxp": 0,
   "completed": [
-    "trbeyond:boss_charybdis",
     "trbeyond:daily_day_2_slime_1",
-    "trbeyond:boss_elemental_colossus",
     "trbeyond:boss_orc_disaster",
     "trbeyond:daily_day_1_cattledeer_1",
-    "trbeyond:weekly_day_1_arch_daemon_2",
-    "trbeyond:boss_rimuru_ogre_fight"
+    "trbeyond:weekly_day_1_arch_daemon_2"
   ],
   "repeatable_timers": {
     "trbeyond:boss_charybdis": 11613824,
     "trbeyond:boss_elemental_colossus": 11447372,
     "trbeyond:repeatable_material_beast_gnome_essence": 7524860,
-    "trbeyond:boss_orc_disaster": 11485512,
+    "trbeyond:boss_orc_disaster": 13504866,
     "trbeyond:boss_rimuru_ogre_fight": 11514415,
     "trbeyond:repeatable_material_feathered_serpent_essence": 7543348
   },
@@ -55,7 +52,7 @@
     {
       "questId": "trbeyond:daily_day_8_giant_cod_2",
       "progress": {
-        "kill_giant_cod_8_2": 4
+        "kill_giant_cod_8_2": 7
       }
     },
     {
@@ -64,9 +61,7 @@
     },
     {
       "questId": "trbeyond:boss_rimuru_ogre_fight",
-      "progress": {
-        "kill_rimuru_ogre_fight": 1
-      }
+      "progress": {}
     },
     {
       "questId": "trbeyond:rep_sub_slime_harvest_1",
@@ -152,9 +147,7 @@
     },
     {
       "questId": "trbeyond:boss_charybdis",
-      "progress": {
-        "kill_charybdis": 1
-      }
+      "progress": {}
     },
     {
       "questId": "trbeyond:repeatable_material_giant_bat_zane_blood",
@@ -162,14 +155,12 @@
     },
     {
       "questId": "trbeyond:boss_elemental_colossus",
-      "progress": {
-        "kill_elemental_colossus": 1
-      }
+      "progress": {}
     },
     {
       "questId": "trbeyond:daily_day_8_giant_salmon_3",
       "progress": {
-        "kill_giant_salmon_8_3": 3
+        "kill_giant_salmon_8_3": 7
       }
     },
     {
