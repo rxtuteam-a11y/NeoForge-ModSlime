@@ -13481,5 +13481,17 @@
     },
     "done": true
   },
+  "iceandfire:recipes/misc/ghost_chest": {
+    "criteria": {
+      "has_item": "2026-12-04 19:34:39 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/building_blocks/graveyard_soil": {
+    "criteria": {
+      "has_item": "2026-12-04 19:34:39 +0700"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }

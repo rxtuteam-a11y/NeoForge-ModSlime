@@ -13062,5 +13062,71 @@
     },
     "done": true
   },
+  "tensura:s_rank": {
+    "criteria": {
+      "ep": "2026-12-04 19:19:06 +0700"
+    },
+    "done": true
+  },
+  "tensura:ss_rank": {
+    "criteria": {
+      "ep": "2026-12-04 19:19:06 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_wool_slab": {
+    "criteria": {
+      "has_pink_wool": "2026-12-04 19:46:42 +0700"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/pink_sheet": {
+    "criteria": {
+      "has_pink_sheet": "2026-12-04 19:46:42 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_bed": {
+    "criteria": {
+      "has_pink_wool": "2026-12-04 19:46:42 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_banner": {
+    "criteria": {
+      "has_pink_wool": "2026-12-04 19:46:42 +0700"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/pink_cushion": {
+    "criteria": {
+      "has_pink_cushion": "2026-12-04 19:46:42 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_wool_stairs": {
+    "criteria": {
+      "has_pink_wool": "2026-12-04 19:46:42 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/pink_carpet": {
+    "criteria": {
+      "has_pink_wool": "2026-12-04 19:46:42 +0700"
+    },
+    "done": true
+  },
+  "mowziesmobs:recipes/building_blocks/thatch_block": {
+    "criteria": {
+      "has_thatch_material": "2026-12-04 19:50:00 +0700"
+    },
+    "done": true
+  },
+  "twilightforest:recipes/misc/ore_map": {
+    "criteria": {
+      "has_item": "2026-12-04 19:55:20 +0700"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }

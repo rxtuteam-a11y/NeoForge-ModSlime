@@ -1,7 +1,6 @@
 {
   "mxp": 0,
   "completed": [
-    "trbeyond:repeatable_material_greater_daemon_essence",
     "trbeyond:daily_day_5_cattledeer_3"
   ],
   "repeatable_timers": {
@@ -19,7 +18,7 @@
     {
       "questId": "trbeyond:repeatable_material_greater_daemon_essence",
       "progress": {
-        "kill_greater_daemon_essence": 10
+        "kill_greater_daemon_essence": 1
       }
     },
     {
@@ -28,10 +27,6 @@
     },
     {
       "questId": "trbeyond:repeatable_skill_folgen",
-      "progress": {}
-    },
-    {
-      "questId": "trbeyond:daily_day_5_hell_caterpillar_1",
       "progress": {}
     },
     {
@@ -47,7 +42,15 @@
       "progress": {}
     },
     {
+      "questId": "trbeyond:daily_day_9_hell_caterpillar_3",
+      "progress": {}
+    },
+    {
       "questId": "trbeyond:rep_sub_slime_harvest_1",
+      "progress": {}
+    },
+    {
+      "questId": "trbeyond:daily_day_9_landfish_2",
       "progress": {}
     },
     {
@@ -99,11 +102,19 @@
       "progress": {}
     },
     {
+      "questId": "trbeyond:weekly_day_8_undine_1",
+      "progress": {}
+    },
+    {
       "questId": "trbeyond:rep_sub_iron_training_1",
       "progress": {}
     },
     {
       "questId": "trbeyond:boss_hinata_sakaguchi",
+      "progress": {}
+    },
+    {
+      "questId": "trbeyond:weekly_day_8_war_gnome_2",
       "progress": {}
     },
     {
@@ -120,14 +131,6 @@
     },
     {
       "questId": "trbeyond:boss_elemental_colossus",
-      "progress": {}
-    },
-    {
-      "questId": "trbeyond:weekly_day_1_arch_daemon_2",
-      "progress": {}
-    },
-    {
-      "questId": "trbeyond:weekly_day_1_akash_1",
       "progress": {}
     },
     {
@@ -151,13 +154,11 @@
       "progress": {}
     },
     {
-      "questId": "trbeyond:daily_day_5_one_eyed_owl_2",
-      "progress": {
-        "kill_one_eyed_owl_5_2": 1
-      }
+      "questId": "trbeyond:repeatable_material_beast_gnome_essence",
+      "progress": {}
     },
     {
-      "questId": "trbeyond:repeatable_material_beast_gnome_essence",
+      "questId": "trbeyond:daily_day_9_slime_1",
       "progress": {}
     },
     {
@@ -165,14 +166,8 @@
       "progress": {}
     },
     {
-      "questId": "trbeyond:weekly_day_1_sylphide_3",
+      "questId": "trbeyond:weekly_day_8_ifrit_3",
       "progress": {}
-    },
-    {
-      "questId": "trbeyond:daily_day_5_cattledeer_3",
-      "progress": {
-        "kill_cattledeer_5_3": 9
-      }
     },
     {
       "questId": "trbeyond:repeatable_skill_kirara_mizutani",
