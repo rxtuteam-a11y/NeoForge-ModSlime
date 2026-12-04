@@ -1,6 +1,7 @@
 {
   "mxp": 0,
   "completed": [
+    "trbeyond:daily_day_9_slime_1",
     "trbeyond:daily_day_5_cattledeer_3"
   ],
   "repeatable_timers": {
@@ -9,7 +10,9 @@
   "active": [
     {
       "questId": "trbeyond:repeatable_skill_shogo_taguchi",
-      "progress": {}
+      "progress": {
+        "kill_shogo_taguchi": 2
+      }
     },
     {
       "questId": "trbeyond:repeatable_skill_shinji_tanimura",
@@ -18,7 +21,7 @@
     {
       "questId": "trbeyond:repeatable_material_greater_daemon_essence",
       "progress": {
-        "kill_greater_daemon_essence": 1
+        "kill_greater_daemon_essence": 2
       }
     },
     {
@@ -159,7 +162,9 @@
     },
     {
       "questId": "trbeyond:daily_day_9_slime_1",
-      "progress": {}
+      "progress": {
+        "kill_slime_9_1": 10
+      }
     },
     {
       "questId": "trbeyond:rep_sub_centipede_shock_1",
