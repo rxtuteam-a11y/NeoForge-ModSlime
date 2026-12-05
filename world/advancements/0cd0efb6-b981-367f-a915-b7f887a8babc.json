@@ -2979,6 +2979,18 @@
     },
     "done": true
   },
+  "tensura:ss_rank": {
+    "criteria": {
+      "ep": "2026-12-05 18:53:19 +0700"
+    },
+    "done": true
+  },
+  "tensura:monster_tamer": {
+    "criteria": {
+      "monster": "2026-12-05 18:53:06 +0700"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/diamond_spear": {
     "criteria": {
       "has_diamond": "2026-12-05 18:36:46 +0700"
