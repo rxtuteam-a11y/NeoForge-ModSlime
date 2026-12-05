@@ -2841,6 +2841,12 @@
     },
     "done": true
   },
+  "tensura_tno:true_demon_lord_birth": {
+    "criteria": {
+      "trigger": "2026-12-05 18:39:59 +0700"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/diamond_sword": {
     "criteria": {
       "has_diamond": "2026-12-05 18:36:46 +0700"
@@ -2925,9 +2931,21 @@
     },
     "done": true
   },
+  "tensura:higher_form": {
+    "criteria": {
+      "awaken": "2026-12-05 18:42:59 +0700"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/diamond_shovel": {
     "criteria": {
       "has_diamond": "2026-12-05 18:36:46 +0700"
+    },
+    "done": true
+  },
+  "tensura:s_rank": {
+    "criteria": {
+      "ep": "2026-12-05 18:42:59 +0700"
     },
     "done": true
   },
