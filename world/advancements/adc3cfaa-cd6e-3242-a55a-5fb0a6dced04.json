@@ -374,6 +374,54 @@
     },
     "done": true
   },
+  "tensura:real_adventure": {
+    "criteria": {
+      "ability": "2026-12-05 01:35:19 +0700"
+    },
+    "done": true
+  },
+  "tensura:fast_learner": {
+    "criteria": {
+      "skill": "2026-12-05 01:35:19 +0700"
+    },
+    "done": true
+  },
+  "tensura:reincarnated": {
+    "criteria": {
+      "reincarnation": "2026-12-05 01:35:19 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-12-05 01:35:19 +0700"
+    },
+    "done": true
+  },
+  "vinery:main/root": {
+    "criteria": {
+      "seeds": "2026-12-05 01:35:19 +0700"
+    },
+    "done": true
+  },
+  "bakery:main/root": {
+    "criteria": {
+      "seeds": "2026-12-05 01:35:19 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:main/root": {
+    "criteria": {
+      "seeds": "2026-12-05 01:35:19 +0700"
+    },
+    "done": true
+  },
+  "tensura:d_rank": {
+    "criteria": {
+      "ep": "2026-12-05 01:35:19 +0700"
+    },
+    "done": true
+  },
   "netherexp:recipes/misc/soul_torch_from_fossil_fuel": {
     "criteria": {
       "has_item": "2026-12-05 01:35:50 +0700"
@@ -401,12 +449,6 @@
   "iceandfire:recipes/building_blocks/ash": {
     "criteria": {
       "has_item": "2026-12-05 01:35:50 +0700"
-    },
-    "done": true
-  },
-  "tensura:real_adventure": {
-    "criteria": {
-      "ability": "2026-12-05 01:35:19 +0700"
     },
     "done": true
   },
@@ -449,12 +491,6 @@
   "netherexp:recipes/bone_blocks/soul_burning_skull_block": {
     "criteria": {
       "has_item": "2026-12-05 01:35:50 +0700"
-    },
-    "done": true
-  },
-  "tensura:fast_learner": {
-    "criteria": {
-      "skill": "2026-12-05 01:35:19 +0700"
     },
     "done": true
   },
@@ -549,21 +585,9 @@
     },
     "done": true
   },
-  "tensura:reincarnated": {
-    "criteria": {
-      "reincarnation": "2026-12-05 01:35:19 +0700"
-    },
-    "done": true
-  },
   "iceandfire:recipes/misc/earplugs": {
     "criteria": {
       "has_item": "2026-12-05 01:35:50 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/chest": {
-    "criteria": {
-      "has_lots_of_items": "2026-12-05 01:35:19 +0700"
     },
     "done": true
   },
@@ -594,33 +618,15 @@
     },
     "done": true
   },
-  "vinery:main/root": {
-    "criteria": {
-      "seeds": "2026-12-05 01:35:19 +0700"
-    },
-    "done": true
-  },
   "vinery:recipes/campfire": {
     "criteria": {
       "has_coal": "2026-12-05 01:35:50 +0700"
     },
     "done": true
   },
-  "bakery:main/root": {
-    "criteria": {
-      "seeds": "2026-12-05 01:35:19 +0700"
-    },
-    "done": true
-  },
   "vinery:recipes/grapevine_lattice": {
     "criteria": {
       "has_coal": "2026-12-05 01:35:50 +0700"
-    },
-    "done": true
-  },
-  "farmersdelight:main/root": {
-    "criteria": {
-      "seeds": "2026-12-05 01:35:19 +0700"
     },
     "done": true
   },
@@ -645,228 +651,6 @@
   "tensura:recipes/building_blocks/low_quality_magic_crystal_blockfrom_low_quality_magic_crystal": {
     "criteria": {
       "has_low_quality_magic_crystal": "2026-12-05 01:35:50 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/medium_quality_magic_crystal_blockfrom_medium_quality_magic_crystal": {
-    "criteria": {
-      "has_medium_quality_magic_crystal": "2026-12-05 01:37:37 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/bottles_of_medium_crystal": {
-    "criteria": {
-      "has_medium_crystal": "2026-12-05 01:37:37 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/red_nether_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/nether_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "waystones:recipes/decorations/warp_scroll": {
-    "criteria": {
-      "has_ender_pearl": "2026-12-05 01:37:35 +0700"
-    },
-    "done": true
-  },
-  "sophisticatedcore:recipes/misc/ender_linker": {
-    "criteria": {
-      "has_ender_pearl": "2026-12-05 01:37:35 +0700"
-    },
-    "done": true
-  },
-  "toms_storage:unlock_dia_pearl": {
-    "criteria": {
-      "inv_changed-ender_pearl": "2026-12-05 01:37:35 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/misc/warp_core": {
-    "criteria": {
-      "has_ender_pearl": "2026-12-05 01:37:35 +0700"
-    },
-    "done": true
-  },
-  "waystones:recipes/decorations/warp_dust": {
-    "criteria": {
-      "has_ender_pearl": "2026-12-05 01:37:35 +0700"
-    },
-    "done": true
-  },
-  "waystones:recipes/decorations/portal_scroll": {
-    "criteria": {
-      "has_ender_pearl": "2026-12-05 01:37:35 +0700"
-    },
-    "done": true
-  },
-  "waystones:recipes/decorations/warp_stone": {
-    "criteria": {
-      "has_ender_pearl": "2026-12-05 01:37:35 +0700"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/dog_food": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-05 02:44:49 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/prismarine_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/end_stone_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/purpur_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/tuff_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/quartz_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/high_quality_magic_crystal_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/bottles_of_high_crystal": {
-    "criteria": {
-      "has_high_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/stone_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/mud_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/high_quality_magic_crystal_blockfrom_high_quality_magic_crystal": {
-    "criteria": {
-      "has_high_quality_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/medium_quality_magic_crystal_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/low_quality_magic_crystal_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/polished_blackstone_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/deepslate_bricks_magic_engine": {
-    "criteria": {
-      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:recipes/food/raw_meatball": {
-    "criteria": {
-      "has_raw_meats": "2026-12-05 02:54:23 +0700"
-    },
-    "done": true
-  },
-  "sophisticatedbackpacks:recipes/misc/gold_backpack": {
-    "criteria": {
-      "has_iron_backpack": "2026-12-05 01:44:36 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/hihiirokane_nugget_from_blasting_hihiirokane_leggings": {
-    "criteria": {
-      "has_hihiirokane_leggings": "2026-12-05 01:37:34 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/hihiirokane_nugget_from_smelting_hihiirokane_leggings": {
-    "criteria": {
-      "has_hihiirokane_leggings": "2026-12-05 01:37:34 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/hihiirokane_nugget_from_blasting_hihiirokane_helmet": {
-    "criteria": {
-      "has_hihiirokane_helmet": "2026-12-05 01:37:34 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/hihiirokane_nugget_from_smelting_hihiirokane_helmet": {
-    "criteria": {
-      "has_hihiirokane_helmet": "2026-12-05 01:37:34 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/hihiirokane_nugget_from_smelting_hihiirokane_boots": {
-    "criteria": {
-      "has_hihiirokane_boots": "2026-12-05 01:37:34 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/hihiirokane_nugget_from_blasting_hihiirokane_chestplate": {
-    "criteria": {
-      "has_hihiirokane_chestplate": "2026-12-05 01:37:34 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/hihiirokane_nugget_from_smelting_hihiirokane_chestplate": {
-    "criteria": {
-      "has_hihiirokane_chestplate": "2026-12-05 01:37:34 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/hihiirokane_nugget_from_blasting_hihiirokane_boots": {
-    "criteria": {
-      "has_hihiirokane_boots": "2026-12-05 01:37:34 +0700"
     },
     "done": true
   },
@@ -1164,15 +948,63 @@
     },
     "done": true
   },
-  "tensura:recipes/misc/pouch_c": {
+  "minecraft:story/enter_the_end": {
     "criteria": {
-      "has_monster_leather_c": "2026-12-05 02:54:29 +0700"
+      "entered_end": "2026-12-05 01:37:32 +0700"
     },
     "done": true
   },
-  "tensura:getcha_better_leathers": {
+  "minecraft:end/root": {
     "criteria": {
-      "monster_leathers": "2026-12-05 02:54:29 +0700"
+      "entered_end": "2026-12-05 01:37:32 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/hihiirokane_nugget_from_blasting_hihiirokane_leggings": {
+    "criteria": {
+      "has_hihiirokane_leggings": "2026-12-05 01:37:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/hihiirokane_nugget_from_smelting_hihiirokane_leggings": {
+    "criteria": {
+      "has_hihiirokane_leggings": "2026-12-05 01:37:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/hihiirokane_nugget_from_blasting_hihiirokane_helmet": {
+    "criteria": {
+      "has_hihiirokane_helmet": "2026-12-05 01:37:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/hihiirokane_nugget_from_smelting_hihiirokane_helmet": {
+    "criteria": {
+      "has_hihiirokane_helmet": "2026-12-05 01:37:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/hihiirokane_nugget_from_smelting_hihiirokane_boots": {
+    "criteria": {
+      "has_hihiirokane_boots": "2026-12-05 01:37:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/hihiirokane_nugget_from_blasting_hihiirokane_chestplate": {
+    "criteria": {
+      "has_hihiirokane_chestplate": "2026-12-05 01:37:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/hihiirokane_nugget_from_smelting_hihiirokane_chestplate": {
+    "criteria": {
+      "has_hihiirokane_chestplate": "2026-12-05 01:37:34 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/hihiirokane_nugget_from_blasting_hihiirokane_boots": {
+    "criteria": {
+      "has_hihiirokane_boots": "2026-12-05 01:37:34 +0700"
     },
     "done": true
   },
@@ -1188,33 +1020,69 @@
     },
     "done": true
   },
-  "minecraft:story/enter_the_end": {
-    "criteria": {
-      "entered_end": "2026-12-05 01:37:32 +0700"
-    },
-    "done": true
-  },
-  "minecraft:end/root": {
-    "criteria": {
-      "entered_end": "2026-12-05 01:37:32 +0700"
-    },
-    "done": true
-  },
   "minecraft:adventure/kill_a_mob": {
     "criteria": {
       "minecraft:enderman": "2026-12-05 01:37:34 +0700"
     },
     "done": true
   },
-  "tensura:d_rank": {
+  "waystones:recipes/decorations/warp_scroll": {
     "criteria": {
-      "ep": "2026-12-05 01:35:19 +0700"
+      "has_ender_pearl": "2026-12-05 01:37:35 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedcore:recipes/misc/ender_linker": {
+    "criteria": {
+      "has_ender_pearl": "2026-12-05 01:37:35 +0700"
+    },
+    "done": true
+  },
+  "toms_storage:unlock_dia_pearl": {
+    "criteria": {
+      "inv_changed-ender_pearl": "2026-12-05 01:37:35 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/misc/warp_core": {
+    "criteria": {
+      "has_ender_pearl": "2026-12-05 01:37:35 +0700"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/warp_dust": {
+    "criteria": {
+      "has_ender_pearl": "2026-12-05 01:37:35 +0700"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/portal_scroll": {
+    "criteria": {
+      "has_ender_pearl": "2026-12-05 01:37:35 +0700"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/warp_stone": {
+    "criteria": {
+      "has_ender_pearl": "2026-12-05 01:37:35 +0700"
     },
     "done": true
   },
   "tensura:c_rank": {
     "criteria": {
       "ep": "2026-12-05 01:37:36 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/medium_quality_magic_crystal_blockfrom_medium_quality_magic_crystal": {
+    "criteria": {
+      "has_medium_quality_magic_crystal": "2026-12-05 01:37:37 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bottles_of_medium_crystal": {
+    "criteria": {
+      "has_medium_crystal": "2026-12-05 01:37:37 +0700"
     },
     "done": true
   },
@@ -1230,9 +1098,15 @@
     },
     "done": true
   },
-  "tensura:master_skill": {
+  "sophisticatedbackpacks:recipes/misc/gold_backpack": {
     "criteria": {
-      "skill": "2026-12-05 02:13:04 +0700"
+      "has_iron_backpack": "2026-12-05 01:44:36 +0700"
+    },
+    "done": true
+  },
+  "tensura:master_smith": {
+    "criteria": {
+      "schematics": "2026-12-05 01:48:47 +0700"
     },
     "done": true
   },
@@ -1254,45 +1128,33 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/gold_nugget_from_smelting": {
-    "criteria": {
-      "has_golden_boots": "2026-12-05 02:45:39 +0700"
-    },
-    "done": true
-  },
-  "sophisticatedbackpacks:recipes/misc/diamond_backpack": {
-    "criteria": {
-      "has_gold_backpack": "2026-12-05 02:45:16 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/gold_nugget_from_blasting": {
-    "criteria": {
-      "has_golden_boots": "2026-12-05 02:45:39 +0700"
-    },
-    "done": true
-  },
   "netherexp:nether/overkill": {
     "criteria": {
       "overkill": "2026-12-05 01:54:29 +0700"
     },
     "done": true
   },
-  "tensura:recipes/building_blocks/mining_station": {
+  "tensura:sa_rank": {
     "criteria": {
-      "has_stones": "2026-12-05 02:56:14 +0700"
+      "ep": "2026-12-05 02:01:12 +0700"
     },
     "done": true
   },
-  "artifacts:amateur_archaeologist": {
+  "tensura:grow_spurt": {
     "criteria": {
-      "find_artifact": "2026-12-05 02:46:11 +0700"
+      "evolve": "2026-12-05 02:01:19 +0700"
     },
     "done": true
   },
   "tensura:elementalist": {
     "criteria": {
       "spirit": "2026-12-05 02:02:40 +0700"
+    },
+    "done": true
+  },
+  "tensura:master_skill": {
+    "criteria": {
+      "skill": "2026-12-05 02:13:04 +0700"
     },
     "done": true
   },
@@ -1578,6 +1440,288 @@
     },
     "done": true
   },
+  "dungeons_arise:find_bathhouse": {
+    "criteria": {
+      "location0": "2026-12-05 02:44:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/snow": {
+    "criteria": {
+      "has_snowball": "2026-12-05 02:44:12 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/snow_block": {
+    "criteria": {
+      "has_snowball": "2026-12-05 02:44:12 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/dog_food": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-05 02:44:49 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/organic_compost_from_rotten_flesh": {
+    "criteria": {
+      "has_rotten_flesh": "2026-12-05 02:44:49 +0700"
+    },
+    "done": true
+  },
+  "twilightforest:recipes/drying/monster_jerky": {
+    "criteria": {
+      "has_meat": "2026-12-05 02:44:49 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/red_nether_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/nether_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/prismarine_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/end_stone_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/purpur_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/tuff_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/quartz_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/high_quality_magic_crystal_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/bottles_of_high_crystal": {
+    "criteria": {
+      "has_high_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/stone_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/mud_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/high_quality_magic_crystal_blockfrom_high_quality_magic_crystal": {
+    "criteria": {
+      "has_high_quality_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/medium_quality_magic_crystal_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/low_quality_magic_crystal_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/polished_blackstone_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/deepslate_bricks_magic_engine": {
+    "criteria": {
+      "has_magic_crystal": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/diamond_backpack": {
+    "criteria": {
+      "has_gold_backpack": "2026-12-05 02:45:16 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget_from_smelting": {
+    "criteria": {
+      "has_golden_boots": "2026-12-05 02:45:39 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget_from_blasting": {
+    "criteria": {
+      "has_golden_boots": "2026-12-05 02:45:39 +0700"
+    },
+    "done": true
+  },
+  "artifacts:amateur_archaeologist": {
+    "criteria": {
+      "find_artifact": "2026-12-05 02:46:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/slime_chunk_blockfrom_slime_chunk": {
+    "criteria": {
+      "has_slime_chunk": "2026-12-05 02:52:14 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/slime_chunk_from_snowball": {
+    "criteria": {
+      "has_material": "2026-12-05 02:52:14 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/slime_ball_from_chunks": {
+    "criteria": {
+      "has_slime_chunks": "2026-12-05 02:52:14 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/onion_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-05 02:52:17 +0700"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/food/raw_meatball": {
+    "criteria": {
+      "has_raw_meats": "2026-12-05 02:54:23 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop": {
+    "criteria": {
+      "has_porkchop": "2026-12-05 02:54:23 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_smoking": {
+    "criteria": {
+      "has_porkchop": "2026-12-05 02:54:23 +0700"
+    },
+    "done": true
+  },
+  "twilightforest:recipes/drying/pork_jerky": {
+    "criteria": {
+      "has_meat": "2026-12-05 02:54:23 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/noodle_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-05 02:54:23 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_campfire_cooking": {
+    "criteria": {
+      "has_porkchop": "2026-12-05 02:54:23 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/pumpkin_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-05 02:54:23 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/misc/pouch_c": {
+    "criteria": {
+      "has_monster_leather_c": "2026-12-05 02:54:29 +0700"
+    },
+    "done": true
+  },
+  "tensura:getcha_better_leathers": {
+    "criteria": {
+      "monster_leathers": "2026-12-05 02:54:29 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/name_tag_from_monster_leather": {
+    "criteria": {
+      "has_monster_leather_d": "2026-12-05 02:54:57 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/misc/pouch_d": {
+    "criteria": {
+      "has_monster_leather_d": "2026-12-05 02:54:57 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/saddle_crafting": {
+    "criteria": {
+      "has_monster_leather_d": "2026-12-05 02:54:57 +0700"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/decorations/maple_shrub": {
+    "criteria": {
+      "has_maple_sapling": "2026-12-05 02:56:13 +0700"
+    },
+    "done": true
+  },
+  "twilightforest:recipes/drying/drying/sapling_to_dead_bush": {
+    "criteria": {
+      "has_sapling": "2026-12-05 02:56:13 +0700"
+    },
+    "done": true
+  },
+  "naturescompass:natures_compass_sapling": {
+    "criteria": {
+      "has_sapling": "2026-12-05 02:56:13 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/mining_station": {
+    "criteria": {
+      "has_stones": "2026-12-05 02:56:14 +0700"
+    },
+    "done": true
+  },
   "constructionwand:recipes/tools/stone_wand": {
     "criteria": {
       "has_item": "2026-12-05 02:56:14 +0700"
@@ -1680,87 +1824,9 @@
     },
     "done": true
   },
-  "regions_unexplored:recipes/decorations/maple_shrub": {
+  "tensura:spirit_protector": {
     "criteria": {
-      "has_maple_sapling": "2026-12-05 02:56:13 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/name_tag_from_monster_leather": {
-    "criteria": {
-      "has_monster_leather_d": "2026-12-05 02:54:57 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_porkchop": {
-    "criteria": {
-      "has_porkchop": "2026-12-05 02:54:23 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/misc/pouch_d": {
-    "criteria": {
-      "has_monster_leather_d": "2026-12-05 02:54:57 +0700"
-    },
-    "done": true
-  },
-  "twilightforest:recipes/drying/drying/sapling_to_dead_bush": {
-    "criteria": {
-      "has_sapling": "2026-12-05 02:56:13 +0700"
-    },
-    "done": true
-  },
-  "naturescompass:natures_compass_sapling": {
-    "criteria": {
-      "has_sapling": "2026-12-05 02:56:13 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_porkchop_from_smoking": {
-    "criteria": {
-      "has_porkchop": "2026-12-05 02:54:23 +0700"
-    },
-    "done": true
-  },
-  "tensura:sa_rank": {
-    "criteria": {
-      "ep": "2026-12-05 02:01:12 +0700"
-    },
-    "done": true
-  },
-  "dungeons_arise:find_bathhouse": {
-    "criteria": {
-      "location0": "2026-12-05 02:44:08 +0700"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/building_blocks/organic_compost_from_rotten_flesh": {
-    "criteria": {
-      "has_rotten_flesh": "2026-12-05 02:44:49 +0700"
-    },
-    "done": true
-  },
-  "tensura:grow_spurt": {
-    "criteria": {
-      "evolve": "2026-12-05 02:01:19 +0700"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/onion_soup": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-05 02:52:17 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/snow": {
-    "criteria": {
-      "has_snowball": "2026-12-05 02:44:12 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/slime_chunk_blockfrom_slime_chunk": {
-    "criteria": {
-      "has_slime_chunk": "2026-12-05 02:52:14 +0700"
+      "colossus": "2026-12-05 03:16:54 +0700"
     },
     "done": true
   },
@@ -1770,69 +1836,9 @@
     },
     "done": true
   },
-  "twilightforest:recipes/drying/monster_jerky": {
+  "tensura:s_rank": {
     "criteria": {
-      "has_meat": "2026-12-05 02:44:49 +0700"
-    },
-    "done": true
-  },
-  "tensura:master_smith": {
-    "criteria": {
-      "schematics": "2026-12-05 01:48:47 +0700"
-    },
-    "done": true
-  },
-  "tensura:spirit_protector": {
-    "criteria": {
-      "colossus": "2026-12-05 03:16:54 +0700"
-    },
-    "done": true
-  },
-  "twilightforest:recipes/drying/pork_jerky": {
-    "criteria": {
-      "has_meat": "2026-12-05 02:54:23 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/slime_chunk_from_snowball": {
-    "criteria": {
-      "has_material": "2026-12-05 02:52:14 +0700"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/noodle_soup": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-05 02:54:23 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/saddle_crafting": {
-    "criteria": {
-      "has_monster_leather_d": "2026-12-05 02:54:57 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_porkchop_from_campfire_cooking": {
-    "criteria": {
-      "has_porkchop": "2026-12-05 02:54:23 +0700"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/pumpkin_soup": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-05 02:54:23 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/slime_ball_from_chunks": {
-    "criteria": {
-      "has_slime_chunks": "2026-12-05 02:52:14 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/snow_block": {
-    "criteria": {
-      "has_snowball": "2026-12-05 02:44:12 +0700"
+      "ep": "2026-12-05 11:25:08 +0700"
     },
     "done": true
   },
