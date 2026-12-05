@@ -25,21 +25,11 @@
       "progress": {}
     },
     {
-      "questId": "trbeyond:daily_day_8_cattledeer_1",
-      "progress": {
-        "kill_cattledeer_8_1": 1
-      }
-    },
-    {
       "questId": "trbeyond:repeatable_skill_folgen",
       "progress": {}
     },
     {
       "questId": "trbeyond:boss_carrion",
-      "progress": {}
-    },
-    {
-      "questId": "trbeyond:daily_day_8_giant_cod_2",
       "progress": {}
     },
     {
@@ -51,7 +41,15 @@
       "progress": {}
     },
     {
+      "questId": "trbeyond:daily_day_9_hell_caterpillar_3",
+      "progress": {}
+    },
+    {
       "questId": "trbeyond:rep_sub_slime_harvest_1",
+      "progress": {}
+    },
+    {
+      "questId": "trbeyond:daily_day_9_landfish_2",
       "progress": {}
     },
     {
@@ -137,10 +135,6 @@
       }
     },
     {
-      "questId": "trbeyond:daily_day_8_giant_salmon_3",
-      "progress": {}
-    },
-    {
       "questId": "trbeyond:rep_sub_disaster_corrosion_1",
       "progress": {}
     },
@@ -162,6 +156,10 @@
     },
     {
       "questId": "trbeyond:repeatable_material_beast_gnome_essence",
+      "progress": {}
+    },
+    {
+      "questId": "trbeyond:daily_day_9_slime_1",
       "progress": {}
     },
     {
