@@ -58,6 +58,7 @@
       "maple_forest": "2026-12-04 18:03:35 +0700",
       "magnolia_woodland": "2026-12-04 15:20:17 +0700",
       "muddy_river": "2026-12-04 15:36:46 +0700",
+      "chalk_cliffs": "2026-12-05 18:16:03 +0700",
       "old_growth_forest": "2026-12-05 17:58:32 +0700",
       "clover_plains": "2026-12-04 15:19:26 +0700"
     },
@@ -80,6 +81,7 @@
       "maple_forest": "2026-12-04 18:03:35 +0700",
       "magnolia_woodland": "2026-12-04 15:20:17 +0700",
       "muddy_river": "2026-12-04 15:36:46 +0700",
+      "chalk_cliffs": "2026-12-05 18:16:03 +0700",
       "old_growth_forest": "2026-12-05 17:58:32 +0700",
       "clover_plains": "2026-12-04 15:19:26 +0700"
     },
@@ -590,6 +592,7 @@
       "minecraft:desert": "2026-12-04 18:10:30 +0700",
       "minecraft:ocean": "2026-12-04 15:36:57 +0700",
       "minecraft:cherry_grove": "2026-12-04 15:36:10 +0700",
+      "minecraft:sunflower_plains": "2026-12-05 18:15:41 +0700",
       "minecraft:windswept_hills": "2026-12-04 15:16:43 +0700",
       "minecraft:plains": "2026-12-04 15:16:27 +0700"
     },
@@ -2803,6 +2806,18 @@
   "sophisticatedbackpacks:recipes/misc/diamond_backpack": {
     "criteria": {
       "has_gold_backpack": "2026-12-05 17:54:58 +0700"
+    },
+    "done": true
+  },
+  "netherexp:recipes/misc/rift_armor_trim_smithing_template": {
+    "criteria": {
+      "has_coast_armor_trim_smithing_template": "2026-12-05 18:16:00 +0700"
+    },
+    "done": true
+  },
+  "lootr:10loot": {
+    "criteria": {
+      "opened_10": "2026-12-05 18:15:57 +0700"
     },
     "done": true
   },
