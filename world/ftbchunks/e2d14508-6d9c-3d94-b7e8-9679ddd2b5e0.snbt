@@ -1,0 +1,13 @@
+{
+	max_claim_chunks: 500
+	max_force_load_chunks: 25
+	last_login_time: 1795929731657L
+	chunks: { }
+	member_data: {
+		e2d14508-6d9c-3d94-b7e8-9679ddd2b5e0: {
+			max_claimed_chunks: 500
+			offline_force_loader: 0b
+			max_force_loaded_chunks: 25
+		}
+	}
+}
