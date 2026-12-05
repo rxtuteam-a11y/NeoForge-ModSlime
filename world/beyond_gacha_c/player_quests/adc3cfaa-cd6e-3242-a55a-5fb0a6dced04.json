@@ -87,7 +87,9 @@
     },
     {
       "questId": "trbeyond:repeatable_material_feathered_serpent_essence",
-      "progress": {}
+      "progress": {
+        "kill_feathered_serpent_essence": 1
+      }
     },
     {
       "questId": "trbeyond:rep_sub_venomous_cleanup_1",
@@ -181,7 +183,9 @@
     },
     {
       "questId": "trbeyond:repeatable_material_beast_gnome_essence",
-      "progress": {}
+      "progress": {
+        "kill_beast_gnome_essence": 1
+      }
     },
     {
       "questId": "trbeyond:daily_day_9_slime_1",

@@ -1,8 +1,8 @@
 {
   "mxp": 0,
   "completed": [
+    "trbeyond:boss_charybdis",
     "trbeyond:repeatable_material_greater_daemon_essence",
-    "trbeyond:boss_elemental_colossus",
     "trbeyond:daily_day_3_cattledeer_2",
     "trbeyond:daily_day_1_cattledeer_1",
     "trbeyond:weekly_day_1_arch_daemon_2",
@@ -16,7 +16,7 @@
     "trbeyond:daily_day_5_cattledeer_3"
   ],
   "repeatable_timers": {
-    "trbeyond:boss_charybdis": 12157218,
+    "trbeyond:boss_charybdis": 14969593,
     "trbeyond:repeatable_material_greater_daemon_essence": 14629855,
     "trbeyond:boss_elemental_colossus": 13001107,
     "trbeyond:boss_orc_disaster": 14515140,
@@ -164,7 +164,9 @@
     },
     {
       "questId": "trbeyond:boss_charybdis",
-      "progress": {}
+      "progress": {
+        "kill_charybdis": 1
+      }
     },
     {
       "questId": "trbeyond:repeatable_material_giant_bat_zane_blood",
@@ -174,9 +176,7 @@
     },
     {
       "questId": "trbeyond:boss_elemental_colossus",
-      "progress": {
-        "kill_elemental_colossus": 1
-      }
+      "progress": {}
     },
     {
       "questId": "trbeyond:rep_sub_disaster_corrosion_1",

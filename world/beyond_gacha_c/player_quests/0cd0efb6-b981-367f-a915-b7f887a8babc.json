@@ -1,7 +1,8 @@
 {
   "mxp": 0,
   "completed": [
-    "trbeyond:boss_elemental_colossus"
+    "trbeyond:boss_elemental_colossus",
+    "trbeyond:daily_day_9_slime_1"
   ],
   "repeatable_timers": {
     "trbeyond:repeatable_material_greater_daemon_essence": 9076004,
@@ -42,7 +43,9 @@
     },
     {
       "questId": "trbeyond:daily_day_9_hell_caterpillar_3",
-      "progress": {}
+      "progress": {
+        "kill_hell_caterpillar_9_3": 1
+      }
     },
     {
       "questId": "trbeyond:rep_sub_slime_harvest_1",
@@ -50,7 +53,9 @@
     },
     {
       "questId": "trbeyond:daily_day_9_landfish_2",
-      "progress": {}
+      "progress": {
+        "kill_landfish_9_2": 1
+      }
     },
     {
       "questId": "trbeyond:repeatable_skill_kyoya_tachibana",
@@ -160,7 +165,9 @@
     },
     {
       "questId": "trbeyond:daily_day_9_slime_1",
-      "progress": {}
+      "progress": {
+        "kill_slime_9_1": 10
+      }
     },
     {
       "questId": "trbeyond:rep_sub_centipede_shock_1",

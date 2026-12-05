@@ -13128,5 +13128,23 @@
     },
     "done": true
   },
+  "tensura_tno:true_demon_lord_birth": {
+    "criteria": {
+      "trigger": "2026-12-05 23:12:44 +0700"
+    },
+    "done": true
+  },
+  "tensura:higher_form": {
+    "criteria": {
+      "awaken": "2026-12-05 23:15:44 +0700"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/misc/light_gray_dye_from_daisy": {
+    "criteria": {
+      "has_daisy": "2026-12-05 23:49:56 +0700"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
