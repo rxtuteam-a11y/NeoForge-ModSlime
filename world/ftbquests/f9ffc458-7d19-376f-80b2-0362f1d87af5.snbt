@@ -1,0 +1,24 @@
+{
+	version: 1
+	uuid: "f9ffc4587d19376f80b20362f1d87af5"
+	name: "Subaru#f9ffc458"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		43B2119895E8B92D: 1L
+	}
+	started: {
+		60724FB59DBB2E08: 1795928336717L
+		43B2119895E8B92D: 1795928336717L
+		4CBE4048C2E3ECF6: 1795928336717L
+		0000000000000001: 1795928336717L
+	}
+	completed: {
+		60724FB59DBB2E08: 1795928336717L
+		43B2119895E8B92D: 1795928336717L
+	}
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}
