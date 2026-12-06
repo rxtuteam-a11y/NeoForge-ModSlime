@@ -168,7 +168,9 @@
     },
     {
       "questId": "trbeyond:daily_day_9_slime_1",
-      "progress": {}
+      "progress": {
+        "kill_slime_9_1": 7
+      }
     },
     {
       "questId": "trbeyond:rep_sub_centipede_shock_1",

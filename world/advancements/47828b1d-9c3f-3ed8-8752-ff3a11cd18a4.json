@@ -13146,5 +13146,11 @@
     },
     "done": true
   },
+  "mortal_cultivation:recipes/building_blocks/oak_planks_from_spirit_log": {
+    "criteria": {
+      "has_log": "2026-12-06 09:40:43 +0700"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }

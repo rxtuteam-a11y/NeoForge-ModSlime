@@ -607,6 +607,7 @@
   "minecraft:adventure/adventuring_time": {
     "criteria": {
       "minecraft:cold_ocean": "2026-11-28 22:27:00 +0700",
+      "minecraft:snowy_slopes": "2026-12-06 04:39:39 +0700",
       "minecraft:forest": "2026-11-28 22:26:59 +0700",
       "minecraft:taiga": "2026-11-28 22:27:23 +0700",
       "minecraft:deep_ocean": "2026-12-06 03:42:22 +0700",
@@ -6904,363 +6905,33 @@
     },
     "done": true
   },
-  "tensura:recipes/misc/low_quality_magic_crystalfrom_low_quality_magic_crystal_block": {
-    "criteria": {
-      "has_low_quality_magic_crystal_block": "2026-12-05 23:06:18 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/food/cooked_knight_spider_leg_from_campfire_cooking": {
-    "criteria": {
-      "has_knight_spider_leg": "2026-12-06 03:11:56 +0700"
-    },
-    "done": true
-  },
-  "tensura_tno:true_demon_lord_birth": {
-    "criteria": {
-      "trigger": "2026-12-06 01:43:11 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/high_magisteel_nugget_from_smelting_high_magisteel_boots": {
-    "criteria": {
-      "has_high_magisteel_boots": "2026-12-05 23:24:40 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_black_leggings": {
-    "criteria": {
-      "has_item": "2026-12-06 02:59:42 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/building_blocks/dragonforge_ice_brick": {
-    "criteria": {
-      "has_item": "2026-12-06 02:58:36 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/high_magisteel_blockfrom_high_magisteel_ingot": {
-    "criteria": {
-      "has_high_magisteel_ingot": "2026-12-05 23:12:13 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/building_blocks/dragonscales_copper_to_dragonscale_copper": {
-    "criteria": {
-      "has_dragonscales_copper": "2026-12-06 03:47:19 +0700"
-    },
-    "done": true
-  },
-  "royalvariations:teleporting_king": {
-    "criteria": {
-      "royal_enderman": "2026-12-06 03:49:25 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/building_blocks/dragonforge_fire_brick": {
-    "criteria": {
-      "has_item": "2026-12-06 02:58:36 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/pink_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/lectern": {
-    "criteria": {
-      "has_book": "2026-12-06 03:14:21 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/mossy_stone_brick_wall": {
-    "criteria": {
-      "has_mossy_stone_bricks": "2026-12-06 02:58:35 +0700"
-    },
-    "done": true
-  },
-  "tensura:youre_a_wizard": {
-    "criteria": {
-      "tome": "2026-12-06 03:01:42 +0700"
-    },
-    "done": true
-  },
-  "minecraft:adventure/voluntary_exile": {
-    "criteria": {
-      "voluntary_exile": "2026-12-06 03:17:57 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/tide_purple_chestplate": {
-    "criteria": {
-      "has_item": "2026-12-06 03:44:37 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/blue_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_amythest_leggings": {
-    "criteria": {
-      "has_item": "2026-12-06 02:30:00 +0700"
-    },
-    "done": true
-  },
-  "handcrafted:recipes/misc/terracotta_medium_pot": {
-    "criteria": {
-      "has_terracotta_medium_pot": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/food/dubious_food": {
-    "criteria": {
-      "has_dubious_ingredient": "2026-12-06 03:11:56 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/cut_sandstone_slab_from_cut_sandstone_stonecutting": {
-    "criteria": {
-      "has_cut_sandstone": "2026-12-06 03:09:53 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/acacia_stairs_from_acacia_log_woodcutting": {
-    "criteria": {
-      "has_acacia_log": "2026-12-06 03:39:08 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/high_magisteel_nugget": {
-    "criteria": {
-      "has_high_magisteel_ingot": "2026-12-05 23:12:13 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/flour_from_1_wheat": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/flour_from_2_wheat": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/misc/low_magisteel_ingotfrom_low_magisteel_block": {
-    "criteria": {
-      "has_low_magisteel_block": "2026-12-05 23:14:25 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:iceandfire/kill_stymphalian_bird": {
-    "criteria": {
-      "killed_fire_dragon": "2026-12-06 03:46:31 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_black_boots": {
-    "criteria": {
-      "has_item": "2026-12-06 02:59:42 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/adamantite_nugget_from_smelting_adamantite_boots": {
-    "criteria": {
-      "has_adamantite_boots": "2026-12-06 00:05:49 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_amythest_helmet": {
-    "criteria": {
-      "has_item": "2026-12-06 02:30:00 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/orange_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/high_magisteel_nugget_from_blasting_high_magisteel_chestplate": {
-    "criteria": {
-      "has_high_magisteel_chestplate": "2026-12-05 23:24:41 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/building_blocks/dragonscales_black_to_dragonscale_black": {
-    "criteria": {
-      "has_dragonscales_black": "2026-12-06 02:59:42 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/chiseled_stone_bricks_from_stone_bricks_stonecutting": {
-    "criteria": {
-      "has_stone_bricks": "2026-12-06 02:58:36 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/stick_from_acacia_log_woodcutting": {
-    "criteria": {
-      "has_acacia_log": "2026-12-06 03:39:08 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/magenta_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/low_magisteel_nugget_from_smelting_low_magisteel_leggings": {
-    "criteria": {
-      "has_low_magisteel_leggings": "2026-12-05 23:19:52 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_knight_spider_leg_from_smelting": {
-    "criteria": {
-      "has_knight_spider_leg": "2026-12-06 03:11:56 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/cyan_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/slime_block": {
-    "criteria": {
-      "has_slime_ball": "2026-12-06 03:33:29 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/acacia_wood": {
-    "criteria": {
-      "has_log": "2026-12-06 03:39:08 +0700"
-    },
-    "done": true
-  },
-  "farm_and_charm:recipes/strawberry_bag": {
-    "criteria": {
-      "has_strawberry": "2026-12-06 03:20:16 +0700"
-    },
-    "done": true
-  },
-  "mowziesmobs:sneak_grove": {
-    "criteria": {
-      "sneak_grove": "2026-12-06 03:37:22 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_electric_chestplate": {
-    "criteria": {
-      "has_item": "2026-12-06 03:12:22 +0700"
-    },
-    "done": true
-  },
-  "handcrafted:recipes/misc/terracotta_plate": {
-    "criteria": {
-      "has_terracotta_plate": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/food/pie_crust": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_electric_boots": {
-    "criteria": {
-      "has_item": "2026-12-06 03:12:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/prismarine_slab": {
-    "criteria": {
-      "has_prismarine": "2026-12-06 03:45:48 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/building_blocks/sea_serpent_scales_purple_to_sea_serpent_scale_block_purple": {
-    "criteria": {
-      "has_sea_serpent_scales_purple": "2026-12-06 03:44:37 +0700"
-    },
-    "done": true
-  },
   "tensura:low_magisteel": {
     "criteria": {
       "low_magisteel": "2026-12-05 23:05:43 +0700"
     },
     "done": true
   },
-  "farmersdelight:recipes/food/wheat_dough_from_egg": {
+  "minecraft:recipes/misc/low_magisteel_nugget": {
     "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
+      "has_low_magisteel_ingot": "2026-12-05 23:05:43 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/misc/low_magisteel_nugget_from_smelting_low_magisteel_helmet": {
+  "tensura:recipes/building_blocks/low_magisteel_blockfrom_low_magisteel_ingot": {
     "criteria": {
-      "has_low_magisteel_helmet": "2026-12-05 23:15:00 +0700"
+      "has_low_magisteel_ingot": "2026-12-05 23:05:43 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/misc/adamantite_nugget_from_blasting_adamantite_boots": {
+  "tensura:recipes/misc/low_magisteel_bone_golem": {
     "criteria": {
-      "has_adamantite_boots": "2026-12-06 00:05:49 +0700"
+      "has_low_magisteel_ingot": "2026-12-05 23:05:43 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/lime_terracotta": {
+  "tensura:recipes/misc/low_quality_magic_crystalfrom_low_quality_magic_crystal_block": {
     "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/light_gray_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_copper_helmet": {
-    "criteria": {
-      "has_item": "2026-12-06 03:47:19 +0700"
-    },
-    "done": true
-  },
-  "artifacts:chest_slayer": {
-    "criteria": {
-      "kill_mimic": "2026-12-06 03:14:54 +0700"
-    },
-    "done": true
-  },
-  "vinery:recipes/basket": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
-  "royalvariations:bony_king": {
-    "criteria": {
-      "royal_skeleton": "2026-12-06 03:22:10 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/bookshelf": {
-    "criteria": {
-      "has_book": "2026-12-06 03:14:21 +0700"
+      "has_low_quality_magic_crystal_block": "2026-12-05 23:06:18 +0700"
     },
     "done": true
   },
@@ -7270,177 +6941,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/orange_glazed_terracotta": {
-    "criteria": {
-      "has_orange_terracotta": "2026-12-06 02:58:43 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/building_blocks/dragonforge_lightning_brick": {
-    "criteria": {
-      "has_item": "2026-12-06 02:58:36 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/low_magisteel_nugget_from_smelting_low_magisteel_boots": {
-    "criteria": {
-      "has_low_magisteel_boots": "2026-12-05 23:15:02 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/red_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "handcrafted:recipes/misc/terracotta_wide_pot": {
-    "criteria": {
-      "has_terracotta_wide_pot": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/sponge": {
-    "criteria": {
-      "has_wet_sponge": "2026-12-06 03:45:52 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_copper_boots": {
-    "criteria": {
-      "has_item": "2026-12-06 03:47:19 +0700"
-    },
-    "done": true
-  },
-  "cookingforblockheads:recipes/decorations/connector": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/chiseled_bookshelf": {
-    "criteria": {
-      "has_book": "2026-12-06 03:14:21 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/prismarine_bricks": {
-    "criteria": {
-      "has_prismarine_shard": "2026-12-06 03:45:17 +0700"
-    },
-    "done": true
-  },
-  "block_factorys_bosses:kill_boss_under_minute": {
-    "criteria": {
-      "kill_boss_under_minute_0": "2026-12-06 03:43:59 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/acacia_slab_from_acacia_log_woodcutting": {
-    "criteria": {
-      "has_acacia_log": "2026-12-06 03:39:08 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_electric_leggings": {
-    "criteria": {
-      "has_item": "2026-12-06 03:12:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/tools/lead": {
-    "criteria": {
-      "has_slime_ball": "2026-12-06 03:33:29 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/flour_from_5_wheat": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
   "tensura:recipes/building_blocks/low_quality_magic_crystal_stairs": {
     "criteria": {
       "has_low_quality_magic_crystal_block": "2026-12-05 23:06:18 +0700"
-    },
-    "done": true
-  },
-  "friendsandfoes:adventure/kill_iceologer": {
-    "criteria": {
-      "killed_iceologer": "2026-12-06 03:22:43 +0700"
-    },
-    "done": true
-  },
-  "tensura:build_body": {
-    "criteria": {
-      "golems": "2026-12-05 23:48:06 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/adamantite_nugget_from_smelting_adamantite_chestplate": {
-    "criteria": {
-      "has_adamantite_chestplate": "2026-12-06 00:05:49 +0700"
-    },
-    "done": true
-  },
-  "yungscavebiomes:recipes/building_blocks/brittle_red_sandstone": {
-    "criteria": {
-      "has_sand": "2026-12-06 03:02:53 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/dune_armor_trim_smithing_template": {
-    "criteria": {
-      "has_dune_armor_trim_smithing_template": "2026-12-06 03:32:14 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/low_magisteel_nugget_from_blasting_low_magisteel_leggings": {
-    "criteria": {
-      "has_low_magisteel_leggings": "2026-12-05 23:19:52 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/tide_trident": {
-    "criteria": {
-      "has_item": "2026-12-06 03:44:37 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/food/cooked_armorsaurus_meat_from_smoking": {
-    "criteria": {
-      "has_raw_armorsaurus_meat": "2026-12-06 03:11:46 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/white_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/stone_brick_slab_from_stone_bricks_stonecutting": {
-    "criteria": {
-      "has_stone_bricks": "2026-12-06 02:58:36 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/spellbinding_table": {
-    "criteria": {
-      "has_magic_stone": "2026-12-06 03:00:57 +0700"
-    },
-    "done": true
-  },
-  "vanillabackport:recipes/misc/iron_nugget_from_blasting": {
-    "criteria": {
-      "has_iron_spear": "2026-12-06 03:30:29 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/mossy_stone_brick_stairs": {
-    "criteria": {
-      "has_mossy_stone_bricks": "2026-12-06 02:58:35 +0700"
     },
     "done": true
   },
@@ -7450,9 +6953,129 @@
     },
     "done": true
   },
-  "tensura:goodnight_spider": {
+  "minecraft:recipes/building_blocks/low_quality_magic_crystal_bricks_from_low_quality_magic_crystal_block_stonecutting": {
     "criteria": {
-      "knight_spider_carapace": "2026-12-06 03:11:55 +0700"
+      "has_low_quality_magic_crystal_block": "2026-12-05 23:06:18 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/low_quality_magic_crystal_bricks": {
+    "criteria": {
+      "has_low_quality_magic_crystal_block": "2026-12-05 23:06:18 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/low_quality_magic_crystal_slab_from_low_quality_magic_crystal_block_stonecutting": {
+    "criteria": {
+      "has_low_quality_magic_crystal_block": "2026-12-05 23:06:18 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/high_magisteel_blockfrom_high_magisteel_ingot": {
+    "criteria": {
+      "has_high_magisteel_ingot": "2026-12-05 23:12:13 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/high_magisteel_nugget": {
+    "criteria": {
+      "has_high_magisteel_ingot": "2026-12-05 23:12:13 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/misc/high_magisteel_bone_golem": {
+    "criteria": {
+      "has_high_magisteel_ingot": "2026-12-05 23:12:13 +0700"
+    },
+    "done": true
+  },
+  "tensura:high_magisteel": {
+    "criteria": {
+      "high_magisteel": "2026-12-05 23:12:13 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/misc/low_magisteel_ingotfrom_low_magisteel_block": {
+    "criteria": {
+      "has_low_magisteel_block": "2026-12-05 23:14:25 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/low_magisteel_nugget_from_smelting_low_magisteel_helmet": {
+    "criteria": {
+      "has_low_magisteel_helmet": "2026-12-05 23:15:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/low_magisteel_nugget_from_blasting_low_magisteel_helmet": {
+    "criteria": {
+      "has_low_magisteel_helmet": "2026-12-05 23:15:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/low_magisteel_nugget_from_smelting_low_magisteel_boots": {
+    "criteria": {
+      "has_low_magisteel_boots": "2026-12-05 23:15:02 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/low_magisteel_nugget_from_blasting_low_magisteel_boots": {
+    "criteria": {
+      "has_low_magisteel_boots": "2026-12-05 23:15:02 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/low_magisteel_nugget_from_blasting_low_magisteel_chestplate": {
+    "criteria": {
+      "has_low_magisteel_chestplate": "2026-12-05 23:19:06 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/low_magisteel_nugget_from_smelting_low_magisteel_chestplate": {
+    "criteria": {
+      "has_low_magisteel_chestplate": "2026-12-05 23:19:06 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/low_magisteel_nugget_from_smelting_low_magisteel_leggings": {
+    "criteria": {
+      "has_low_magisteel_leggings": "2026-12-05 23:19:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/low_magisteel_nugget_from_blasting_low_magisteel_leggings": {
+    "criteria": {
+      "has_low_magisteel_leggings": "2026-12-05 23:19:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/high_magisteel_nugget_from_smelting_high_magisteel_boots": {
+    "criteria": {
+      "has_high_magisteel_boots": "2026-12-05 23:24:40 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/high_magisteel_nugget_from_smelting_high_magisteel_helmet": {
+    "criteria": {
+      "has_high_magisteel_helmet": "2026-12-05 23:24:40 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/high_magisteel_nugget_from_blasting_high_magisteel_helmet": {
+    "criteria": {
+      "has_high_magisteel_helmet": "2026-12-05 23:24:40 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/high_magisteel_nugget_from_blasting_high_magisteel_boots": {
+    "criteria": {
+      "has_high_magisteel_boots": "2026-12-05 23:24:40 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/high_magisteel_nugget_from_blasting_high_magisteel_chestplate": {
+    "criteria": {
+      "has_high_magisteel_chestplate": "2026-12-05 23:24:41 +0700"
     },
     "done": true
   },
@@ -7468,15 +7091,887 @@
     },
     "done": true
   },
-  "tensura:recipes/misc/pure_magisteel_ingotfrom_pure_magisteel_block": {
+  "minecraft:recipes/misc/high_magisteel_nugget_from_smelting_high_magisteel_chestplate": {
     "criteria": {
-      "has_pure_magisteel_block": "2026-12-06 03:50:57 +0700"
+      "has_high_magisteel_chestplate": "2026-12-05 23:24:41 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/misc/high_magisteel_nugget_from_smelting_high_magisteel_helmet": {
+  "tensura:s_rank": {
     "criteria": {
-      "has_high_magisteel_helmet": "2026-12-05 23:24:40 +0700"
+      "ep": "2026-12-05 23:36:07 +0700"
+    },
+    "done": true
+  },
+  "tensura:build_body": {
+    "criteria": {
+      "golems": "2026-12-05 23:48:06 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/adamantite_nugget_from_smelting_adamantite_boots": {
+    "criteria": {
+      "has_adamantite_boots": "2026-12-06 00:05:49 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/adamantite_nugget_from_blasting_adamantite_boots": {
+    "criteria": {
+      "has_adamantite_boots": "2026-12-06 00:05:49 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/adamantite_nugget_from_smelting_adamantite_chestplate": {
+    "criteria": {
+      "has_adamantite_chestplate": "2026-12-06 00:05:49 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/adamantite_nugget_from_smelting_adamantite_leggings": {
+    "criteria": {
+      "has_adamantite_leggings": "2026-12-06 00:05:49 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/adamantite_nugget_from_smelting_adamantite_helmet": {
+    "criteria": {
+      "has_adamantite_helmet": "2026-12-06 00:05:49 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/adamantite_nugget_from_blasting_adamantite_helmet": {
+    "criteria": {
+      "has_adamantite_helmet": "2026-12-06 00:05:49 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/adamantite_nugget_from_blasting_adamantite_chestplate": {
+    "criteria": {
+      "has_adamantite_chestplate": "2026-12-06 00:05:49 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/adamantite_nugget_from_blasting_adamantite_leggings": {
+    "criteria": {
+      "has_adamantite_leggings": "2026-12-06 00:05:49 +0700"
+    },
+    "done": true
+  },
+  "tensura_tno:true_demon_lord_birth": {
+    "criteria": {
+      "trigger": "2026-12-06 01:43:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:higher_form": {
+    "criteria": {
+      "awaken": "2026-12-06 01:46:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:ss_rank": {
+    "criteria": {
+      "ep": "2026-12-06 01:48:29 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_amythest_leggings": {
+    "criteria": {
+      "has_item": "2026-12-06 02:30:00 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_amythest_helmet": {
+    "criteria": {
+      "has_item": "2026-12-06 02:30:00 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_amythest_boots": {
+    "criteria": {
+      "has_item": "2026-12-06 02:30:00 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/building_blocks/dragonscales_amythest_to_dragonscale_amythest": {
+    "criteria": {
+      "has_dragonscales_amethyst": "2026-12-06 02:30:00 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_amythest_chestplate": {
+    "criteria": {
+      "has_item": "2026-12-06 02:30:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/mossy_stone_brick_wall": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-12-06 02:58:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_brick_stairs": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-12-06 02:58:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_stairs": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-06 02:58:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_brick_slab": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-12-06 02:58:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_slab": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-06 02:58:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_brick_stairs_from_mossy_stone_brick_stonecutting": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-12-06 02:58:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_brick_slab_from_mossy_stone_brick_stonecutting": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-12-06 02:58:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_stone_bricks": {
+    "criteria": {
+      "has_tag": "2026-12-06 02:58:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/mossy_stone_brick_wall_from_mossy_stone_brick_stonecutting": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-12-06 02:58:35 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/building_blocks/dragonforge_ice_brick": {
+    "criteria": {
+      "has_item": "2026-12-06 02:58:36 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/building_blocks/dragonforge_fire_brick": {
+    "criteria": {
+      "has_item": "2026-12-06 02:58:36 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_stone_bricks_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-06 02:58:36 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/building_blocks/dragonforge_lightning_brick": {
+    "criteria": {
+      "has_item": "2026-12-06 02:58:36 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_slab_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-06 02:58:36 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/stone_brick_wall": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-06 02:58:36 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cracked_stone_bricks": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-06 02:58:36 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_brick_stairs_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-06 02:58:36 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/stone_brick_wall_from_stone_bricks_stonecutting": {
+    "criteria": {
+      "has_stone_bricks": "2026-12-06 02:58:36 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/yellow_glazed_terracotta": {
+    "criteria": {
+      "has_yellow_terracotta": "2026-12-06 02:58:38 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/orange_glazed_terracotta": {
+    "criteria": {
+      "has_orange_terracotta": "2026-12-06 02:58:43 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/blue_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_medium_pot": {
+    "criteria": {
+      "has_terracotta_medium_pot": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/orange_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/magenta_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cyan_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_plate": {
+    "criteria": {
+      "has_terracotta_plate": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_gray_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_wide_pot": {
+    "criteria": {
+      "has_terracotta_wide_pot": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "cookingforblockheads:recipes/decorations/connector": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/white_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/gray_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/green_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "cookingforblockheads:recipes/decorations/counter": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_thin_pot": {
+    "criteria": {
+      "has_terracotta_thin_pot": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/black_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_cup": {
+    "criteria": {
+      "has_terracotta_cup": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_blue_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/yellow_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brown_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_bowl": {
+    "criteria": {
+      "has_terracotta_bowl": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purple_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/terracotta_thick_pot": {
+    "criteria": {
+      "has_terracotta_thick_pot": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "cookingforblockheads:recipes/decorations/cabinet": {
+    "criteria": {
+      "has_terracotta": "2026-12-06 02:58:45 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:iceandfire/kill_deathworm": {
+    "criteria": {
+      "killed_fire_dragon": "2026-12-06 02:59:09 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_black_leggings": {
+    "criteria": {
+      "has_item": "2026-12-06 02:59:42 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_black_boots": {
+    "criteria": {
+      "has_item": "2026-12-06 02:59:42 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/building_blocks/dragonscales_black_to_dragonscale_black": {
+    "criteria": {
+      "has_dragonscales_black": "2026-12-06 02:59:42 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_black_chestplate": {
+    "criteria": {
+      "has_item": "2026-12-06 02:59:42 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_black_helmet": {
+    "criteria": {
+      "has_item": "2026-12-06 02:59:42 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/spellbinding_table": {
+    "criteria": {
+      "has_magic_stone": "2026-12-06 03:00:57 +0700"
+    },
+    "done": true
+  },
+  "lootr:100loot": {
+    "criteria": {
+      "opened_100": "2026-12-06 03:01:03 +0700"
+    },
+    "done": true
+  },
+  "tensura:booked_on_magic": {
+    "criteria": {
+      "grimoires": "2026-12-06 03:01:08 +0700"
+    },
+    "done": true
+  },
+  "tensura:youre_a_wizard": {
+    "criteria": {
+      "tome": "2026-12-06 03:01:42 +0700"
+    },
+    "done": true
+  },
+  "yungscavebiomes:recipes/building_blocks/brittle_red_sandstone": {
+    "criteria": {
+      "has_sand": "2026-12-06 03:02:53 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_sandstone": {
+    "criteria": {
+      "has_sand": "2026-12-06 03:02:53 +0700"
+    },
+    "done": true
+  },
+  "yungscavebiomes:lost_caves": {
+    "criteria": {
+      "lost_caves": "2026-12-06 03:07:37 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_slab_from_cut_sandstone_stonecutting": {
+    "criteria": {
+      "has_cut_sandstone": "2026-12-06 03:09:53 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/sandstone_warp_pad": {
+    "criteria": {
+      "has_cut_sandstone": "2026-12-06 03:09:53 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cut_sandstone_slab": {
+    "criteria": {
+      "has_cut_sandstone": "2026-12-06 03:09:53 +0700"
+    },
+    "done": true
+  },
+  "tensura:otherworldly_biomes": {
+    "criteria": {
+      "desert_of_death": "2026-12-06 03:11:41 +0700"
+    },
+    "done": false
+  },
+  "tensura:shell_lizard": {
+    "criteria": {
+      "armorsaurus_scale": "2026-12-06 03:11:45 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/food/cooked_armorsaurus_meat_from_smoking": {
+    "criteria": {
+      "has_raw_armorsaurus_meat": "2026-12-06 03:11:46 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_armorsaurus_meat_from_smelting": {
+    "criteria": {
+      "has_raw_armorsaurus_meat": "2026-12-06 03:11:46 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/food/cooked_armorsaurus_meat_from_campfire_cooking": {
+    "criteria": {
+      "has_raw_armorsaurus_meat": "2026-12-06 03:11:46 +0700"
+    },
+    "done": true
+  },
+  "tensura:goodnight_spider": {
+    "criteria": {
+      "knight_spider_carapace": "2026-12-06 03:11:55 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/food/cooked_knight_spider_leg_from_campfire_cooking": {
+    "criteria": {
+      "has_knight_spider_leg": "2026-12-06 03:11:56 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/food/dubious_food": {
+    "criteria": {
+      "has_dubious_ingredient": "2026-12-06 03:11:56 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_knight_spider_leg_from_smelting": {
+    "criteria": {
+      "has_knight_spider_leg": "2026-12-06 03:11:56 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/food/cooked_knight_spider_leg_from_smoking": {
+    "criteria": {
+      "has_knight_spider_leg": "2026-12-06 03:11:56 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_electric_chestplate": {
+    "criteria": {
+      "has_item": "2026-12-06 03:12:22 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_electric_boots": {
+    "criteria": {
+      "has_item": "2026-12-06 03:12:22 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_electric_leggings": {
+    "criteria": {
+      "has_item": "2026-12-06 03:12:22 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_electric_helmet": {
+    "criteria": {
+      "has_item": "2026-12-06 03:12:22 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/building_blocks/dragonscales_electric_to_dragonscale_electric": {
+    "criteria": {
+      "has_dragonscales_electric": "2026-12-06 03:12:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lectern": {
+    "criteria": {
+      "has_book": "2026-12-06 03:14:21 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-06 03:14:21 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-06 03:14:21 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/writable_book": {
+    "criteria": {
+      "has_book": "2026-12-06 03:14:21 +0700"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/stackable_book": {
+    "criteria": {
+      "has_stackable_book": "2026-12-06 03:14:21 +0700"
+    },
+    "done": true
+  },
+  "cookingforblockheads:recipes/misc/recipe_book": {
+    "criteria": {
+      "has_book": "2026-12-06 03:14:21 +0700"
+    },
+    "done": true
+  },
+  "artifacts:chest_slayer": {
+    "criteria": {
+      "kill_mimic": "2026-12-06 03:14:54 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:iceandfire/kill_cyclops": {
+    "criteria": {
+      "killed_fire_dragon": "2026-12-06 03:15:51 +0700"
+    },
+    "done": true
+  },
+  "illagerinvasion:recipes/misc/platinum_sheet": {
+    "criteria": {
+      "has_platinum_chunk": "2026-12-06 03:17:53 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/voluntary_exile": {
+    "criteria": {
+      "voluntary_exile": "2026-12-06 03:17:57 +0700"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/strawberry_bag": {
+    "criteria": {
+      "has_strawberry": "2026-12-06 03:20:16 +0700"
+    },
+    "done": true
+  },
+  "bakery:recipes/strawberry_chocolate": {
+    "criteria": {
+      "has_strawberry": "2026-12-06 03:20:16 +0700"
+    },
+    "done": true
+  },
+  "royalvariations:bony_king": {
+    "criteria": {
+      "royal_skeleton": "2026-12-06 03:22:10 +0700"
+    },
+    "done": true
+  },
+  "friendsandfoes:adventure/kill_iceologer": {
+    "criteria": {
+      "killed_iceologer": "2026-12-06 03:22:43 +0700"
+    },
+    "done": true
+  },
+  "friendsandfoes:adventure/the_magicians": {
+    "criteria": {
+      "killed_evoker": "2026-12-06 03:24:35 +0700",
+      "killed_illusioner": "2026-12-06 03:22:48 +0700",
+      "killed_iceologer": "2026-12-06 03:22:43 +0700"
+    },
+    "done": true
+  },
+  "friendsandfoes:adventure/kill_illusioner": {
+    "criteria": {
+      "killed_illusioner": "2026-12-06 03:22:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/hero_of_the_village": {
+    "criteria": {
+      "hero_of_the_village": "2026-12-06 03:27:01 +0700"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/mossy_waystone_from_vines": {
+    "criteria": {
+      "has_waystone": "2026-12-06 03:27:45 +0700"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/mossy_waystone_from_moss_blocks": {
+    "criteria": {
+      "has_waystone": "2026-12-06 03:27:45 +0700"
+    },
+    "done": true
+  },
+  "dungeons_arise:find_bandit_towers": {
+    "criteria": {
+      "location0": "2026-12-06 03:28:11 +0700"
+    },
+    "done": true
+  },
+  "vanillabackport:recipes/misc/iron_nugget_from_blasting": {
+    "criteria": {
+      "has_iron_spear": "2026-12-06 03:30:29 +0700"
+    },
+    "done": true
+  },
+  "vanillabackport:recipes/misc/iron_nugget_from_smelting": {
+    "criteria": {
+      "has_iron_spear": "2026-12-06 03:30:29 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_1_wheat": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_2_wheat": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/pie_crust": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/wheat_dough_from_egg": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "vinery:recipes/basket": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_5_wheat": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/bread": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/hay_block": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_7_wheat": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_6_wheat": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_8_wheat": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_4_wheat": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/flour_from_3_wheat": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "vinery:recipes/straw_hat": {
+    "criteria": {
+      "has_wheat": "2026-12-06 03:31:01 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/dune_armor_trim_smithing_template": {
+    "criteria": {
+      "has_dune_armor_trim_smithing_template": "2026-12-06 03:32:14 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/dune_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-12-06 03:32:14 +0700"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass": {
+    "criteria": {
+      "has_recipe": "2026-12-06 03:33:20 +0700"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass_cobweb": {
+    "criteria": {
+      "has_cobweb": "2026-12-06 03:33:20 +0700"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass_cracked_stone_bricks": {
+    "criteria": {
+      "has_recipe": "2026-12-06 03:33:20 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/slime_block": {
+    "criteria": {
+      "has_slime_ball": "2026-12-06 03:33:29 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/lead": {
+    "criteria": {
+      "has_slime_ball": "2026-12-06 03:33:29 +0700"
+    },
+    "done": true
+  },
+  "twilightforest:recipes/drying/gelatinous_slime_drop": {
+    "criteria": {
+      "has_slime_ball": "2026-12-06 03:33:29 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/sticky_piston": {
+    "criteria": {
+      "has_slime_ball": "2026-12-06 03:33:29 +0700"
+    },
+    "done": true
+  },
+  "mowziesmobs:sneak_grove": {
+    "criteria": {
+      "sneak_grove": "2026-12-06 03:37:22 +0700"
+    },
+    "done": true
+  },
+  "mowziesmobs:kill_umvuthi": {
+    "criteria": {
+      "barako": "2026-12-06 03:37:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_stairs_from_acacia_log_woodcutting": {
+    "criteria": {
+      "has_acacia_log": "2026-12-06 03:39:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stick_from_acacia_log_woodcutting": {
+    "criteria": {
+      "has_acacia_log": "2026-12-06 03:39:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_wood": {
+    "criteria": {
+      "has_log": "2026-12-06 03:39:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_slab_from_acacia_log_woodcutting": {
+    "criteria": {
+      "has_acacia_log": "2026-12-06 03:39:08 +0700"
     },
     "done": true
   },
@@ -7489,72 +7984,6 @@
   "minecraft:recipes/building_blocks/acacia_button_from_acacia_log_woodcutting": {
     "criteria": {
       "has_acacia_log": "2026-12-06 03:39:08 +0700"
-    },
-    "done": true
-  },
-  "dungeons_arise:find_bandit_towers": {
-    "criteria": {
-      "location0": "2026-12-06 03:28:11 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/low_magisteel_nugget_from_blasting_low_magisteel_chestplate": {
-    "criteria": {
-      "has_low_magisteel_chestplate": "2026-12-05 23:19:06 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/sea_lantern": {
-    "criteria": {
-      "has_prismarine_crystals": "2026-12-06 03:45:19 +0700"
-    },
-    "done": true
-  },
-  "mowziesmobs:kill_umvuthi": {
-    "criteria": {
-      "barako": "2026-12-06 03:37:35 +0700"
-    },
-    "done": true
-  },
-  "lootr:100loot": {
-    "criteria": {
-      "opened_100": "2026-12-06 03:01:03 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/gray_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/tide_purple_boots": {
-    "criteria": {
-      "has_item": "2026-12-06 03:44:37 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/sea_serpent_arrow": {
-    "criteria": {
-      "has_item": "2026-12-06 03:44:37 +0700"
-    },
-    "done": true
-  },
-  "tensura:otherworldly_biomes": {
-    "criteria": {
-      "desert_of_death": "2026-12-06 03:11:41 +0700"
-    },
-    "done": false
-  },
-  "minecraft:recipes/building_blocks/green_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/adamantite_nugget_from_smelting_adamantite_leggings": {
-    "criteria": {
-      "has_adamantite_leggings": "2026-12-06 00:05:49 +0700"
     },
     "done": true
   },
@@ -7576,267 +8005,9 @@
     },
     "done": true
   },
-  "twilightforest:recipes/drying/gelatinous_slime_drop": {
-    "criteria": {
-      "has_slime_ball": "2026-12-06 03:33:29 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/low_quality_magic_crystal_bricks_from_low_quality_magic_crystal_block_stonecutting": {
-    "criteria": {
-      "has_low_quality_magic_crystal_block": "2026-12-05 23:06:18 +0700"
-    },
-    "done": true
-  },
-  "tensura:booked_on_magic": {
-    "criteria": {
-      "grimoires": "2026-12-06 03:01:08 +0700"
-    },
-    "done": true
-  },
-  "cookingforblockheads:recipes/decorations/counter": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/prismarine": {
-    "criteria": {
-      "has_prismarine_shard": "2026-12-06 03:45:17 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/high_magisteel_nugget_from_blasting_high_magisteel_helmet": {
-    "criteria": {
-      "has_high_magisteel_helmet": "2026-12-05 23:24:40 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/tide_purple_helmet": {
-    "criteria": {
-      "has_item": "2026-12-06 03:44:37 +0700"
-    },
-    "done": true
-  },
-  "handcrafted:recipes/misc/terracotta_thin_pot": {
-    "criteria": {
-      "has_terracotta_thin_pot": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/stone_brick_stairs": {
-    "criteria": {
-      "has_stone_bricks": "2026-12-06 02:58:35 +0700"
-    },
-    "done": true
-  },
-  "bakery:recipes/strawberry_chocolate": {
-    "criteria": {
-      "has_strawberry": "2026-12-06 03:20:16 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/low_quality_magic_crystal_bricks": {
-    "criteria": {
-      "has_low_quality_magic_crystal_block": "2026-12-05 23:06:18 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/black_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "handcrafted:recipes/misc/terracotta_cup": {
-    "criteria": {
-      "has_terracotta_cup": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "yungscavebiomes:lost_caves": {
-    "criteria": {
-      "lost_caves": "2026-12-06 03:07:37 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/prismarine_slab_from_prismarine_stonecutting": {
-    "criteria": {
-      "has_prismarine": "2026-12-06 03:45:48 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:iceandfire/kill_deathworm": {
-    "criteria": {
-      "killed_fire_dragon": "2026-12-06 02:59:09 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/adamantite_nugget_from_smelting_adamantite_helmet": {
-    "criteria": {
-      "has_adamantite_helmet": "2026-12-06 00:05:49 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/light_blue_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/mossy_stone_brick_slab": {
-    "criteria": {
-      "has_mossy_stone_bricks": "2026-12-06 02:58:35 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/yellow_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/writable_book": {
-    "criteria": {
-      "has_book": "2026-12-06 03:14:21 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/bread": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/hay_block": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
-  "tensura:higher_form": {
-    "criteria": {
-      "awaken": "2026-12-06 01:46:11 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/flour_from_7_wheat": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/prismarine_stairs_from_prismarine_stonecutting": {
-    "criteria": {
-      "has_prismarine": "2026-12-06 03:45:48 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/flour_from_6_wheat": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
-  "explorerscompass:explorers_compass": {
-    "criteria": {
-      "has_recipe": "2026-12-06 03:33:20 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/low_magisteel_nugget_from_blasting_low_magisteel_helmet": {
-    "criteria": {
-      "has_low_magisteel_helmet": "2026-12-05 23:15:00 +0700"
-    },
-    "done": true
-  },
-  "tensura:s_rank": {
-    "criteria": {
-      "ep": "2026-12-05 23:36:07 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/low_magisteel_nugget": {
-    "criteria": {
-      "has_low_magisteel_ingot": "2026-12-05 23:05:43 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/high_magisteel_nugget_from_smelting_high_magisteel_chestplate": {
-    "criteria": {
-      "has_high_magisteel_chestplate": "2026-12-05 23:24:41 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/stone_brick_slab": {
-    "criteria": {
-      "has_stone_bricks": "2026-12-06 02:58:35 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/high_magisteel_nugget_from_blasting_high_magisteel_boots": {
-    "criteria": {
-      "has_high_magisteel_boots": "2026-12-05 23:24:40 +0700"
-    },
-    "done": true
-  },
   "twilightforest:recipes/building_blocks/stonecutting/acacia_log/hollow_acacia_log": {
     "criteria": {
       "has_block": "2026-12-06 03:39:08 +0700"
-    },
-    "done": true
-  },
-  "vanillabackport:recipes/misc/iron_nugget_from_smelting": {
-    "criteria": {
-      "has_iron_spear": "2026-12-06 03:30:29 +0700"
-    },
-    "done": true
-  },
-  "handcrafted:recipes/misc/stackable_book": {
-    "criteria": {
-      "has_stackable_book": "2026-12-06 03:14:21 +0700"
-    },
-    "done": true
-  },
-  "tensura:spirit_protector": {
-    "criteria": {
-      "colossus": "2026-12-06 03:50:55 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/sandstone_warp_pad": {
-    "criteria": {
-      "has_cut_sandstone": "2026-12-06 03:09:53 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/mossy_stone_brick_stairs_from_mossy_stone_brick_stonecutting": {
-    "criteria": {
-      "has_mossy_stone_bricks": "2026-12-06 02:58:35 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/building_blocks/low_magisteel_blockfrom_low_magisteel_ingot": {
-    "criteria": {
-      "has_low_magisteel_ingot": "2026-12-05 23:05:43 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_electric_helmet": {
-    "criteria": {
-      "has_item": "2026-12-06 03:12:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/brown_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/mossy_stone_brick_slab_from_mossy_stone_brick_stonecutting": {
-    "criteria": {
-      "has_mossy_stone_bricks": "2026-12-06 02:58:35 +0700"
     },
     "done": true
   },
@@ -7846,323 +8017,27 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/stone_brick_wall": {
-    "criteria": {
-      "has_stone_bricks": "2026-12-06 02:58:36 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/prismarine_wall_from_prismarine_stonecutting": {
-    "criteria": {
-      "has_prismarine": "2026-12-06 03:45:48 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/yellow_glazed_terracotta": {
-    "criteria": {
-      "has_yellow_terracotta": "2026-12-06 02:58:38 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/dune_armor_trim_smithing_template_smithing_trim": {
-    "criteria": {
-      "has_smithing_trim_template": "2026-12-06 03:32:14 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_armorsaurus_meat_from_smelting": {
-    "criteria": {
-      "has_raw_armorsaurus_meat": "2026-12-06 03:11:46 +0700"
-    },
-    "done": true
-  },
-  "friendsandfoes:adventure/the_magicians": {
-    "criteria": {
-      "killed_evoker": "2026-12-06 03:24:35 +0700",
-      "killed_illusioner": "2026-12-06 03:22:48 +0700",
-      "killed_iceologer": "2026-12-06 03:22:43 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/cracked_stone_bricks": {
-    "criteria": {
-      "has_stone_bricks": "2026-12-06 02:58:36 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/stone_brick_stairs_from_stone_bricks_stonecutting": {
-    "criteria": {
-      "has_stone_bricks": "2026-12-06 02:58:36 +0700"
-    },
-    "done": true
-  },
-  "tensura:ss_rank": {
-    "criteria": {
-      "ep": "2026-12-06 01:48:29 +0700"
-    },
-    "done": true
-  },
-  "cookingforblockheads:recipes/misc/recipe_book": {
-    "criteria": {
-      "has_book": "2026-12-06 03:14:21 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/building_blocks/dragonscales_electric_to_dragonscale_electric": {
-    "criteria": {
-      "has_dragonscales_electric": "2026-12-06 03:12:22 +0700"
-    },
-    "done": true
-  },
-  "waystones:recipes/decorations/mossy_waystone_from_vines": {
-    "criteria": {
-      "has_waystone": "2026-12-06 03:27:45 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/tide_purple_leggings": {
-    "criteria": {
-      "has_item": "2026-12-06 03:44:37 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:iceandfire/kill_cyclops": {
-    "criteria": {
-      "killed_fire_dragon": "2026-12-06 03:15:51 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/low_magisteel_nugget_from_blasting_low_magisteel_boots": {
-    "criteria": {
-      "has_low_magisteel_boots": "2026-12-05 23:15:02 +0700"
-    },
-    "done": true
-  },
-  "twilightforest:recipes/drying/drying/sponge": {
-    "criteria": {
-      "has_wet_sponge": "2026-12-06 03:45:52 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/chiseled_stone_bricks": {
-    "criteria": {
-      "has_tag": "2026-12-06 02:58:35 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/red_sandstone": {
-    "criteria": {
-      "has_sand": "2026-12-06 03:02:53 +0700"
-    },
-    "done": true
-  },
-  "block_factorys_bosses:recipes/combat/kraken_trident": {
-    "criteria": {
-      "has_item": "2026-12-06 03:44:48 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/prismarine_wall": {
-    "criteria": {
-      "has_prismarine": "2026-12-06 03:45:48 +0700"
-    },
-    "done": true
-  },
-  "illagerinvasion:recipes/misc/platinum_sheet": {
-    "criteria": {
-      "has_platinum_chunk": "2026-12-06 03:17:53 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/food/cooked_armorsaurus_meat_from_campfire_cooking": {
-    "criteria": {
-      "has_raw_armorsaurus_meat": "2026-12-06 03:11:46 +0700"
-    },
-    "done": true
-  },
-  "handcrafted:recipes/misc/terracotta_bowl": {
-    "criteria": {
-      "has_terracotta_bowl": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_amythest_boots": {
-    "criteria": {
-      "has_item": "2026-12-06 02:30:00 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/cut_sandstone_slab": {
-    "criteria": {
-      "has_cut_sandstone": "2026-12-06 03:09:53 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/purple_terracotta": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/dark_prismarine": {
-    "criteria": {
-      "has_prismarine_shard": "2026-12-06 03:45:17 +0700"
-    },
-    "done": true
-  },
-  "minecraft:adventure/hero_of_the_village": {
-    "criteria": {
-      "hero_of_the_village": "2026-12-06 03:27:01 +0700"
-    },
-    "done": true
-  },
-  "explorerscompass:explorers_compass_cobweb": {
-    "criteria": {
-      "has_cobweb": "2026-12-06 03:33:20 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/flour_from_8_wheat": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
-  "waystones:recipes/decorations/mossy_waystone_from_moss_blocks": {
-    "criteria": {
-      "has_waystone": "2026-12-06 03:27:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/stone_brick_wall_from_stone_bricks_stonecutting": {
-    "criteria": {
-      "has_stone_bricks": "2026-12-06 02:58:36 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_black_chestplate": {
-    "criteria": {
-      "has_item": "2026-12-06 02:59:42 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/flour_from_4_wheat": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/flour_from_3_wheat": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
-  "block_factorys_bosses:recipes/combat/undying_tentacle": {
-    "criteria": {
-      "has_item": "2026-12-06 03:44:48 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/combat/armor_copper_chestplate": {
-    "criteria": {
-      "has_item": "2026-12-06 03:47:19 +0700"
-    },
-    "done": true
-  },
-  "handcrafted:recipes/misc/terracotta_thick_pot": {
-    "criteria": {
-      "has_terracotta_thick_pot": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/misc/high_magisteel_bone_golem": {
-    "criteria": {
-      "has_high_magisteel_ingot": "2026-12-05 23:12:13 +0700"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/stripped_acacia_log_from_acacia_log_woodcutting": {
     "criteria": {
       "has_acacia_log": "2026-12-06 03:39:08 +0700"
     },
     "done": true
   },
-  "explorerscompass:explorers_compass_cracked_stone_bricks": {
-    "criteria": {
-      "has_recipe": "2026-12-06 03:33:20 +0700"
-    },
-    "done": true
-  },
-  "friendsandfoes:adventure/kill_illusioner": {
-    "criteria": {
-      "killed_illusioner": "2026-12-06 03:22:48 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/sticky_piston": {
-    "criteria": {
-      "has_slime_ball": "2026-12-06 03:33:29 +0700"
-    },
-    "done": true
-  },
-  "vinery:recipes/straw_hat": {
-    "criteria": {
-      "has_wheat": "2026-12-06 03:31:01 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/misc/low_magisteel_bone_golem": {
-    "criteria": {
-      "has_low_magisteel_ingot": "2026-12-05 23:05:43 +0700"
-    },
-    "done": true
-  },
-  "tensura:recipes/food/cooked_knight_spider_leg_from_smoking": {
-    "criteria": {
-      "has_knight_spider_leg": "2026-12-06 03:11:56 +0700"
-    },
-    "done": true
-  },
-  "cookingforblockheads:recipes/decorations/cabinet": {
-    "criteria": {
-      "has_terracotta": "2026-12-06 02:58:45 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/low_quality_magic_crystal_slab_from_low_quality_magic_crystal_block_stonecutting": {
-    "criteria": {
-      "has_low_quality_magic_crystal_block": "2026-12-05 23:06:18 +0700"
-    },
-    "done": true
-  },
-  "tensura:shell_lizard": {
-    "criteria": {
-      "armorsaurus_scale": "2026-12-06 03:11:45 +0700"
-    },
-    "done": true
-  },
-  "iceandfire:recipes/building_blocks/dragonscales_amythest_to_dragonscale_amythest": {
-    "criteria": {
-      "has_dragonscales_amethyst": "2026-12-06 02:30:00 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/prismarine_stairs": {
-    "criteria": {
-      "has_prismarine": "2026-12-06 03:45:48 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/adamantite_nugget_from_blasting_adamantite_helmet": {
-    "criteria": {
-      "has_adamantite_helmet": "2026-12-06 00:05:49 +0700"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/stripped_acacia_wood_from_acacia_log_woodcutting": {
     "criteria": {
       "has_acacia_log": "2026-12-06 03:39:08 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bowl_from_acacia_log_woodcutting": {
+    "criteria": {
+      "has_acacia_log": "2026-12-06 03:39:08 +0700"
+    },
+    "done": true
+  },
+  "block_factorys_bosses:kill_boss_under_minute": {
+    "criteria": {
+      "kill_boss_under_minute_0": "2026-12-06 03:43:59 +0700"
     },
     "done": true
   },
@@ -8178,39 +8053,159 @@
     },
     "done": false
   },
-  "minecraft:recipes/building_blocks/bowl_from_acacia_log_woodcutting": {
+  "iceandfire:recipes/combat/tide_purple_chestplate": {
     "criteria": {
-      "has_acacia_log": "2026-12-06 03:39:08 +0700"
+      "has_item": "2026-12-06 03:44:37 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/misc/low_magisteel_nugget_from_smelting_low_magisteel_chestplate": {
+  "iceandfire:recipes/building_blocks/sea_serpent_scales_purple_to_sea_serpent_scale_block_purple": {
     "criteria": {
-      "has_low_magisteel_chestplate": "2026-12-05 23:19:06 +0700"
+      "has_sea_serpent_scales_purple": "2026-12-06 03:44:37 +0700"
     },
     "done": true
   },
-  "iceandfire:recipes/combat/armor_amythest_chestplate": {
+  "iceandfire:recipes/combat/tide_trident": {
     "criteria": {
-      "has_item": "2026-12-06 02:30:00 +0700"
+      "has_item": "2026-12-06 03:44:37 +0700"
     },
     "done": true
   },
-  "tensura:high_magisteel": {
+  "iceandfire:recipes/combat/tide_purple_boots": {
     "criteria": {
-      "high_magisteel": "2026-12-05 23:12:13 +0700"
+      "has_item": "2026-12-06 03:44:37 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/misc/adamantite_nugget_from_blasting_adamantite_chestplate": {
+  "iceandfire:recipes/combat/sea_serpent_arrow": {
     "criteria": {
-      "has_adamantite_chestplate": "2026-12-06 00:05:49 +0700"
+      "has_item": "2026-12-06 03:44:37 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/mossy_stone_brick_wall_from_mossy_stone_brick_stonecutting": {
+  "iceandfire:recipes/combat/tide_purple_helmet": {
     "criteria": {
-      "has_mossy_stone_bricks": "2026-12-06 02:58:35 +0700"
+      "has_item": "2026-12-06 03:44:37 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/tide_purple_leggings": {
+    "criteria": {
+      "has_item": "2026-12-06 03:44:37 +0700"
+    },
+    "done": true
+  },
+  "block_factorys_bosses:recipes/combat/kraken_trident": {
+    "criteria": {
+      "has_item": "2026-12-06 03:44:48 +0700"
+    },
+    "done": true
+  },
+  "block_factorys_bosses:recipes/combat/undying_tentacle": {
+    "criteria": {
+      "has_item": "2026-12-06 03:44:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/prismarine_bricks": {
+    "criteria": {
+      "has_prismarine_shard": "2026-12-06 03:45:17 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/prismarine": {
+    "criteria": {
+      "has_prismarine_shard": "2026-12-06 03:45:17 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dark_prismarine": {
+    "criteria": {
+      "has_prismarine_shard": "2026-12-06 03:45:17 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sea_lantern": {
+    "criteria": {
+      "has_prismarine_crystals": "2026-12-06 03:45:19 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/prismarine_slab": {
+    "criteria": {
+      "has_prismarine": "2026-12-06 03:45:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/prismarine_slab_from_prismarine_stonecutting": {
+    "criteria": {
+      "has_prismarine": "2026-12-06 03:45:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/prismarine_stairs_from_prismarine_stonecutting": {
+    "criteria": {
+      "has_prismarine": "2026-12-06 03:45:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/prismarine_wall_from_prismarine_stonecutting": {
+    "criteria": {
+      "has_prismarine": "2026-12-06 03:45:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/prismarine_wall": {
+    "criteria": {
+      "has_prismarine": "2026-12-06 03:45:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/prismarine_stairs": {
+    "criteria": {
+      "has_prismarine": "2026-12-06 03:45:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/sponge": {
+    "criteria": {
+      "has_wet_sponge": "2026-12-06 03:45:52 +0700"
+    },
+    "done": true
+  },
+  "twilightforest:recipes/drying/drying/sponge": {
+    "criteria": {
+      "has_wet_sponge": "2026-12-06 03:45:52 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:iceandfire/kill_stymphalian_bird": {
+    "criteria": {
+      "killed_fire_dragon": "2026-12-06 03:46:31 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/building_blocks/dragonscales_copper_to_dragonscale_copper": {
+    "criteria": {
+      "has_dragonscales_copper": "2026-12-06 03:47:19 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_copper_helmet": {
+    "criteria": {
+      "has_item": "2026-12-06 03:47:19 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_copper_boots": {
+    "criteria": {
+      "has_item": "2026-12-06 03:47:19 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_copper_chestplate": {
+    "criteria": {
+      "has_item": "2026-12-06 03:47:19 +0700"
     },
     "done": true
   },
@@ -8220,15 +8215,123 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/adamantite_nugget_from_blasting_adamantite_leggings": {
+  "royalvariations:teleporting_king": {
     "criteria": {
-      "has_adamantite_leggings": "2026-12-06 00:05:49 +0700"
+      "royal_enderman": "2026-12-06 03:49:25 +0700"
     },
     "done": true
   },
-  "iceandfire:recipes/combat/armor_black_helmet": {
+  "tensura:spirit_protector": {
     "criteria": {
-      "has_item": "2026-12-06 02:59:42 +0700"
+      "colossus": "2026-12-06 03:50:55 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/misc/pure_magisteel_ingotfrom_pure_magisteel_block": {
+    "criteria": {
+      "has_pure_magisteel_block": "2026-12-06 03:50:57 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/combat/silver_boots": {
+    "criteria": {
+      "has_silver_ingot": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/tools/silver_axe": {
+    "criteria": {
+      "has_diamond": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/tools/silver_pickaxe": {
+    "criteria": {
+      "has_diamond": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/pitchfork": {
+    "criteria": {
+      "has_iron_nugget": "2026-12-06 04:24:02 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/combat/silver_sword": {
+    "criteria": {
+      "has_diamond": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/combat/silver_chestplate": {
+    "criteria": {
+      "has_silver_ingot": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_ingot_from_nuggets": {
+    "criteria": {
+      "has_iron_nugget": "2026-12-06 04:24:02 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/combat/silver_helmet": {
+    "criteria": {
+      "has_silver_ingot": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:acquire_silverware": {
+    "criteria": {
+      "silver": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/combat/silver_leggings": {
+    "criteria": {
+      "has_silver_ingot": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/tools/silver_shovel": {
+    "criteria": {
+      "has_diamond": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:monstrous_diet": {
+    "criteria": {
+      "zane_blood": "2026-12-06 04:33:39 +0700"
+    },
+    "done": false
+  },
+  "minecraft:recipes/misc/silver_nugget": {
+    "criteria": {
+      "has_silver_ingot": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/silver_blockfrom_silver_ingot": {
+    "criteria": {
+      "has_silver_ingot": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/tools/silver_hoe": {
+    "criteria": {
+      "has_diamond": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/tools/silver_sickle": {
+    "criteria": {
+      "has_material_for_silver_sickle": "2026-12-06 04:30:11 +0700"
+    },
+    "done": true
+  },
+  "block_factorys_bosses:recipes/building_blocks/lighting/wall_torch": {
+    "criteria": {
+      "has_item": "2026-12-06 04:24:02 +0700"
     },
     "done": true
   },
