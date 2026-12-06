@@ -2,6 +2,7 @@
   "mxp": 0,
   "completed": [
     "trbeyond:repeatable_material_greater_daemon_essence",
+    "trbeyond:daily_day_10_direwolf_1",
     "trbeyond:daily_day_9_slime_1"
   ],
   "repeatable_timers": {
@@ -28,6 +29,10 @@
       "progress": {}
     },
     {
+      "questId": "trbeyond:daily_day_10_phantaspore_3",
+      "progress": {}
+    },
+    {
       "questId": "trbeyond:repeatable_skill_folgen",
       "progress": {}
     },
@@ -44,20 +49,8 @@
       "progress": {}
     },
     {
-      "questId": "trbeyond:daily_day_9_hell_caterpillar_3",
-      "progress": {
-        "kill_hell_caterpillar_9_3": 1
-      }
-    },
-    {
       "questId": "trbeyond:rep_sub_slime_harvest_1",
       "progress": {}
-    },
-    {
-      "questId": "trbeyond:daily_day_9_landfish_2",
-      "progress": {
-        "kill_landfish_9_2": 1
-      }
     },
     {
       "questId": "trbeyond:repeatable_skill_kyoya_tachibana",
@@ -104,6 +97,12 @@
       "progress": {}
     },
     {
+      "questId": "trbeyond:daily_day_10_direwolf_1",
+      "progress": {
+        "kill_direwolf_10_1": 5
+      }
+    },
+    {
       "questId": "trbeyond:mxp_chest_3",
       "progress": {}
     },
@@ -140,6 +139,10 @@
       "progress": {}
     },
     {
+      "questId": "trbeyond:daily_day_10_hell_moth_2",
+      "progress": {}
+    },
+    {
       "questId": "trbeyond:rep_sub_disaster_corrosion_1",
       "progress": {}
     },
@@ -162,12 +165,6 @@
     {
       "questId": "trbeyond:repeatable_material_beast_gnome_essence",
       "progress": {}
-    },
-    {
-      "questId": "trbeyond:daily_day_9_slime_1",
-      "progress": {
-        "kill_slime_9_1": 10
-      }
     },
     {
       "questId": "trbeyond:rep_sub_centipede_shock_1",

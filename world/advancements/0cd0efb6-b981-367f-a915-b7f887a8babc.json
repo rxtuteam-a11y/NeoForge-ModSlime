@@ -49,6 +49,7 @@
       "shrubland": "2026-12-04 15:17:52 +0700",
       "dry_bushland": "2026-12-05 17:58:30 +0700",
       "pine_taiga": "2026-12-04 15:38:11 +0700",
+      "sparse_rainforest": "2026-12-06 13:21:10 +0700",
       "magnolia_woodland": "2026-12-04 15:20:17 +0700",
       "muddy_river": "2026-12-04 15:36:46 +0700",
       "autumnal_maple_forest": "2026-12-05 18:30:17 +0700",
@@ -58,15 +59,18 @@
       "cold_river": "2026-12-04 15:38:02 +0700",
       "rocky_reef": "2026-12-05 18:25:36 +0700",
       "poppy_fields": "2026-12-04 15:17:45 +0700",
+      "baobab_savanna": "2026-12-06 13:27:55 +0700",
       "grassy_beach": "2026-12-05 18:23:49 +0700",
       "prairie": "2026-12-05 17:58:44 +0700",
       "grassland": "2026-12-05 19:09:22 +0700",
       "blackwood_taiga": "2026-12-06 00:16:43 +0700",
       "flower_fields": "2026-12-04 15:17:32 +0700",
+      "gravel_beach": "2026-12-06 13:21:01 +0700",
       "orchard": "2026-12-04 15:17:22 +0700",
       "highland_fields": "2026-12-05 18:27:24 +0700",
       "frozen_pine_taiga": "2026-11-30 17:06:41 +0700",
       "maple_forest": "2026-12-04 18:03:35 +0700",
+      "rainforest": "2026-12-06 13:21:27 +0700",
       "clover_plains": "2026-12-04 15:19:26 +0700",
       "outback": "2026-12-05 18:25:20 +0700"
     },
@@ -80,6 +84,7 @@
       "shrubland": "2026-12-04 15:17:52 +0700",
       "dry_bushland": "2026-12-05 17:58:30 +0700",
       "pine_taiga": "2026-12-04 15:38:11 +0700",
+      "sparse_rainforest": "2026-12-06 13:21:10 +0700",
       "magnolia_woodland": "2026-12-04 15:20:17 +0700",
       "muddy_river": "2026-12-04 15:36:46 +0700",
       "autumnal_maple_forest": "2026-12-05 18:30:17 +0700",
@@ -89,15 +94,18 @@
       "cold_river": "2026-12-04 15:38:02 +0700",
       "rocky_reef": "2026-12-05 18:25:36 +0700",
       "poppy_fields": "2026-12-04 15:17:45 +0700",
+      "baobab_savanna": "2026-12-06 13:27:55 +0700",
       "grassy_beach": "2026-12-05 18:23:49 +0700",
       "prairie": "2026-12-05 17:58:44 +0700",
       "grassland": "2026-12-05 19:09:22 +0700",
       "blackwood_taiga": "2026-12-06 00:16:43 +0700",
       "flower_fields": "2026-12-04 15:17:32 +0700",
+      "gravel_beach": "2026-12-06 13:21:01 +0700",
       "orchard": "2026-12-04 15:17:22 +0700",
       "highland_fields": "2026-12-05 18:27:24 +0700",
       "frozen_pine_taiga": "2026-11-30 17:06:41 +0700",
       "maple_forest": "2026-12-04 18:03:35 +0700",
+      "rainforest": "2026-12-06 13:21:27 +0700",
       "clover_plains": "2026-12-04 15:19:26 +0700",
       "outback": "2026-12-05 18:25:20 +0700"
     },
@@ -386,9 +394,11 @@
   "tensura:unholy_tourism": {
     "criteria": {
       "underworld_sands": "2026-11-30 17:06:59 +0700",
-      "underworld_barrens": "2026-12-06 08:47:05 +0700"
+      "underworld_red_sands": "2026-12-06 11:27:32 +0700",
+      "underworld_barrens": "2026-12-06 08:47:05 +0700",
+      "underworld_spikes": "2026-12-06 11:42:48 +0700"
     },
-    "done": false
+    "done": true
   },
   "minecraft:adventure/root": {
     "criteria": {
@@ -596,30 +606,32 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
-      "minecraft:badlands": "2026-12-05 18:25:14 +0700",
+      "minecraft:cold_ocean": "2026-12-06 13:33:32 +0700",
       "minecraft:snowy_slopes": "2026-12-05 18:05:25 +0700",
-      "minecraft:beach": "2026-12-04 15:18:34 +0700",
-      "minecraft:dark_forest": "2026-12-04 15:36:58 +0700",
       "minecraft:forest": "2026-12-04 15:19:32 +0700",
       "minecraft:taiga": "2026-12-04 15:38:50 +0700",
+      "minecraft:deep_ocean": "2026-12-06 13:28:10 +0700",
+      "minecraft:desert": "2026-12-04 18:10:30 +0700",
+      "minecraft:ocean": "2026-12-04 15:36:57 +0700",
+      "minecraft:jungle": "2026-12-05 18:22:08 +0700",
+      "minecraft:cherry_grove": "2026-12-04 15:36:10 +0700",
+      "minecraft:sunflower_plains": "2026-12-05 18:15:41 +0700",
+      "minecraft:birch_forest": "2026-12-05 18:19:26 +0700",
+      "minecraft:windswept_hills": "2026-12-04 15:16:43 +0700",
+      "minecraft:deep_lukewarm_ocean": "2026-12-05 18:21:36 +0700",
+      "minecraft:badlands": "2026-12-05 18:25:14 +0700",
+      "minecraft:beach": "2026-12-04 15:18:34 +0700",
+      "minecraft:dark_forest": "2026-12-04 15:36:58 +0700",
       "minecraft:sparse_jungle": "2026-12-05 19:11:11 +0700",
       "minecraft:river": "2026-12-04 15:16:36 +0700",
       "minecraft:lukewarm_ocean": "2026-12-05 17:58:51 +0700",
       "minecraft:stony_shore": "2026-12-04 15:36:48 +0700",
       "minecraft:frozen_peaks": "2026-12-05 18:05:29 +0700",
       "minecraft:old_growth_birch_forest": "2026-12-04 15:36:43 +0700",
-      "minecraft:desert": "2026-12-04 18:10:30 +0700",
-      "minecraft:ocean": "2026-12-04 15:36:57 +0700",
-      "minecraft:jungle": "2026-12-05 18:22:08 +0700",
-      "minecraft:cherry_grove": "2026-12-04 15:36:10 +0700",
-      "minecraft:sunflower_plains": "2026-12-05 18:15:41 +0700",
       "minecraft:grove": "2026-12-05 18:31:09 +0700",
       "minecraft:meadow": "2026-12-05 18:30:44 +0700",
-      "minecraft:birch_forest": "2026-12-05 18:19:26 +0700",
-      "minecraft:windswept_hills": "2026-12-04 15:16:43 +0700",
       "minecraft:savanna": "2026-12-05 18:22:32 +0700",
-      "minecraft:plains": "2026-12-04 15:16:27 +0700",
-      "minecraft:deep_lukewarm_ocean": "2026-12-05 18:21:36 +0700"
+      "minecraft:plains": "2026-12-04 15:16:27 +0700"
     },
     "done": false
   },
@@ -1805,13 +1817,14 @@
       "minecraft:pillager": "2026-12-06 00:11:11 +0700",
       "minecraft:skeleton": "2026-12-04 18:49:42 +0700",
       "minecraft:phantom": "2026-12-06 01:17:20 +0700",
-      "minecraft:vindicator": "2026-12-06 00:11:11 +0700",
       "minecraft:zombified_piglin": "2026-12-04 18:43:23 +0700",
-      "minecraft:enderman": "2026-12-04 15:44:00 +0700",
       "minecraft:witch": "2026-12-06 00:18:17 +0700",
+      "minecraft:vindicator": "2026-12-06 00:11:11 +0700",
+      "minecraft:enderman": "2026-12-04 15:44:00 +0700",
       "minecraft:spider": "2026-12-06 00:20:42 +0700",
       "minecraft:zombie": "2026-12-05 18:33:54 +0700",
       "minecraft:creeper": "2026-12-06 00:25:51 +0700",
+      "minecraft:drowned": "2026-12-06 13:19:13 +0700",
       "minecraft:zombie_villager": "2026-12-06 00:22:33 +0700",
       "minecraft:evoker": "2026-12-06 00:18:32 +0700"
     },
@@ -3762,15 +3775,135 @@
     },
     "done": true
   },
-  "yungscavebiomes:recipes/building_blocks/brittle_sandstone": {
+  "minecraft:recipes/building_blocks/polished_deepslate_from_cobbled_deepslate_stonecutting": {
     "criteria": {
-      "has_sand": "2026-12-06 08:54:29 +0700"
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/lime_concrete_powder": {
+  "minecraft:recipes/decorations/cobbled_deepslate_wall": {
     "criteria": {
-      "has_sand": "2026-12-06 08:54:29 +0700"
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_deepslate_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_deepslate_slab_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobbled_deepslate_stairs": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_bricks_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tile_stairs_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobbled_deepslate_slab": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_deepslate_stairs_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/deepslate_brick_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobbled_deepslate_slab_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tile_slab_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/deepslate_tile_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_brick_stairs_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_deepslate_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobbled_deepslate_wall_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cobbled_deepslate_stairs_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_brick_slab_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tiles_from_cobbled_deepslate_stonecutting": {
+    "criteria": {
+      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+    },
+    "done": true
+  },
+  "tensura:hella_cool": {
+    "criteria": {
+      "daemons": "2026-12-06 08:41:51 +0700"
+    },
+    "done": true
+  },
+  "tensura:name_a_mob": {
+    "criteria": {
+      "name": "2026-12-06 08:41:51 +0700"
     },
     "done": true
   },
@@ -3780,9 +3913,45 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/polished_deepslate_from_cobbled_deepslate_stonecutting": {
+  "minecraft:recipes/building_blocks/quartz_pillar": {
     "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+      "has_quartz_pillar": "2026-12-06 08:54:21 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/quartz_slab": {
+    "criteria": {
+      "has_quartz_pillar": "2026-12-06 08:54:21 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_quartz_block": {
+    "criteria": {
+      "has_quartz_pillar": "2026-12-06 08:54:21 +0700"
+    },
+    "done": true
+  },
+  "tensura:recipes/building_blocks/quartz_warp_pad": {
+    "criteria": {
+      "has_quartz_pillar": "2026-12-06 08:54:21 +0700"
+    },
+    "done": true
+  },
+  "netherexp:recipes/quartz/chiseled_quartz_pillar": {
+    "criteria": {
+      "has_item": "2026-12-06 08:54:21 +0700"
+    },
+    "done": true
+  },
+  "yungscavebiomes:recipes/building_blocks/brittle_sandstone": {
+    "criteria": {
+      "has_sand": "2026-12-06 08:54:29 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lime_concrete_powder": {
+    "criteria": {
+      "has_sand": "2026-12-06 08:54:29 +0700"
     },
     "done": true
   },
@@ -3816,42 +3985,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/cobbled_deepslate_wall": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/polished_deepslate_wall_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/quartz_pillar": {
-    "criteria": {
-      "has_quartz_pillar": "2026-12-06 08:54:21 +0700"
-    },
-    "done": true
-  },
-  "tensura:hella_cool": {
-    "criteria": {
-      "daemons": "2026-12-06 08:41:51 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/polished_deepslate_slab_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/cobbled_deepslate_stairs": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/yellow_concrete_powder": {
     "criteria": {
       "has_sand": "2026-12-06 08:54:29 +0700"
@@ -3861,30 +3994,6 @@
   "minecraft:recipes/building_blocks/sandstone": {
     "criteria": {
       "has_sand": "2026-12-06 08:54:29 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/deepslate_bricks_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "tensura:name_a_mob": {
-    "criteria": {
-      "name": "2026-12-06 08:41:51 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/deepslate_tile_stairs_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/quartz_slab": {
-    "criteria": {
-      "has_quartz_pillar": "2026-12-06 08:54:21 +0700"
     },
     "done": true
   },
@@ -3906,45 +4015,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/cobbled_deepslate_slab": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/polished_deepslate_stairs_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/deepslate_brick_wall_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/orange_concrete_powder": {
     "criteria": {
       "has_sand": "2026-12-06 08:54:29 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/cobbled_deepslate_slab_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/deepslate_tile_slab_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/deepslate_tile_wall_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
     },
     "done": true
   },
@@ -3957,12 +4030,6 @@
   "minecraft:recipes/building_blocks/light_gray_concrete_powder": {
     "criteria": {
       "has_sand": "2026-12-06 08:54:29 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/deepslate_brick_stairs_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
     },
     "done": true
   },
@@ -3984,63 +4051,51 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/chiseled_deepslate_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/cobbled_deepslate_wall_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/cobbled_deepslate_stairs_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/deepslate": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/chiseled_quartz_block": {
-    "criteria": {
-      "has_quartz_pillar": "2026-12-06 08:54:21 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/deepslate_brick_slab_from_cobbled_deepslate_stonecutting": {
-    "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/gray_concrete_powder": {
     "criteria": {
       "has_sand": "2026-12-06 08:54:29 +0700"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/deepslate_tiles_from_cobbled_deepslate_stonecutting": {
+  "tensura:recipes/food/cooked_megalodon_meat_from_smoking": {
     "criteria": {
-      "has_cobbled_deepslate": "2026-12-06 08:37:22 +0700"
+      "has_raw_megalodon_meat": "2026-12-06 11:57:37 +0700"
     },
     "done": true
   },
-  "tensura:recipes/building_blocks/quartz_warp_pad": {
+  "tensura:recipes/food/cooked_megalodon_meat_from_campfire_cooking": {
     "criteria": {
-      "has_quartz_pillar": "2026-12-06 08:54:21 +0700"
+      "has_raw_megalodon_meat": "2026-12-06 11:57:37 +0700"
     },
     "done": true
   },
-  "netherexp:recipes/quartz/chiseled_quartz_pillar": {
+  "minecraft:recipes/food/cooked_megalodon_meat_from_smelting": {
     "criteria": {
-      "has_item": "2026-12-06 08:54:21 +0700"
+      "has_raw_megalodon_meat": "2026-12-06 11:57:37 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:iceandfire/kill_if_dragon": {
+    "criteria": {
+      "killed_lightning_dragon": "2026-12-06 13:16:19 +0700"
+    },
+    "done": true
+  },
+  "friendsandfoes:adventure/it_bites": {
+    "criteria": {
+      "killed_mauler": "2026-12-06 13:26:18 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/totem_of_undying": {
+    "criteria": {
+      "used_totem": "2026-12-06 14:46:20 +0700"
+    },
+    "done": true
+  },
+  "tensura:explosion": {
+    "criteria": {
+      "magic": "2026-12-06 14:56:24 +0700"
     },
     "done": true
   },

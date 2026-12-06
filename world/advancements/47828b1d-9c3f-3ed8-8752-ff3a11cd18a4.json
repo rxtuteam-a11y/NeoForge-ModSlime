@@ -13152,5 +13152,11 @@
     },
     "done": true
   },
+  "minecraft:story/enchant_item": {
+    "criteria": {
+      "enchanted_item": "2026-12-06 13:06:17 +0700"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
