@@ -1,0 +1,24 @@
+{
+	version: 1
+	uuid: "a51f4f71a17e3335972cb08779607771"
+	name: "GayTrungNien#a51f4f71"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		43B2119895E8B92D: 1L
+	}
+	started: {
+		60724FB59DBB2E08: 1795926731715L
+		43B2119895E8B92D: 1795926731715L
+		4CBE4048C2E3ECF6: 1795926731715L
+		0000000000000001: 1795926731715L
+	}
+	completed: {
+		60724FB59DBB2E08: 1795926731718L
+		43B2119895E8B92D: 1795926731718L
+	}
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}

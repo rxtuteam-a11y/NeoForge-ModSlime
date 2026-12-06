@@ -1,0 +1,24 @@
+{
+	version: 1
+	uuid: "4ca1801b5b2b3119834dad859e481233"
+	name: "Eternatus#4ca1801b"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		43B2119895E8B92D: 1L
+	}
+	started: {
+		60724FB59DBB2E08: 1795927238714L
+		43B2119895E8B92D: 1795927238714L
+		4CBE4048C2E3ECF6: 1795927238714L
+		0000000000000001: 1795927238714L
+	}
+	completed: {
+		60724FB59DBB2E08: 1795927238715L
+		43B2119895E8B92D: 1795927238715L
+	}
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}

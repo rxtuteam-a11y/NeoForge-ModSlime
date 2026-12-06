@@ -1,0 +1,24 @@
+{
+	version: 1
+	uuid: "f7f02f4c246e39fe88e7a8351e14da5e"
+	name: "Kirito3#f7f02f4c"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		43B2119895E8B92D: 1L
+	}
+	started: {
+		60724FB59DBB2E08: 1795927988715L
+		43B2119895E8B92D: 1795927988715L
+		4CBE4048C2E3ECF6: 1795927988715L
+		0000000000000001: 1795927988715L
+	}
+	completed: {
+		60724FB59DBB2E08: 1795927988716L
+		43B2119895E8B92D: 1795927988716L
+	}
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}

@@ -1,0 +1,24 @@
+{
+	version: 1
+	uuid: "7342aacdb3cc3812b64ea4487552307b"
+	name: "colocolo#7342aacd"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		43B2119895E8B92D: 1L
+	}
+	started: {
+		60724FB59DBB2E08: 1795933271705L
+		43B2119895E8B92D: 1795933271705L
+		4CBE4048C2E3ECF6: 1795933271705L
+		0000000000000001: 1795933271705L
+	}
+	completed: {
+		60724FB59DBB2E08: 1795933271705L
+		43B2119895E8B92D: 1795933271705L
+	}
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}
