@@ -4814,5 +4814,11 @@
     },
     "done": true
   },
+  "tensura:master_unique_skill": {
+    "criteria": {
+      "skill": "2026-12-08 05:55:42 +0700"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
