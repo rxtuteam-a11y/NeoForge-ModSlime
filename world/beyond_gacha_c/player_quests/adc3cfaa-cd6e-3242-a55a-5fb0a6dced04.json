@@ -2,8 +2,6 @@
   "mxp": 0,
   "completed": [
     "trbeyond:daily_day_2_slime_1",
-    "trbeyond:boss_elemental_colossus",
-    "trbeyond:boss_orc_disaster",
     "trbeyond:daily_day_1_cattledeer_1",
     "trbeyond:weekly_day_1_arch_daemon_2",
     "trbeyond:daily_day_9_slime_1"
@@ -38,6 +36,10 @@
       }
     },
     {
+      "questId": "trbeyond:daily_day_10_phantaspore_3",
+      "progress": {}
+    },
+    {
       "questId": "trbeyond:repeatable_skill_folgen",
       "progress": {}
     },
@@ -54,15 +56,7 @@
       "progress": {}
     },
     {
-      "questId": "trbeyond:daily_day_9_hell_caterpillar_3",
-      "progress": {}
-    },
-    {
       "questId": "trbeyond:rep_sub_slime_harvest_1",
-      "progress": {}
-    },
-    {
-      "questId": "trbeyond:daily_day_9_landfish_2",
       "progress": {}
     },
     {
@@ -77,9 +71,7 @@
     },
     {
       "questId": "trbeyond:boss_orc_disaster",
-      "progress": {
-        "kill_orc_disaster": 1
-      }
+      "progress": {}
     },
     {
       "questId": "trbeyond:rep_sub_foundational_growth_1",
@@ -120,6 +112,10 @@
       "progress": {}
     },
     {
+      "questId": "trbeyond:daily_day_10_direwolf_1",
+      "progress": {}
+    },
+    {
       "questId": "trbeyond:mxp_chest_3",
       "progress": {}
     },
@@ -155,9 +151,11 @@
     },
     {
       "questId": "trbeyond:boss_elemental_colossus",
-      "progress": {
-        "kill_elemental_colossus": 1
-      }
+      "progress": {}
+    },
+    {
+      "questId": "trbeyond:daily_day_10_hell_moth_2",
+      "progress": {}
     },
     {
       "questId": "trbeyond:rep_sub_disaster_corrosion_1",
@@ -185,12 +183,6 @@
       "questId": "trbeyond:repeatable_material_beast_gnome_essence",
       "progress": {
         "kill_beast_gnome_essence": 1
-      }
-    },
-    {
-      "questId": "trbeyond:daily_day_9_slime_1",
-      "progress": {
-        "kill_slime_9_1": 10
       }
     },
     {
