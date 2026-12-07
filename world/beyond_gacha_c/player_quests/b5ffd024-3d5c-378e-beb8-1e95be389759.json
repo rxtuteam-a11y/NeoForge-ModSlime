@@ -3,14 +3,24 @@
   "completed": [
     "trbeyond:repeatable_material_greater_daemon_essence",
     "trbeyond:boss_elemental_colossus",
+    "trbeyond:repeatable_material_aqua_frog_essence",
     "trbeyond:repeatable_material_salamander_essence",
+    "trbeyond:repeatable_material_feathered_serpent_essence",
+    "trbeyond:daily_day_10_direwolf_1",
+    "trbeyond:repeatable_material_winged_cat_essence",
     "trbeyond:daily_day_9_slime_1",
+    "trbeyond:repeatable_material_beast_gnome_essence",
+    "trbeyond:weekly_day_8_war_gnome_2",
     "trbeyond:daily_day_5_cattledeer_3"
   ],
   "repeatable_timers": {
     "trbeyond:repeatable_material_greater_daemon_essence": 14987843,
+    "trbeyond:boss_elemental_colossus": 15078610,
+    "trbeyond:repeatable_material_aqua_frog_essence": 16622215,
     "trbeyond:repeatable_material_salamander_essence": 14995638,
-    "trbeyond:boss_elemental_colossus": 15078610
+    "trbeyond:repeatable_material_feathered_serpent_essence": 16531678,
+    "trbeyond:repeatable_material_winged_cat_essence": 16601763,
+    "trbeyond:repeatable_material_beast_gnome_essence": 16583166
   },
   "active": [
     {
@@ -34,6 +44,10 @@
       "progress": {}
     },
     {
+      "questId": "trbeyond:daily_day_10_phantaspore_3",
+      "progress": {}
+    },
+    {
       "questId": "trbeyond:repeatable_skill_folgen",
       "progress": {}
     },
@@ -50,15 +64,7 @@
       "progress": {}
     },
     {
-      "questId": "trbeyond:daily_day_9_hell_caterpillar_3",
-      "progress": {}
-    },
-    {
       "questId": "trbeyond:rep_sub_slime_harvest_1",
-      "progress": {}
-    },
-    {
-      "questId": "trbeyond:daily_day_9_landfish_2",
       "progress": {}
     },
     {
@@ -79,7 +85,9 @@
     },
     {
       "questId": "trbeyond:repeatable_material_feathered_serpent_essence",
-      "progress": {}
+      "progress": {
+        "kill_feathered_serpent_essence": 10
+      }
     },
     {
       "questId": "trbeyond:rep_sub_venomous_cleanup_1",
@@ -100,12 +108,18 @@
     {
       "questId": "trbeyond:repeatable_material_winged_cat_essence",
       "progress": {
-        "kill_winged_cat_essence": 9
+        "kill_winged_cat_essence": 10
       }
     },
     {
       "questId": "trbeyond:mxp_chest_4",
       "progress": {}
+    },
+    {
+      "questId": "trbeyond:daily_day_10_direwolf_1",
+      "progress": {
+        "kill_direwolf_10_1": 5
+      }
     },
     {
       "questId": "trbeyond:mxp_chest_3",
@@ -125,7 +139,9 @@
     },
     {
       "questId": "trbeyond:weekly_day_8_war_gnome_2",
-      "progress": {}
+      "progress": {
+        "kill_war_gnome_weekly_8_2": 1
+      }
     },
     {
       "questId": "trbeyond:repeatable_skill_mai_furuki",
@@ -146,12 +162,18 @@
       }
     },
     {
+      "questId": "trbeyond:daily_day_10_hell_moth_2",
+      "progress": {}
+    },
+    {
       "questId": "trbeyond:rep_sub_disaster_corrosion_1",
       "progress": {}
     },
     {
       "questId": "trbeyond:repeatable_material_aqua_frog_essence",
-      "progress": {}
+      "progress": {
+        "kill_aqua_frog_essence": 10
+      }
     },
     {
       "questId": "trbeyond:repeatable_material_salamander_essence",
@@ -169,12 +191,8 @@
     },
     {
       "questId": "trbeyond:repeatable_material_beast_gnome_essence",
-      "progress": {}
-    },
-    {
-      "questId": "trbeyond:daily_day_9_slime_1",
       "progress": {
-        "kill_slime_9_1": 10
+        "kill_beast_gnome_essence": 10
       }
     },
     {
