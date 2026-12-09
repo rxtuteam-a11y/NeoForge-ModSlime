@@ -1,10 +1,8 @@
 {
   "mxp": 0,
   "completed": [
-    "trbeyond:repeatable_material_greater_daemon_essence",
     "trbeyond:boss_elemental_colossus",
     "trbeyond:repeatable_material_aqua_frog_essence",
-    "trbeyond:repeatable_material_salamander_essence",
     "trbeyond:repeatable_material_feathered_serpent_essence",
     "trbeyond:daily_day_10_direwolf_1",
     "trbeyond:repeatable_material_winged_cat_essence",
@@ -35,9 +33,7 @@
     },
     {
       "questId": "trbeyond:repeatable_material_greater_daemon_essence",
-      "progress": {
-        "kill_greater_daemon_essence": 10
-      }
+      "progress": {}
     },
     {
       "questId": "trbeyond:repeatable_skill_shin_ryusei",
@@ -177,9 +173,7 @@
     },
     {
       "questId": "trbeyond:repeatable_material_salamander_essence",
-      "progress": {
-        "kill_salamander_essence": 10
-      }
+      "progress": {}
     },
     {
       "questId": "trbeyond:repeatable_material_orc_lord_blood",

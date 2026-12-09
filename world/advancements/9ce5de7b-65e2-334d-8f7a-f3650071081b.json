@@ -47,6 +47,7 @@
       "silver_birch_forest": "2026-11-24 08:38:25 +0700",
       "shrubland": "2026-11-23 13:08:21 +0700",
       "dry_bushland": "2026-11-24 11:52:48 +0700",
+      "old_growth_golden_boreal_taiga": "2026-12-09 21:20:58 +0700",
       "windswept_maple_forest": "2026-11-26 13:04:46 +0700",
       "pine_taiga": "2026-11-24 04:17:24 +0700",
       "sparse_rainforest": "2026-11-24 03:31:14 +0700",
@@ -78,6 +79,7 @@
       "towering_cliffs": "2026-11-24 18:35:56 +0700",
       "chalk_cliffs": "2026-12-01 10:20:45 +0700",
       "infernal_holt": "2026-11-25 19:05:34 +0700",
+      "old_growth_boreal_taiga": "2026-12-09 21:19:40 +0700",
       "bamboo_forest": "2026-11-24 03:18:09 +0700",
       "cold_boreal_taiga": "2026-11-23 13:27:20 +0700",
       "boreal_taiga": "2026-11-26 09:31:41 +0700",
@@ -95,6 +97,7 @@
       "icy_heights": "2026-11-23 13:40:49 +0700",
       "hyacinth_deeps": "2026-11-23 13:35:39 +0700",
       "rainforest": "2026-11-24 03:31:07 +0700",
+      "bioshroom_caves": "2026-12-09 21:22:01 +0700",
       "inferno": "2026-11-25 13:46:48 +0700"
     },
     "done": false
@@ -106,6 +109,7 @@
       "silver_birch_forest": "2026-11-24 08:38:25 +0700",
       "shrubland": "2026-11-23 13:08:21 +0700",
       "dry_bushland": "2026-11-24 11:52:48 +0700",
+      "old_growth_golden_boreal_taiga": "2026-12-09 21:20:58 +0700",
       "windswept_maple_forest": "2026-11-26 13:04:46 +0700",
       "pine_taiga": "2026-11-24 04:17:24 +0700",
       "sparse_rainforest": "2026-11-24 03:31:14 +0700",
@@ -115,6 +119,7 @@
       "autumnal_maple_forest": "2026-11-24 04:15:49 +0700",
       "towering_cliffs": "2026-11-24 18:35:56 +0700",
       "chalk_cliffs": "2026-12-01 10:20:45 +0700",
+      "old_growth_boreal_taiga": "2026-12-09 21:19:40 +0700",
       "bamboo_forest": "2026-11-24 03:18:09 +0700",
       "cold_boreal_taiga": "2026-11-23 13:27:20 +0700",
       "boreal_taiga": "2026-11-26 09:31:41 +0700",
@@ -6665,10 +6670,11 @@
     "criteria": {
       "redstone_caves": "2026-11-24 11:13:59 +0700",
       "prismachasm": "2026-11-24 20:06:39 +0700",
+      "bioshroom_caves": "2026-12-09 21:22:01 +0700",
       "ancient_delta": "2026-11-28 16:52:42 +0700",
       "inferno": "2026-11-25 13:46:48 +0700"
     },
-    "done": false
+    "done": true
   },
   "mowziesmobs:kill_ferrous_wroughtnaut": {
     "criteria": {
@@ -13564,6 +13570,162 @@
   "minecraft:recipes/decorations/honeycomb_block": {
     "criteria": {
       "has_honeycomb": "2026-12-05 21:36:29 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_black_leggings": {
+    "criteria": {
+      "has_item": "2026-12-09 21:28:15 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_sapphire_helmet": {
+    "criteria": {
+      "has_item": "2026-12-09 21:25:22 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/combat/clockstone_leggings": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_black_boots": {
+    "criteria": {
+      "has_item": "2026-12-09 21:28:15 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/building_blocks/dragonscales_black_to_dragonscale_black": {
+    "criteria": {
+      "has_dragonscales_black": "2026-12-09 21:28:15 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/tools/clockstone_axe": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/building_blocks/dragonscales_sapphire_to_dragonscale_sapphire": {
+    "criteria": {
+      "has_dragonscales_sapphire": "2026-12-09 21:25:22 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:root": {
+    "criteria": {
+      "has_clockstone": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/tools/clockstone_shovel": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/building_blocks/temporal_bricks": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/misc/portal_stabilizer": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/combat/clockstone_chestplate": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_sapphire_boots": {
+    "criteria": {
+      "has_item": "2026-12-09 21:25:22 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/combat/clockstone_sword": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/combat/clockstone_shield": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_sapphire_chestplate": {
+    "criteria": {
+      "has_item": "2026-12-09 21:25:22 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/tools/clockstone_hoe": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/combat/clockstone_boots": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_sapphire_leggings": {
+    "criteria": {
+      "has_item": "2026-12-09 21:25:22 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/misc/time_arrow": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/tools/clockstone_pickaxe": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_black_chestplate": {
+    "criteria": {
+      "has_item": "2026-12-09 21:28:15 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/misc/clockstone_block": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/combat/clockstone_helmet": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "chronodawn:recipes/building_blocks/clockwork_block": {
+    "criteria": {
+      "has_item": "2026-12-09 21:20:06 +0700"
+    },
+    "done": true
+  },
+  "iceandfire:recipes/combat/armor_black_helmet": {
+    "criteria": {
+      "has_item": "2026-12-09 21:28:15 +0700"
     },
     "done": true
   },
