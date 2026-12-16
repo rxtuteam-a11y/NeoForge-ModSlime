@@ -6,12 +6,12 @@
   },
   "min": {
     "//": "The lowest possible value for the attribute.",
-    "//default": 0.15,
-    "value": 0.15
+    "//default": 0.0625,
+    "value": 0.0625
   },
   "max": {
     "//": "The highest possible value for the attribute.",
-    "//default": 12.0,
-    "value": 12.0
+    "//default": 16.0,
+    "value": 16.0
   }
 }

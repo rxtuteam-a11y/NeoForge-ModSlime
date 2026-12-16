@@ -1,0 +1,15 @@
+{
+  "_info": "Alteration staffs: Iron Flesh and Ebony Flesh (Ebony Flesh is also used by the Dragon Priest). Seconds and percentages.",
+  "ironFlesh": {
+    "durationSeconds": 20,
+    "cooldownSeconds": 30,
+    "damageReductionPercent": 15,
+    "projectileParryPercent": 50
+  },
+  "ebonyFlesh": {
+    "durationSeconds": 20,
+    "cooldownSeconds": 45,
+    "damageReductionPercent": 25,
+    "projectileParryPercent": 100
+  }
+}

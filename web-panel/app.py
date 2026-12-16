@@ -472,13 +472,13 @@ def ensure_mods_on_linux_bg():
     jar_count = 0
     if os.path.exists(mods_dir):
         jar_count = len([f for f in os.listdir(mods_dir) if f.endswith(".jar")])
-    if jar_count >= 200 and os.path.exists(libs_dir):
+    if jar_count >= 50 and os.path.exists(libs_dir):
         return
     if setup_proc is not None and setup_proc.poll() is None:
         return
 
     append_log(console_lines, "==================================================")
-    append_log(console_lines, "[Cloud Setup] Đang tự động tải gói 266 Mods & Libraries (1.06 GB) từ Google Drive...")
+    append_log(console_lines, "[Cloud Setup] Đang tự động tải bộ mod & Libraries (1.06 GB) từ Google Drive...")
     script = (
         "set -e\n"
         "python3 -m pip install -q gdown\n"
@@ -857,12 +857,12 @@ def start_minecraft_server():
     if is_server_running():
         return False, "Server đang chạy rồi!"
     if setup_proc is not None and setup_proc.poll() is None:
-        return False, "Máy chủ Cloud đang tải gói 266 Mods từ Google Drive, vui lòng đợi vài giây!"
+        return False, "Máy chủ Cloud đang tải bộ mod từ Google Drive, vui lòng đợi vài giây!"
     if platform.system() == "Linux":
         mods_dir = os.path.join(ROOT_DIR, "mods")
-        if not os.path.exists(mods_dir) or len([f for f in os.listdir(mods_dir) if f.endswith(".jar")]) < 200:
+        if not os.path.exists(mods_dir) or len([f for f in os.listdir(mods_dir) if f.endswith(".jar")]) < 50:
             ensure_mods_on_linux_bg()
-            return False, "Đang tải gói 266 Mods từ Google Drive, hãy xem Console và bấm lại sau 30 giây!"
+            return False, "Đang tải bộ mod từ Google Drive, hãy xem Console và bấm lại sau 30 giây!"
 
     global server_stopping, _stop_watchdog_started
     with lock:

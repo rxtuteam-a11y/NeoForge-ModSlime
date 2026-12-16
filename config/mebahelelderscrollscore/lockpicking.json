@@ -1,5 +1,6 @@
 {
   "configVersion": 4,
+  "enabled": true,
   "lockpickDurabilityMultiplier": 1.0,
   "difficultyDurabilityMultipliers": {
     "novice": 2.0,

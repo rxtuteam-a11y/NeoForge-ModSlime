@@ -1,4 +1,5 @@
 {
+  "enabled": true,
   "loverMaxHealthBonus": 2.0,
   "warriorMeleeDamageBonus": 0.5,
   "rangerRangedDamageBonus": 0.5,
