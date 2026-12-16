@@ -1,0 +1,19 @@
+name: Xoá world Tensura cũ (tag sao lưu)
+on:
+  push:
+    branches: [claude/minecraft-server-web-launcher-onal90]
+    paths: [.github/workflows/xoa-world-tensura.yml]
+permissions:
+  contents: write
+jobs:
+  xoa:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh api repos/$GITHUB_REPOSITORY/git/ref/tags/world-tensura-backup >/dev/null 2>&1; then
+            gh api -X DELETE repos/$GITHUB_REPOSITORY/git/refs/tags/world-tensura-backup && echo "Đã xoá tag world-tensura-backup."
+          else
+            echo "Tag không còn."
+          fi
