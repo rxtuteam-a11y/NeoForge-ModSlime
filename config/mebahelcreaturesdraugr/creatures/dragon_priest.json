@@ -1,0 +1,85 @@
+{
+  "chainLightning": {
+    "distances": {
+      "approach": 20.0,
+      "retreat": 9.0
+    },
+    "spellRhythm": {
+      "chainCooldownFactor": 0.6,
+      "sparksCooldownFactor": 1.4,
+      "cloakCooldownFactor": 3.0
+    },
+    "spellChoice": {
+      "chainWeight": 3,
+      "sparksWeight": 1
+    },
+    "chainLightning": {
+      "jumps": 3,
+      "salvoSizeBelow65PercentHealth": 2,
+      "salvoSizeBelow35PercentHealth": 3
+    },
+    "thunderStep": {
+      "triggerDistance": 6.0,
+      "cooldownTicks": 240,
+      "minArrivalDistance": 10.0,
+      "maxArrivalDistance": 14.0
+    },
+    "lightningCloak": {
+      "castDelayFactor": 2.0
+    },
+    "ebonyflesh": {
+      "triggerThresholdFactor": 1.0
+    }
+  },
+  "lightningCloak": {
+    "distances": {
+      "approach": 4.5,
+      "retreat": 2.0
+    },
+    "spellRhythm": {
+      "chainCooldownFactor": 1.6,
+      "sparksCooldownFactor": 1.2,
+      "cloakCooldownFactor": 0.35
+    },
+    "spellChoice": {
+      "chainWeight": 1,
+      "sparksWeight": 1
+    },
+    "lightningCloak": {
+      "radius": 5.5,
+      "castDelayFactor": 0.35,
+      "durationFactor": 1.8,
+      "pullStrength": 0.1,
+      "pullRadius": 9.0
+    },
+    "ebonyflesh": {
+      "triggerThresholdFactor": 0.6,
+      "durationFactor": 1.5,
+      "cooldownFactor": 0.6
+    }
+  },
+  "stormAtronach": {
+    "distances": {
+      "approach": 14.0,
+      "retreat": 8.0,
+      "retreatBonusWithoutAtronach": 4.0
+    },
+    "spellRhythm": {
+      "chainCooldownFactor": 1.2,
+      "sparksCooldownFactor": 0.8,
+      "cloakCooldownFactor": 2.0
+    },
+    "spellChoice": {
+      "chainWeight": 1,
+      "sparksWeight": 2,
+      "sparksWeightWhileAtronachAlive": 2
+    },
+    "ebonyflesh": {
+      "triggerThresholdFactor": 0.8
+    },
+    "atronachs": {
+      "maxAtOnce": 2,
+      "secondOneBelowHealth": 0.4
+    }
+  }
+}
