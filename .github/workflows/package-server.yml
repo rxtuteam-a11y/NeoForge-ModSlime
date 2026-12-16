@@ -1,0 +1,105 @@
+name: Đóng gói toàn bộ server (1 file)
+
+# Gom TOÀN BỘ server thành một file zip để tải về, thêm mod rồi up lên Google Drive:
+#   - Gói gốc trên Drive: mods, libraries, client-mods, disabled-conflicts...
+#   - Bản mới nhất trên GitHub: world, config, kubejs, defaultconfigs, server.properties, ops/whitelist...
+#   - 10 mod nấu ăn đã thêm (extra-mods) -> mods/, mod vá ModSlime Fix -> client-mods/
+# Cấu trúc giữ y như file gốc (thư mục NeoForge-ModSlime/...) nên up lại Drive là server dùng được ngay.
+# Dùng chung khoá với server: nếu server đang bật sẽ đợi server tắt (world đã lưu xong) rồi mới đóng gói.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: modslime-server
+  cancel-in-progress: false
+
+env:
+  GDRIVE_MODS_ID: 1eKZVfJSo0c49VhZMonpZE5kURegY0V16
+  TZ: Asia/Ho_Chi_Minh
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Dọn chỗ trống trên máy (gói server ~8 GB)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost "$AGENT_TOOLSDIRECTORY/PyPy" || true
+          df -h /
+
+      - name: Lấy world & config mới nhất
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Gộp gói gốc (Drive) + dữ liệu mới nhất (GitHub)
+        run: |
+          set -euo pipefail
+          PACK="$RUNNER_TEMP/pack"; OUT="$PACK/NeoForge-ModSlime"; BASE="$RUNNER_TEMP/base"
+          mkdir -p "$OUT" "$BASE"
+          python3 -m pip install -q gdown
+          gdown "$GDRIVE_MODS_ID" -O "$RUNNER_TEMP/base.zip"
+          unzip -q "$RUNNER_TEMP/base.zip" -d "$BASE" && rm -f "$RUNNER_TEMP/base.zip"
+          ROOT="$BASE"
+          if [ "$(ls -A "$ROOT" | wc -l)" = 1 ] && [ -d "$ROOT/$(ls -A "$ROOT")" ]; then ROOT="$ROOT/$(ls -A "$ROOT")"; fi
+          echo "Gói gốc có: $(ls "$ROOT" | tr '\n' ' ')"
+          shopt -s dotglob; mv "$ROOT"/* "$OUT"/; shopt -u dotglob
+          rm -rf "$BASE"
+
+          # Dữ liệu mới nhất trên GitHub đè lên gói gốc (world, config, nhiệm vụ, cài đặt server, web panel...)
+          tar --exclude=./.git -cf - . | tar -xf - -C "$OUT"
+          rm -f "$OUT/world/session.lock"
+
+          # Mod đã thêm sau này
+          mkdir -p "$OUT/mods" "$OUT/client-mods"
+          shopt -s nullglob
+          for j in extra-mods/*.jar; do cp -f "$j" "$OUT/mods/"; done
+          for j in extra-mods/chi-may-choi/*.jar; do cp -f "$j" "$OUT/client-mods/"; done
+          # Mod vá ModSlime Fix (chỉ cho máy người chơi, chống crash VanillaBackport)
+          fix-mod/build.sh "$OUT/libraries" "$OUT/client-mods/modslime-fix-1.0.0.jar" || echo "::warning::Không build được modslime-fix"
+
+          N_MODS=$(ls "$OUT"/mods/*.jar | wc -l); N_CLIENT=$(ls "$OUT"/client-mods/*.jar 2>/dev/null | wc -l)
+          NOW=$(date +'%Y-%m-%d %H:%M')
+          cat > "$OUT/DOC-TRUOC-KHI-SUA.txt" <<TXT
+          TOÀN BỘ SERVER MODSLIME (đóng gói lúc $NOW, giờ Việt Nam)
+          ==============================================================
+          NeoForge 1.21.1 (21.1.267), Java 21.
+          - mods/          : $N_MODS mod chạy trên server (và cũng cần trên máy người chơi)
+          - client-mods/   : $N_CLIENT mod CHỈ dành cho máy người chơi (không bỏ vào mods/ của server)
+          - libraries/     : thư viện NeoForge (giữ nguyên)
+          - world/         : bản đồ mới nhất đã lưu
+          - config/, kubejs/, defaultconfigs/ : cấu hình mod, nhiệm vụ FTB Quests...
+
+          THÊM MOD:
+          1. Bỏ file .jar mod mới (bản NeoForge 1.21.1) vào mods/ (mod chỉ chạy phía người chơi -> client-mods/).
+          2. Nén lại CẢ thư mục NeoForge-ModSlime thành .zip (chuột phải -> Send to -> Compressed (zipped) folder,
+             hoặc 7-Zip), up lên Google Drive, bật chia sẻ "Bất kỳ ai có đường liên kết".
+          3. Gửi link file cho admin để chuyển server sang dùng file mới.
+          Lưu ý: server chỉ lấy mods/ và libraries/ từ file Drive; world thật vẫn được lưu trên GitHub
+          sau mỗi lần chơi, nên chơi tiếp bình thường trong lúc bạn sửa mod.
+          TXT
+          du -sh "$OUT" "$OUT"/* 2>/dev/null | sort -h | tail -12
+          df -h /
+          {
+            echo "### Gói toàn bộ server ($NOW)"
+            echo "- $N_MODS mod server, $N_CLIENT mod chỉ cho máy người chơi"
+            echo "- Dung lượng (chưa nén): $(du -sh "$OUT" | cut -f1)"
+            echo "- Tải ở mục **Artifacts** cuối trang này (cần đăng nhập GitHub)."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Đăng file tải về (1 file zip)
+        uses: actions/upload-artifact@v4
+        with:
+          name: ModSlime-Server-Full
+          path: ${{ runner.temp }}/pack
+          compression-level: 1
+          retention-days: 7
