@@ -3,6 +3,7 @@ on:
   push:
     branches: [claude/minecraft-server-web-launcher-onal90]
     paths: [.github/workflows/xoa-world-tensura.yml]
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
