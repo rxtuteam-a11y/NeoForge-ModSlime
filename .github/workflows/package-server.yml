@@ -55,8 +55,13 @@ jobs:
           shopt -s dotglob; mv "$ROOT"/* "$OUT"/; shopt -u dotglob
           rm -rf "$BASE"
 
-          # Dữ liệu mới nhất trên GitHub đè lên gói gốc (world, config, nhiệm vụ, cài đặt server, web panel...)
-          tar --exclude=./.git -cf - . | tar -xf - -C "$OUT"
+          # Dữ liệu server lấy hoàn toàn theo GitHub (bản thật, mới nhất): xoá bản cũ tương ứng trong gói gốc
+          # trước khi chép, để không lẫn file world/config cũ. Gói gốc chỉ còn đóng góp mods, libraries,
+          # client-mods, disabled-conflicts, patchouli_books...
+          for p in $(ls -A .); do case "$p" in .git|logs) continue;; esac; rm -rf "$OUT/$p"; done
+          # Bỏ đồ thừa: bản sao lưu cũ trước tối ưu, log, báo cáo crash
+          rm -rf "$OUT/backup-truoc-toi-uu" "$OUT/crash-reports" "$OUT/logs" "$OUT/fabricloader.log"
+          tar --exclude=./.git --exclude=./logs -cf - . | tar -xf - -C "$OUT"
           rm -f "$OUT/world/session.lock"
 
           # Mod đã thêm sau này
@@ -87,7 +92,8 @@ jobs:
           Lưu ý: server chỉ lấy mods/ và libraries/ từ file Drive; world thật vẫn được lưu trên GitHub
           sau mỗi lần chơi, nên chơi tiếp bình thường trong lúc bạn sửa mod.
           TXT
-          du -sh "$OUT" "$OUT"/* 2>/dev/null | sort -h | tail -12
+          du -sh "$OUT"/* | sort -h | tail -15
+          du -sh "$OUT"
           df -h /
           {
             echo "### Gói toàn bộ server ($NOW)"
