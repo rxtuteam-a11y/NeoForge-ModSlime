@@ -257,7 +257,7 @@ footer{margin-top:22px;text-align:center;color:var(--faint);font-size:12.5px}
 <div class="wrap">
   <header>
     <div class="logo"><i></i><i></i><b></b></div>
-    <h1>MODSLIME SERVER<small>NeoForge 1.21.1 · 266 mod · bật/tắt ngay trên web</small></h1>
+    <h1>MODSLIME SERVER<small>NeoForge 1.21.1 · Vampires + JOJO · bật/tắt ngay trên web</small></h1>
     <div class="grow"></div>
     <div id="statePill" class="pill"><span class="dot"></span><span id="stateText">Đang kiểm tra…</span></div>
     <button class="iconbtn" id="btnSettings" title="Cài đặt"><svg class="ic"><use href="#i-gear"/></svg><span>Cài đặt</span></button>
@@ -277,7 +277,7 @@ footer{margin-top:22px;text-align:center;color:var(--faint);font-size:12.5px}
         </select>
       </div>
       <ul class="steps hide" id="steps"></ul>
-      <div class="hint" id="powerHint">Bấm bật: GitHub dựng máy chủ, nạp world mới nhất và 266 mod (khoảng 3–5 phút).</div>
+      <div class="hint" id="powerHint">Bấm bật: GitHub dựng máy chủ, nạp world mới nhất và bộ mod (khoảng 3–5 phút).</div>
       <div class="row hide" id="forceRow">
         <button class="btn sm danger" id="btnCancel">Huỷ phiên ngay (không lưu)</button>
         <a class="sub" id="runLink" target="_blank" rel="noopener">Xem trên GitHub ↗</a>
@@ -290,7 +290,7 @@ footer{margin-top:22px;text-align:center;color:var(--faint);font-size:12.5px}
       <a class="dl" href="https://github.com/rxtuteam-a11y/NeoForge-ModSlime/releases/download/client-pack-latest/ModSlime-Client-Full.zip">
         <span class="ico"><svg class="ic"><use href="#i-down"/></svg></span>
         <span><b>Tải trọn gói mod + config cho người chơi</b>
-        <small>Toàn bộ mod đã chỉnh cho máy chơi + mod nấu ăn + nhiệm vụ/cấu hình mới nhất — giải nén, chép đè vào thư mục instance.</small></span>
+        <small>Bộ mod Vampires + JOJO (98 mod) — giải nén, thay thư mục mods trong instance NeoForge 1.21.1.</small></span>
       </a>
       <div class="players" id="playerList"></div>
     </div>
@@ -608,12 +608,12 @@ footer{margin-top:22px;text-align:center;color:var(--faint);font-size:12.5px}
     renderSteps();
 
     let hint;
-    if (running && panel.server_state === "starting") hint = "Server đang nạp 266 mod, thường mất 2–4 phút. Xem console bên phải.";
+    if (running && panel.server_state === "starting") hint = "Server đang nạp mod, thường mất 2–4 phút. Xem console bên phải.";
     else if (running) hint = "Bấm tắt: server báo save-all, lưu world lên GitHub" + (panel.gdrive_enabled ? " và Google Drive" : "") + " rồi mới tắt.";
     else if (panel && panelReachable && panel.cloud_mode) hint = "Phiên GitHub vẫn mở thêm vài phút sau khi tắt: bấm BẬT LẠI để chạy tiếp ngay trên phiên này (không tạo phiên mới). Không bấm gì thì phiên tự đóng.";
     else if (justDispatched() || cloud.state === "queued" || cloud.state === "booting") hint = "GitHub đang dựng máy và nạp mod. Trang tự cập nhật, không cần tải lại.";
     else if (cfg.mode === "cloud" && !cfg.token && !servedByPanel) hint = "Cần GitHub token để bật server: bấm ⚙ Cài đặt.";
-    else hint = "Bấm bật: GitHub dựng máy chủ, nạp world mới nhất và 266 mod (khoảng 3–5 phút).";
+    else hint = "Bấm bật: GitHub dựng máy chủ, nạp world mới nhất và bộ mod (khoảng 3–5 phút).";
     $("powerHint").textContent = hint;
 
     // Game address
