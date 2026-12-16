@@ -1,7 +1,7 @@
 name: ModSlime Cloud Server
 
 # Bật từ trang web (nút "BẬT SERVER") hoặc tab Actions -> Run workflow.
-# Trình tự: tải world từ GitHub -> lấy 266 mod (cache, lần đầu tải Google Drive)
+# Trình tự: tải world từ GitHub -> lấy libraries (cache) + bộ mod trong server-mods/
 # -> chạy Web Panel + NeoForge -> mở đường hầm Cloudflare cho Web Panel và Playit cho game
 # -> ghi địa chỉ vào nhánh server-status để trang web tự tìm thấy
 # -> khi tắt: lưu world lên GitHub (main) và Google Drive (nếu đã cấu hình).
@@ -76,7 +76,7 @@ jobs:
             libraries
           key: modslime-mods-${{ env.GDRIVE_MODS_ID }}-v1
 
-      - name: 3b. Tải 266 mod & libraries từ Google Drive (khi chưa có cache)
+      - name: 3b. Tải libraries từ Google Drive (khi chưa có cache)
         if: steps.dup.outputs.skip != 'true' && steps.modcache.outputs.cache-hit != 'true'
         run: |
           python3 -m pip install -q gdown
@@ -96,12 +96,17 @@ jobs:
             libraries
           key: modslime-mods-${{ env.GDRIVE_MODS_ID }}-v1
 
-      - name: 3d. Thêm mod bổ sung (extra-mods)
+      - name: 3d. Dùng bộ mod server mới (server-mods/ - Vampires + JOJO)
         if: steps.dup.outputs.skip != 'true'
         run: |
-          shopt -s nullglob; jars=(extra-mods/*.jar)
-          if [ ${#jars[@]} -gt 0 ]; then cp -f "${jars[@]}" mods/; echo "Đã thêm ${#jars[@]} mod: ${jars[*]##*/}"; else echo "Không có mod bổ sung."; fi
-
+          # Cache/Drive chỉ còn dùng cho libraries NeoForge 21.1.267; mod lấy từ thư mục server-mods/ trong repo.
+          shopt -s nullglob; jars=(server-mods/*.jar)
+          if [ ${#jars[@]} -gt 0 ]; then
+            rm -rf mods && mkdir mods && cp -f "${jars[@]}" mods/
+            echo "Dùng ${#jars[@]} mod từ server-mods/."
+          else
+            echo "::warning::Không có server-mods/, giữ bộ mod cũ."
+          fi
       - name: 4. Cài cloudflared, playit, rclone
         if: steps.dup.outputs.skip != 'true'
         env:

@@ -23,7 +23,7 @@ Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue
 
 Say '[1/4] Dang tai goi mod (~912 MB), vui long doi...' Yellow
 & curl.exe -L --fail --retry 3 -o $zip $url
-if ($LASTEXITCODE -ne 0 -or -not (Test-Path $zip) -or (Get-Item $zip).Length -lt 800MB) {
+if ($LASTEXITCODE -ne 0 -or -not (Test-Path $zip) -or (Get-Item $zip).Length -lt 300MB) {
     Say 'Tai that bai hoac file khong du dung luong. Kiem tra mang roi chay lai.' Red
     return
 }
@@ -54,13 +54,13 @@ Get-ChildItem (Join-Path $game 'config') -Recurse -File -Include '*-client.toml'
 
 Say '[4/4] Kiem tra...' Yellow
 $n = (Get-ChildItem $mods -Filter *.jar).Count
-$fix = Test-Path (Join-Path $mods 'modslime-fix-1.0.0.jar')
-$vb  = @(Get-ChildItem $mods -Filter 'VanillaBackport-*.jar').Count -gt 0
+$vamp = @(Get-ChildItem $mods -Filter 'Vampirism-*.jar').Count -gt 0
+$jojo = @(Get-ChildItem $mods -Filter 'jojoheavensarrow-*.jar').Count -gt 0
 Say "  So mod: $n" Gray
-if ($fix -and $vb -and $n -ge 270) {
+if ($vamp -and $jojo -and $n -ge 95) {
     Say 'XONG! Mo TLauncher, chon "NeoForge 1.21.1", dat RAM 6-8 GB, roi vao game.' Green
 } else {
-    Say "Co van de: modslime-fix=$fix, VanillaBackport=$vb, so mod=$n. Chup man hinh nay gui cho admin." Red
+    Say "Co van de: Vampirism=$vamp, JOJO=$jojo, so mod=$n. Chup man hinh nay gui cho admin." Red
 }
 Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue
 Remove-Item $zip -Force -ErrorAction SilentlyContinue
