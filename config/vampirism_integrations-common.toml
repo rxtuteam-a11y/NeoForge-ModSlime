@@ -1,0 +1,20 @@
+	[Compatibility.vampirism]
+		enable_compat_vampirism = true
+
+	[Compatibility.biomesoplenty]
+		enable_compat_biomesoplenty = true
+		#Whether sundamage should be applied to vampires in this biome or not
+		disable_sundamage_ominous_woods = true
+
+	[Compatibility.cold_sweat]
+		enable_compat_cold_sweat = true
+		#Grant vampires cold resistance, but decrease heat resistance
+		enableTemperatureVampires = true
+		#Decrease freezing point for vampires by this degree celsius -> Cold resistance
+		# Default: 30.0
+		# Range: 0.0 ~ 100.0
+		vampireColdResistance = 30.0
+		#Decrease the burning point of vampires by this factor -> Heat vulnerability
+		# Default: 0.7
+		# Range: 0.0 ~ 1.0
+		vampireBurningPointModifier = 0.7
