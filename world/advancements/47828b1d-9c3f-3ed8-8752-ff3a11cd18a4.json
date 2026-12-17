@@ -22783,6 +22783,7 @@
       "seasonal_forest": "2026-12-16 23:00:56 +0700",
       "lavender_field": "2026-12-17 00:26:52 +0700",
       "coniferous_forest": "2026-12-16 23:53:47 +0700",
+      "redwood_forest": "2026-12-17 10:17:27 +0700",
       "fir_clearing": "2026-12-16 23:52:55 +0700"
     },
     "done": false
@@ -29674,9 +29675,13 @@
       "minecraft:cold_ocean": "2026-12-17 00:28:55 +0700",
       "minecraft:flower_forest": "2026-12-17 00:32:44 +0700",
       "minecraft:beach": "2026-12-17 00:20:52 +0700",
+      "minecraft:mushroom_fields": "2026-12-17 10:20:16 +0700",
+      "minecraft:forest": "2026-12-17 10:13:00 +0700",
       "minecraft:ocean": "2026-12-17 00:21:10 +0700",
+      "minecraft:deep_ocean": "2026-12-17 09:58:03 +0700",
       "minecraft:sunflower_plains": "2026-12-17 00:21:41 +0700",
       "minecraft:river": "2026-12-16 23:52:51 +0700",
+      "minecraft:stony_shore": "2026-12-17 11:06:12 +0700",
       "minecraft:plains": "2026-12-17 00:20:25 +0700"
     },
     "done": false
@@ -29701,15 +29706,25 @@
   },
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
+      "apple": "2026-12-17 10:08:44 +0700",
       "bread": "2026-12-17 00:25:07 +0700",
+      "rotten_flesh": "2026-12-17 10:01:06 +0700",
+      "cooked_mutton": "2026-12-17 10:50:17 +0700",
       "glow_berries": "2026-12-16 23:58:42 +0700",
+      "cooked_beef": "2026-12-17 10:29:12 +0700",
       "carrot": "2026-12-16 23:58:47 +0700"
     },
     "done": false
   },
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
-      "minecraft:pillager": "2026-12-16 23:59:09 +0700"
+      "minecraft:pillager": "2026-12-16 23:59:09 +0700",
+      "minecraft:cave_spider": "2026-12-17 11:26:56 +0700",
+      "minecraft:skeleton": "2026-12-17 10:55:25 +0700",
+      "minecraft:phantom": "2026-12-17 11:24:36 +0700",
+      "minecraft:spider": "2026-12-17 11:11:54 +0700",
+      "minecraft:zombie": "2026-12-17 10:53:23 +0700",
+      "minecraft:creeper": "2026-12-17 10:53:39 +0700"
     },
     "done": false
   },
@@ -29727,9 +29742,11 @@
   },
   "lootr:social": {
     "criteria": {
-      "opened_chest": "2026-12-17 00:05:30 +0700"
+      "opened_barrel": "2026-12-17 11:23:39 +0700",
+      "opened_chest": "2026-12-17 00:05:30 +0700",
+      "opened_cart": "2026-12-17 10:53:06 +0700"
     },
-    "done": false
+    "done": true
   },
   "lootr:1chest": {
     "criteria": {
@@ -29878,6 +29895,136 @@
   "jojoha:part1/a_soldiers_edge": {
     "criteria": {
       "granted": "2026-12-17 00:38:03 +0700"
+    },
+    "done": true
+  },
+  "graveyard:graveyard/corruption": {
+    "criteria": {
+      "corruption": "2026-12-17 09:51:29 +0700"
+    },
+    "done": true
+  },
+  "werewolves:insatiable_beast": {
+    "criteria": {
+      "werewolves:liver": "2026-12-17 09:52:18 +0700",
+      "minecraft:cooked_mutton": "2026-12-17 10:50:17 +0700",
+      "minecraft:rotten_flesh": "2026-12-17 10:01:06 +0700",
+      "minecraft:cooked_beef": "2026-12-17 10:29:12 +0700"
+    },
+    "done": false
+  },
+  "jojoha:part1/into_the_moors": {
+    "criteria": {
+      "granted": "2026-12-17 09:59:52 +0700"
+    },
+    "done": true
+  },
+  "croptopia:gather_tree_all": {
+    "criteria": {
+      "walnut_sapling": "2026-12-17 10:10:48 +0700",
+      "orange_sapling": "2026-12-17 10:00:11 +0700"
+    },
+    "done": false
+  },
+  "croptopia:gather_tree_forest": {
+    "criteria": {
+      "orange_sapling": "2026-12-17 10:00:11 +0700"
+    },
+    "done": false
+  },
+  "croptopia:getsapling": {
+    "criteria": {
+      "has_sapling": "2026-12-17 10:00:11 +0700"
+    },
+    "done": true
+  },
+  "croptopia:gather_tree_plains": {
+    "criteria": {
+      "orange_sapling": "2026-12-17 10:00:11 +0700"
+    },
+    "done": false
+  },
+  "croptopia:gather_tree_dark_forest": {
+    "criteria": {
+      "walnut_sapling": "2026-12-17 10:10:48 +0700"
+    },
+    "done": false
+  },
+  "idas:enchantingtower": {
+    "criteria": {
+      "in_enchantingtower": "2026-12-17 10:14:37 +0700"
+    },
+    "done": true
+  },
+  "lootr:emergency_escape_hatch": {
+    "criteria": {
+      "trapdoor_triggered": "2026-12-17 10:14:49 +0700"
+    },
+    "done": true
+  },
+  "vampirism:main/vampire_forest": {
+    "criteria": {
+      "main": "2026-12-17 10:17:03 +0700"
+    },
+    "done": true
+  },
+  "vampirism:main/ancient_knowledge": {
+    "criteria": {
+      "blood_container": "2026-12-17 10:26:45 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/copper_backpack": {
+    "criteria": {
+      "has_backpack": "2026-12-17 10:29:13 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/iron_backpack": {
+    "criteria": {
+      "has_backpack": "2026-12-17 10:29:13 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/iron_tools": {
+    "criteria": {
+      "iron_pickaxe": "2026-12-17 10:45:14 +0700"
+    },
+    "done": true
+  },
+  "lootr:1cart": {
+    "criteria": {
+      "opened_cart": "2026-12-17 10:53:06 +0700"
+    },
+    "done": true
+  },
+  "quark:content/get_all_corundum": {
+    "criteria": {
+      "orange": "2026-12-17 11:22:38 +0700"
+    },
+    "done": false
+  },
+  "lootr:25loot": {
+    "criteria": {
+      "opened_25": "2026-12-17 10:55:02 +0700"
+    },
+    "done": true
+  },
+  "lootr:1barrel": {
+    "criteria": {
+      "opened_barrel": "2026-12-17 11:23:39 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/stat_endurance": {
+    "criteria": {
+      "granted": "2026-12-17 11:24:56 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/stat_strength": {
+    "criteria": {
+      "granted": "2026-12-17 10:52:20 +0700"
     },
     "done": true
   },
