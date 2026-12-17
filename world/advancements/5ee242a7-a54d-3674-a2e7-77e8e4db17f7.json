@@ -29624,9 +29624,11 @@
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
       "minecraft:pillager": "2026-12-17 10:14:27 +0700",
+      "minecraft:skeleton": "2026-12-17 15:31:13 +0700",
       "minecraft:vindicator": "2026-12-17 10:20:06 +0700",
       "minecraft:enderman": "2026-12-17 09:10:21 +0700",
-      "minecraft:zombie": "2026-12-17 08:31:04 +0700"
+      "minecraft:zombie": "2026-12-17 08:31:04 +0700",
+      "minecraft:husk": "2026-12-17 15:26:42 +0700"
     },
     "done": false
   },
@@ -29707,6 +29709,7 @@
       "minecraft:deep_cold_ocean": "2026-12-17 09:14:24 +0700",
       "minecraft:cold_ocean": "2026-12-17 08:40:38 +0700",
       "minecraft:mushroom_fields": "2026-12-17 09:25:29 +0700",
+      "minecraft:forest": "2026-12-17 17:05:41 +0700",
       "minecraft:ocean": "2026-12-17 09:56:38 +0700",
       "minecraft:deep_ocean": "2026-12-17 09:24:16 +0700",
       "minecraft:river": "2026-12-17 08:34:57 +0700",
@@ -29717,6 +29720,7 @@
   },
   "lootr:social": {
     "criteria": {
+      "opened_barrel": "2026-12-17 15:24:13 +0700",
       "opened_chest": "2026-12-17 08:35:34 +0700"
     },
     "done": false
@@ -29796,7 +29800,9 @@
   },
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
+      "bread": "2026-12-17 16:12:49 +0700",
       "cooked_mutton": "2026-12-17 09:02:52 +0700",
+      "mushroom_stew": "2026-12-17 15:25:05 +0700",
       "cooked_beef": "2026-12-17 09:37:28 +0700",
       "carrot": "2026-12-17 11:21:45 +0700"
     },
@@ -29898,15 +29904,162 @@
     },
     "done": true
   },
+  "supplementaries:recipe/sus_gravel": {
+    "criteria": {
+      "has_item_minecraft_gravel_1": "2026-12-17 11:09:40 +0700"
+    },
+    "done": true
+  },
   "vampirism:main/ancient_knowledge": {
     "criteria": {
       "blood_container": "2026-12-17 11:35:06 +0700"
     },
     "done": true
   },
-  "supplementaries:recipe/sus_gravel": {
+  "vampirism:vampire/blood_cult": {
     "criteria": {
-      "has_item_minecraft_gravel_1": "2026-12-17 11:09:40 +0700"
+      "main": "2026-12-17 16:58:13 +0700"
+    },
+    "done": false
+  },
+  "vampirism:vampire/freeze_kill": {
+    "criteria": {
+      "main": "2026-12-17 16:58:13 +0700"
+    },
+    "done": false
+  },
+  "minecraft:story/deflect_arrow": {
+    "criteria": {
+      "deflected_projectile": "2026-12-17 14:54:08 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/beyond_measure": {
+    "criteria": {
+      "granted": "2026-12-17 16:37:12 +0700"
+    },
+    "done": true
+  },
+  "vampirism:vampire/first_blood": {
+    "criteria": {
+      "main": "2026-12-17 16:58:13 +0700",
+      "flower": "2026-12-17 17:35:39 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:fighting_nightmares": {
+    "criteria": {
+      "fighting_nightmares_0": "2026-12-17 15:42:15 +0700"
+    },
+    "done": true
+  },
+  "vampirism:hunter/betrayal": {
+    "criteria": {
+      "kill": "2026-12-17 17:32:49 +0700"
+    },
+    "done": false
+  },
+  "vampirism:vampire/kill_mother": {
+    "criteria": {
+      "main": "2026-12-17 16:58:13 +0700"
+    },
+    "done": false
+  },
+  "lootr:1barrel": {
+    "criteria": {
+      "opened_barrel": "2026-12-17 15:24:13 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/form_obsidian": {
+    "criteria": {
+      "obsidian": "2026-12-17 15:25:51 +0700"
+    },
+    "done": true
+  },
+  "vampirism:vampire/resurrect": {
+    "criteria": {
+      "main": "2026-12-17 16:58:13 +0700"
+    },
+    "done": false
+  },
+  "vampirism:vampire/bat": {
+    "criteria": {
+      "main": "2026-12-17 16:58:13 +0700"
+    },
+    "done": false
+  },
+  "supplementaries:recipe/rope_arrow_create": {
+    "criteria": {
+      "has_item_minecraft_arrow_1": "2026-12-17 16:17:21 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:the_wind_darkening": {
+    "criteria": {
+      "the_wind_darkening_0": "2026-12-17 17:15:30 +0700"
+    },
+    "done": true
+  },
+  "morevillagers:first_workstation_get": {
+    "criteria": {
+      "blastfurnace": "2026-12-17 15:24:06 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/obtain_armor": {
+    "criteria": {
+      "iron_chestplate": "2026-12-17 14:52:50 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/sus_sand": {
+    "criteria": {
+      "has_item_minecraft_sand_1": "2026-12-17 16:24:27 +0700"
+    },
+    "done": true
+  },
+  "morevillagers:all_workstations_get": {
+    "criteria": {
+      "smoker": "2026-12-17 16:31:29 +0700",
+      "blastfurnace": "2026-12-17 15:24:06 +0700",
+      "stonecutter": "2026-12-17 18:13:05 +0700"
+    },
+    "done": false
+  },
+  "vampirism:vampire/extra_storage": {
+    "criteria": {
+      "main": "2026-12-17 16:58:13 +0700"
+    },
+    "done": false
+  },
+  "werewolves:little_red_riding_hood": {
+    "criteria": {
+      "action": "2026-12-17 17:32:49 +0700"
+    },
+    "done": false
+  },
+  "vampirism:vampire/yuck": {
+    "criteria": {
+      "main": "2026-12-17 16:58:13 +0700"
+    },
+    "done": false
+  },
+  "vampirism:vampire/sniped": {
+    "criteria": {
+      "main": "2026-12-17 16:58:13 +0700"
+    },
+    "done": false
+  },
+  "vampirism:vampire/become_vampire": {
+    "criteria": {
+      "main": "2026-12-17 16:58:13 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:main/eat_nourishing_food": {
+    "criteria": {
+      "nourishment": "2026-12-17 15:25:05 +0700"
     },
     "done": true
   },

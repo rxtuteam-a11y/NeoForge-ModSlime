@@ -20931,8 +20931,11 @@
     "criteria": {
       "lavender_field": "2026-12-17 00:34:43 +0700",
       "maple_woods": "2026-12-17 01:09:10 +0700",
+      "redwood_forest": "2026-12-17 18:47:33 +0700",
       "fir_clearing": "2026-12-16 23:18:29 +0700",
+      "scrubland": "2026-12-17 18:46:59 +0700",
       "grassland": "2026-12-17 01:47:12 +0700",
+      "prairie": "2026-12-17 15:10:37 +0700",
       "snowy_coniferous_forest": "2026-12-17 01:04:04 +0700",
       "aspen_glade": "2026-12-16 23:18:32 +0700",
       "dune_beach": "2026-12-17 00:34:40 +0700",
@@ -20943,7 +20946,8 @@
       "seasonal_forest": "2026-12-16 22:55:02 +0700",
       "dead_forest": "2026-12-17 01:10:41 +0700",
       "crag": "2026-12-17 01:01:05 +0700",
-      "coniferous_forest": "2026-12-16 23:19:03 +0700"
+      "coniferous_forest": "2026-12-16 23:19:03 +0700",
+      "pasture": "2026-12-17 15:15:55 +0700"
     },
     "done": false
   },
@@ -29685,15 +29689,21 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
-      "minecraft:deep_cold_ocean": "2026-12-17 01:14:55 +0700",
       "minecraft:cold_ocean": "2026-12-17 00:56:44 +0700",
       "minecraft:flower_forest": "2026-12-17 00:32:44 +0700",
+      "minecraft:snowy_slopes": "2026-12-17 15:16:57 +0700",
       "minecraft:beach": "2026-12-17 00:17:50 +0700",
-      "minecraft:ocean": "2026-12-17 00:21:12 +0700",
+      "minecraft:dark_forest": "2026-12-17 14:45:00 +0700",
+      "minecraft:forest": "2026-12-17 16:50:49 +0700",
       "minecraft:deep_ocean": "2026-12-17 00:56:54 +0700",
-      "minecraft:sunflower_plains": "2026-12-17 00:19:23 +0700",
       "minecraft:river": "2026-12-16 23:18:20 +0700",
       "minecraft:stony_shore": "2026-12-17 01:14:13 +0700",
+      "minecraft:deep_cold_ocean": "2026-12-17 01:14:55 +0700",
+      "minecraft:ocean": "2026-12-17 00:21:12 +0700",
+      "minecraft:sunflower_plains": "2026-12-17 00:19:23 +0700",
+      "minecraft:cherry_grove": "2026-12-17 15:15:58 +0700",
+      "minecraft:meadow": "2026-12-17 15:06:36 +0700",
+      "minecraft:savanna": "2026-12-17 18:46:57 +0700",
       "minecraft:plains": "2026-12-17 00:17:31 +0700"
     },
     "done": false
@@ -29715,12 +29725,18 @@
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
       "cooked_porkchop": "2026-12-16 23:21:17 +0700",
+      "bread": "2026-12-17 16:13:13 +0700",
+      "cookie": "2026-12-17 17:14:41 +0700",
       "cooked_mutton": "2026-12-17 00:25:55 +0700",
       "glow_berries": "2026-12-16 23:32:58 +0700",
       "sweet_berries": "2026-12-16 23:42:00 +0700",
       "cooked_beef": "2026-12-17 01:47:30 +0700",
       "baked_potato": "2026-12-17 00:02:08 +0700",
-      "melon_slice": "2026-12-16 23:39:50 +0700"
+      "melon_slice": "2026-12-16 23:39:50 +0700",
+      "mushroom_stew": "2026-12-17 15:00:07 +0700",
+      "rabbit_stew": "2026-12-17 17:13:43 +0700",
+      "pumpkin_pie": "2026-12-17 14:48:09 +0700",
+      "carrot": "2026-12-17 18:04:42 +0700"
     },
     "done": false
   },
@@ -29758,7 +29774,13 @@
     "criteria": {
       "minecraft:pillager": "2026-12-17 00:22:13 +0700",
       "minecraft:skeleton": "2026-12-16 23:47:05 +0700",
-      "minecraft:zombie": "2026-12-16 23:30:58 +0700"
+      "minecraft:phantom": "2026-12-17 15:41:23 +0700",
+      "minecraft:spider": "2026-12-17 17:37:27 +0700",
+      "minecraft:zombie": "2026-12-16 23:30:58 +0700",
+      "minecraft:creeper": "2026-12-17 17:37:31 +0700",
+      "minecraft:zombie_villager": "2026-12-17 18:00:24 +0700",
+      "minecraft:husk": "2026-12-17 14:47:48 +0700",
+      "minecraft:slime": "2026-12-17 17:25:35 +0700"
     },
     "done": false
   },
@@ -29789,6 +29811,7 @@
   "morevillagers:all_villages": {
     "criteria": {
       "taiga": "2026-12-16 23:41:03 +0700",
+      "plains": "2026-12-17 15:14:10 +0700",
       "desert": "2026-12-17 01:01:49 +0700"
     },
     "done": false
@@ -29867,15 +29890,27 @@
     },
     "done": true
   },
-  "dungeons_arise:find_illager_corsair_or_illager_galley": {
+  "lootr:10loot": {
     "criteria": {
-      "location0": "2026-12-17 01:16:30 +0700"
+      "opened_10": "2026-12-16 23:50:29 +0700"
     },
     "done": true
   },
-  "minecraft:story/deflect_arrow": {
+  "lootr:1frame": {
     "criteria": {
-      "deflected_projectile": "2026-12-17 00:14:46 +0700"
+      "looted_frame": "2026-12-16 23:53:16 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/sus_sand": {
+    "criteria": {
+      "has_item_minecraft_sand_1": "2026-12-16 23:54:09 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-12-16 23:54:51 +0700"
     },
     "done": true
   },
@@ -29903,9 +29938,46 @@
     },
     "done": false
   },
-  "farmersdelight:main/place_campfire": {
+  "vampirism:hunter/betrayal": {
     "criteria": {
-      "campfire": "2026-12-17 01:19:33 +0700"
+      "faction": "2026-12-16 23:57:24 +0700"
+    },
+    "done": false
+  },
+  "vampirism:hunter/cure_vampire_villager": {
+    "criteria": {
+      "main": "2026-12-16 23:57:24 +0700"
+    },
+    "done": false
+  },
+  "vampirism:hunter/stake": {
+    "criteria": {
+      "main": "2026-12-16 23:57:24 +0700",
+      "flower": "2026-12-17 00:14:53 +0700"
+    },
+    "done": true
+  },
+  "vampirism:hunter/kill_mother": {
+    "criteria": {
+      "main": "2026-12-16 23:57:24 +0700"
+    },
+    "done": false
+  },
+  "minecraft:recipes/building_blocks/nether_wart_block": {
+    "criteria": {
+      "has_nether_wart": "2026-12-17 00:11:31 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/deflect_arrow": {
+    "criteria": {
+      "deflected_projectile": "2026-12-17 00:14:46 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/stat_vitality": {
+    "criteria": {
+      "granted": "2026-12-17 00:21:56 +0700"
     },
     "done": true
   },
@@ -29921,27 +29993,9 @@
     },
     "done": true
   },
-  "vampirism:hunter/betrayal": {
-    "criteria": {
-      "faction": "2026-12-16 23:57:24 +0700"
-    },
-    "done": false
-  },
-  "lootr:25loot": {
-    "criteria": {
-      "opened_25": "2026-12-17 01:21:03 +0700"
-    },
-    "done": true
-  },
   "supplementaries:recipe/item_lore": {
     "criteria": {
       "has_item_minecraft_name_tag_1": "2026-12-17 00:37:51 +0700"
-    },
-    "done": true
-  },
-  "supplementaries:recipe/sus_sand": {
-    "criteria": {
-      "has_item_minecraft_sand_1": "2026-12-16 23:54:09 +0700"
     },
     "done": true
   },
@@ -29951,71 +30005,11 @@
     },
     "done": true
   },
-  "minecraft:story/iron_tools": {
-    "criteria": {
-      "iron_pickaxe": "2026-12-17 02:04:52 +0700"
-    },
-    "done": true
-  },
-  "lootr:1frame": {
-    "criteria": {
-      "looted_frame": "2026-12-16 23:53:16 +0700"
-    },
-    "done": true
-  },
-  "vampirism:hunter/cure_vampire_villager": {
-    "criteria": {
-      "main": "2026-12-16 23:57:24 +0700"
-    },
-    "done": false
-  },
-  "jojoha:part2/stat_vitality": {
-    "criteria": {
-      "granted": "2026-12-17 00:21:56 +0700"
-    },
-    "done": true
-  },
-  "sophisticatedbackpacks:recipes/misc/diamond_backpack": {
-    "criteria": {
-      "has_gold_backpack": "2026-12-17 01:52:14 +0700"
-    },
-    "done": true
-  },
   "create:wrench_goggles": {
     "criteria": {
       "0": "2026-12-17 00:37:51 +0700"
     },
     "done": false
-  },
-  "minecraft:recipes/building_blocks/nether_wart_block": {
-    "criteria": {
-      "has_nether_wart": "2026-12-17 00:11:31 +0700"
-    },
-    "done": true
-  },
-  "jojoha:part2/stat_endurance": {
-    "criteria": {
-      "granted": "2026-12-17 01:55:58 +0700"
-    },
-    "done": true
-  },
-  "jojoha:part2/stat_strength": {
-    "criteria": {
-      "granted": "2026-12-17 01:28:30 +0700"
-    },
-    "done": true
-  },
-  "lootr:10loot": {
-    "criteria": {
-      "opened_10": "2026-12-16 23:50:29 +0700"
-    },
-    "done": true
-  },
-  "sophisticatedbackpacks:recipes/misc/copper_backpack": {
-    "criteria": {
-      "has_backpack": "2026-12-17 01:51:58 +0700"
-    },
-    "done": true
   },
   "artifacts:amateur_archaeologist": {
     "criteria": {
@@ -30029,28 +30023,213 @@
     },
     "done": true
   },
-  "vampirism:hunter/stake": {
+  "dungeons_arise:find_illager_corsair_or_illager_galley": {
     "criteria": {
-      "main": "2026-12-16 23:57:24 +0700",
-      "flower": "2026-12-17 00:14:53 +0700"
+      "location0": "2026-12-17 01:16:30 +0700"
     },
     "done": true
   },
-  "minecraft:story/root": {
+  "farmersdelight:main/place_campfire": {
     "criteria": {
-      "crafting_table": "2026-12-16 23:54:51 +0700"
+      "campfire": "2026-12-17 01:19:33 +0700"
     },
     "done": true
   },
-  "vampirism:hunter/kill_mother": {
+  "lootr:25loot": {
     "criteria": {
-      "main": "2026-12-16 23:57:24 +0700"
+      "opened_25": "2026-12-17 01:21:03 +0700"
     },
-    "done": false
+    "done": true
+  },
+  "jojoha:part2/stat_strength": {
+    "criteria": {
+      "granted": "2026-12-17 01:28:30 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/copper_backpack": {
+    "criteria": {
+      "has_backpack": "2026-12-17 01:51:58 +0700"
+    },
+    "done": true
   },
   "sophisticatedbackpacks:recipes/misc/iron_backpack": {
     "criteria": {
       "has_backpack": "2026-12-17 01:51:58 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/diamond_backpack": {
+    "criteria": {
+      "has_gold_backpack": "2026-12-17 01:52:14 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/stat_endurance": {
+    "criteria": {
+      "granted": "2026-12-17 01:55:58 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/iron_tools": {
+    "criteria": {
+      "iron_pickaxe": "2026-12-17 02:04:52 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/form_obsidian": {
+    "criteria": {
+      "obsidian": "2026-12-17 14:56:09 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/beyond_measure": {
+    "criteria": {
+      "granted": "2026-12-17 16:54:32 +0700"
+    },
+    "done": true
+  },
+  "create:copper": {
+    "criteria": {
+      "0": "2026-12-17 17:15:05 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:main/get_fd_seed": {
+    "criteria": {
+      "onion": "2026-12-17 17:09:15 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/shoot_arrow": {
+    "criteria": {
+      "shot_arrow": "2026-12-17 17:32:26 +0700"
+    },
+    "done": true
+  },
+  "cold_sweat:desperate_measures": {
+    "criteria": {
+      "freezing_on_fire": "2026-12-17 18:01:04 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/battery_upgrade": {
+    "criteria": {
+      "has_upgrade_base": "2026-12-17 18:50:40 +0700"
+    },
+    "done": true
+  },
+  "dungeons_arise:find_infested_temple_map": {
+    "criteria": {
+      "find_map": "2026-12-17 15:08:33 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/netherite_backpack": {
+    "criteria": {
+      "has_diamond_backpack": "2026-12-17 15:58:25 +0700"
+    },
+    "done": true
+  },
+  "lootr:emergency_escape_hatch": {
+    "criteria": {
+      "trapdoor_triggered": "2026-12-17 17:08:40 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/lava_bucket": {
+    "criteria": {
+      "lava_bucket": "2026-12-17 18:00:29 +0700"
+    },
+    "done": true
+  },
+  "lootr:50loot": {
+    "criteria": {
+      "opened_50": "2026-12-17 15:08:33 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/pump_upgrade": {
+    "criteria": {
+      "has_upgrade_base": "2026-12-17 18:50:40 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:junior_summoner": {
+    "criteria": {
+      "junior_summoner_0": "2026-12-17 16:13:48 +0700"
+    },
+    "done": true
+  },
+  "create:andesite_alloy": {
+    "criteria": {
+      "0": "2026-12-17 18:33:01 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:lifeturnedouttobeacomedy": {
+    "criteria": {
+      "lifeturnedouttobeacomedy_0": "2026-12-17 18:21:36 +0700"
+    },
+    "done": true
+  },
+  "create:andesite_casing": {
+    "criteria": {
+      "0": "2026-12-17 19:04:18 +0700"
+    },
+    "done": true
+  },
+  "graveyard:graveyard/root": {
+    "criteria": {
+      "grave_01": "2026-12-17 16:12:48 +0700"
+    },
+    "done": true
+  },
+  "dungeons_arise:find_monastery": {
+    "criteria": {
+      "location0": "2026-12-17 15:08:29 +0700"
+    },
+    "done": true
+  },
+  "vampirism:main/ancient_knowledge": {
+    "criteria": {
+      "blood_container": "2026-12-17 15:17:53 +0700"
+    },
+    "done": true
+  },
+  "dungeons_arise:find_lighthouse": {
+    "criteria": {
+      "location0": "2026-12-17 15:03:18 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/a_life_well_lived": {
+    "criteria": {
+      "granted": "2026-12-17 15:31:32 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:main/eat_nourishing_food": {
+    "criteria": {
+      "nourishment": "2026-12-17 15:00:07 +0700"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:pot": {
+    "criteria": {
+      "place_pot_on_heat_source": "2026-12-17 16:09:47 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/tank_upgrade": {
+    "criteria": {
+      "has_upgrade_base": "2026-12-17 18:50:40 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/stat_worthiness": {
+    "criteria": {
+      "granted": "2026-12-17 15:05:02 +0700"
     },
     "done": true
   },
