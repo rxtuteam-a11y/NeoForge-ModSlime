@@ -20929,14 +20929,17 @@
   },
   "biomesoplenty:biomesoplenty/all_biomes": {
     "criteria": {
+      "cold_desert": "2026-12-18 10:20:43 +0700",
       "lavender_field": "2026-12-17 00:34:43 +0700",
       "maple_woods": "2026-12-17 01:09:10 +0700",
       "redwood_forest": "2026-12-17 18:47:33 +0700",
       "fir_clearing": "2026-12-16 23:18:29 +0700",
       "scrubland": "2026-12-17 18:46:59 +0700",
+      "pumpkin_patch": "2026-12-18 10:32:05 +0700",
       "grassland": "2026-12-17 01:47:12 +0700",
       "prairie": "2026-12-17 15:10:37 +0700",
       "snowy_coniferous_forest": "2026-12-17 01:04:04 +0700",
+      "tundra": "2026-12-18 10:24:48 +0700",
       "aspen_glade": "2026-12-16 23:18:32 +0700",
       "dune_beach": "2026-12-17 00:34:40 +0700",
       "gravel_beach": "2026-12-16 22:57:21 +0700",
@@ -20944,6 +20947,7 @@
       "field": "2026-12-17 00:59:12 +0700",
       "overgrown_greens": "2026-12-17 01:53:49 +0700",
       "seasonal_forest": "2026-12-16 22:55:02 +0700",
+      "highland": "2026-12-18 10:33:17 +0700",
       "dead_forest": "2026-12-17 01:10:41 +0700",
       "crag": "2026-12-17 01:01:05 +0700",
       "coniferous_forest": "2026-12-16 23:19:03 +0700",
@@ -29697,14 +29701,19 @@
       "minecraft:forest": "2026-12-17 16:50:49 +0700",
       "minecraft:deep_ocean": "2026-12-17 00:56:54 +0700",
       "minecraft:river": "2026-12-16 23:18:20 +0700",
+      "minecraft:lukewarm_ocean": "2026-12-18 10:05:57 +0700",
       "minecraft:stony_shore": "2026-12-17 01:14:13 +0700",
       "minecraft:deep_cold_ocean": "2026-12-17 01:14:55 +0700",
+      "minecraft:ice_spikes": "2026-12-18 10:38:17 +0700",
+      "minecraft:frozen_ocean": "2026-12-18 10:38:18 +0700",
+      "minecraft:frozen_river": "2026-12-18 10:21:20 +0700",
       "minecraft:ocean": "2026-12-17 00:21:12 +0700",
       "minecraft:sunflower_plains": "2026-12-17 00:19:23 +0700",
       "minecraft:cherry_grove": "2026-12-17 15:15:58 +0700",
       "minecraft:meadow": "2026-12-17 15:06:36 +0700",
       "minecraft:savanna": "2026-12-17 18:46:57 +0700",
-      "minecraft:plains": "2026-12-17 00:17:31 +0700"
+      "minecraft:plains": "2026-12-17 00:17:31 +0700",
+      "minecraft:deep_lukewarm_ocean": "2026-12-18 10:05:59 +0700"
     },
     "done": false
   },
@@ -29868,7 +29877,10 @@
   },
   "morevillagers:all_workstations_get": {
     "criteria": {
-      "blastfurnace": "2026-12-16 23:44:43 +0700"
+      "huntingpost": "2026-12-18 10:59:06 +0700",
+      "blastfurnace": "2026-12-16 23:44:43 +0700",
+      "woodworkingtable": "2026-12-18 10:58:15 +0700",
+      "fletchingtable": "2026-12-18 10:54:47 +0700"
     },
     "done": false
   },
@@ -29922,6 +29934,7 @@
   },
   "vampirism:hunter/technology": {
     "criteria": {
+      "advanced": "2026-12-18 10:34:29 +0700",
       "main": "2026-12-16 23:57:24 +0700"
     },
     "done": false
@@ -30230,6 +30243,85 @@
   "create:andesite_casing": {
     "criteria": {
       "0": "2026-12-17 19:04:18 +0700"
+    },
+    "done": true
+  },
+  "create:mechanical_press": {
+    "criteria": {
+      "0": "2026-12-18 10:01:51 +0700"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/whole_pack": {
+    "criteria": {
+      "minecraft:pale": "2026-12-18 10:19:24 +0700"
+    },
+    "done": false
+  },
+  "dungeons_arise:find_wishing_well": {
+    "criteria": {
+      "location0": "2026-12-18 10:38:50 +0700"
+    },
+    "done": true
+  },
+  "morevillagers:master_trade": {
+    "criteria": {
+      "villagertrade": "2026-12-18 11:05:54 +0700"
+    },
+    "done": true
+  },
+  "morevillagers:all_professions_traded": {
+    "criteria": {
+      "fletcher": "2026-12-18 11:00:34 +0700",
+      "woodworker": "2026-12-18 11:00:22 +0700"
+    },
+    "done": false
+  },
+  "minecraft:husbandry/tame_an_animal": {
+    "criteria": {
+      "tamed_animal": "2026-12-18 10:19:24 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part3/the_arrowhead": {
+    "criteria": {
+      "granted": "2026-12-18 10:39:14 +0700"
+    },
+    "done": true
+  },
+  "dungeons_arise:find_abandoned_temple": {
+    "criteria": {
+      "location0": "2026-12-18 10:23:01 +0700"
+    },
+    "done": true
+  },
+  "morevillagers:first_trade": {
+    "criteria": {
+      "villagertrade": "2026-12-18 11:00:22 +0700"
+    },
+    "done": true
+  },
+  "alexsmobs:alexsmobs/seagull_steal": {
+    "criteria": {
+      "ex": "2026-12-18 10:18:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/trade": {
+    "criteria": {
+      "traded": "2026-12-18 11:00:22 +0700"
+    },
+    "done": true
+  },
+  "vampiresdelight:main/get_weathered_letter": {
+    "criteria": {
+      "weathered_letter": "2026-12-18 10:42:13 +0700"
+    },
+    "done": true
+  },
+  "lootr:100loot": {
+    "criteria": {
+      "opened_100": "2026-12-18 10:43:52 +0700"
     },
     "done": true
   },

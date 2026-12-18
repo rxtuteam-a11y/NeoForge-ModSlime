@@ -29587,16 +29587,33 @@
   },
   "biomesoplenty:biomesoplenty/all_biomes": {
     "criteria": {
+      "forested_field": "2026-12-18 11:03:10 +0700",
+      "muskeg": "2026-12-18 11:06:56 +0700",
+      "snowblossom_grove": "2026-12-18 11:06:34 +0700",
+      "redwood_forest": "2026-12-18 09:28:20 +0700",
       "aspen_glade": "2026-12-17 08:35:04 +0700",
       "dune_beach": "2026-12-18 09:37:39 +0700",
-      "gravel_beach": "2026-12-17 08:29:23 +0700",
-      "overgrown_greens": "2026-12-18 09:28:10 +0700",
       "seasonal_forest": "2026-12-17 08:25:01 +0700",
+      "highland": "2026-12-18 10:44:04 +0700",
+      "jacaranda_glade": "2026-12-18 10:48:19 +0700",
+      "pasture": "2026-12-18 10:03:27 +0700",
+      "marsh": "2026-12-18 10:42:26 +0700",
+      "jade_cliffs": "2026-12-18 10:53:21 +0700",
+      "cold_desert": "2026-12-18 11:07:54 +0700",
       "lavender_field": "2026-12-17 08:55:03 +0700",
       "maple_woods": "2026-12-17 09:15:37 +0700",
+      "fir_clearing": "2026-12-17 08:35:01 +0700",
+      "prairie": "2026-12-18 10:03:18 +0700",
+      "snowy_coniferous_forest": "2026-12-18 11:08:40 +0700",
+      "snowy_fir_clearing": "2026-12-18 11:06:28 +0700",
+      "gravel_beach": "2026-12-17 08:29:23 +0700",
+      "field": "2026-12-18 11:02:39 +0700",
+      "orchard": "2026-12-18 10:34:10 +0700",
+      "overgrown_greens": "2026-12-18 09:28:10 +0700",
+      "snowy_maple_woods": "2026-12-18 11:06:40 +0700",
+      "crag": "2026-12-18 10:44:13 +0700",
       "coniferous_forest": "2026-12-17 08:35:30 +0700",
-      "redwood_forest": "2026-12-18 09:28:20 +0700",
-      "fir_clearing": "2026-12-17 08:35:01 +0700"
+      "ominous_woods": "2026-12-18 11:01:35 +0700"
     },
     "done": false
   },
@@ -29711,17 +29728,28 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
-      "minecraft:deep_cold_ocean": "2026-12-17 09:14:24 +0700",
       "minecraft:cold_ocean": "2026-12-17 08:40:38 +0700",
-      "minecraft:old_growth_birch_forest": "2026-12-18 09:37:17 +0700",
+      "minecraft:flower_forest": "2026-12-18 10:41:56 +0700",
+      "minecraft:snowy_slopes": "2026-12-18 10:27:20 +0700",
       "minecraft:beach": "2026-12-18 09:27:58 +0700",
+      "minecraft:old_growth_pine_taiga": "2026-12-18 11:03:15 +0700",
       "minecraft:mushroom_fields": "2026-12-17 09:25:29 +0700",
       "minecraft:forest": "2026-12-17 17:05:41 +0700",
-      "minecraft:ocean": "2026-12-17 09:56:38 +0700",
+      "minecraft:taiga": "2026-12-18 11:12:04 +0700",
       "minecraft:deep_ocean": "2026-12-17 09:24:16 +0700",
-      "minecraft:sunflower_plains": "2026-12-18 09:42:42 +0700",
       "minecraft:river": "2026-12-17 08:34:57 +0700",
       "minecraft:stony_shore": "2026-12-17 10:33:19 +0700",
+      "minecraft:frozen_peaks": "2026-12-18 10:27:46 +0700",
+      "minecraft:deep_cold_ocean": "2026-12-17 09:14:24 +0700",
+      "minecraft:old_growth_birch_forest": "2026-12-18 09:37:17 +0700",
+      "minecraft:frozen_ocean": "2026-12-18 11:05:05 +0700",
+      "minecraft:frozen_river": "2026-12-18 11:06:37 +0700",
+      "minecraft:deep_frozen_ocean": "2026-12-18 11:05:06 +0700",
+      "minecraft:ocean": "2026-12-17 09:56:38 +0700",
+      "minecraft:sunflower_plains": "2026-12-18 09:42:42 +0700",
+      "minecraft:cherry_grove": "2026-12-18 10:24:15 +0700",
+      "minecraft:old_growth_spruce_taiga": "2026-12-18 11:04:23 +0700",
+      "minecraft:snowy_beach": "2026-12-18 11:07:45 +0700",
       "minecraft:plains": "2026-12-17 08:42:05 +0700"
     },
     "done": false
@@ -30038,9 +30066,10 @@
   },
   "vampirism:vampire/yuck": {
     "criteria": {
-      "main": "2026-12-17 16:58:13 +0700"
+      "main": "2026-12-17 16:58:13 +0700",
+      "flower": "2026-12-18 10:15:49 +0700"
     },
-    "done": false
+    "done": true
   },
   "vampirism:vampire/sniped": {
     "criteria": {
@@ -30072,15 +30101,15 @@
     },
     "done": false
   },
-  "idas:enchantingtower": {
+  "jojoha:part2/stat_worthiness": {
     "criteria": {
-      "in_enchantingtower": "2026-12-18 09:39:33 +0700"
+      "granted": "2026-12-18 09:25:57 +0700"
     },
     "done": true
   },
-  "born_in_chaos_v1:dark_metallurgy": {
+  "vampirism:main/vampire_forest": {
     "criteria": {
-      "dark_metallurgy_0": "2026-12-18 09:30:48 +0700"
+      "main": "2026-12-18 09:28:21 +0700"
     },
     "done": true
   },
@@ -30090,9 +30119,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/nether_wart_block": {
+  "born_in_chaos_v1:dark_metallurgy": {
     "criteria": {
-      "has_nether_wart": "2026-12-18 09:41:12 +0700"
+      "dark_metallurgy_0": "2026-12-18 09:30:48 +0700"
     },
     "done": true
   },
@@ -30108,21 +30137,69 @@
     },
     "done": true
   },
+  "idas:enchantingtower": {
+    "criteria": {
+      "in_enchantingtower": "2026-12-18 09:39:33 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/nether_wart_block": {
+    "criteria": {
+      "has_nether_wart": "2026-12-18 09:41:12 +0700"
+    },
+    "done": true
+  },
   "jojoha:part2/a_life_well_lived": {
     "criteria": {
       "granted": "2026-12-18 09:48:59 +0700"
     },
     "done": true
   },
-  "vampirism:main/vampire_forest": {
+  "morevillagers:kill_villager": {
     "criteria": {
-      "main": "2026-12-18 09:28:21 +0700"
+      "killedvillager": "2026-12-18 10:37:08 +0700"
     },
     "done": true
   },
-  "jojoha:part2/stat_worthiness": {
+  "morevillagers:first_village": {
     "criteria": {
-      "granted": "2026-12-18 09:25:57 +0700"
+      "plains": "2026-12-18 10:24:41 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/lava_bucket": {
+    "criteria": {
+      "lava_bucket": "2026-12-18 11:07:42 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part3/the_arrowhead": {
+    "criteria": {
+      "granted": "2026-12-18 10:43:59 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/into_the_bonelands": {
+    "criteria": {
+      "granted": "2026-12-18 11:08:20 +0700"
+    },
+    "done": true
+  },
+  "morevillagers:all_villages": {
+    "criteria": {
+      "plains": "2026-12-18 10:24:41 +0700"
+    },
+    "done": false
+  },
+  "artifacts:amateur_archaeologist": {
+    "criteria": {
+      "find_artifact": "2026-12-18 10:47:45 +0700"
+    },
+    "done": true
+  },
+  "idas:winter_wagon": {
+    "criteria": {
+      "in_winter_wagon": "2026-12-18 11:09:06 +0700"
     },
     "done": true
   },
