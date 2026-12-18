@@ -103,7 +103,9 @@ jobs:
           shopt -s nullglob; jars=(server-mods/*.jar)
           if [ ${#jars[@]} -gt 0 ]; then
             rm -rf mods && mkdir mods && cp -f "${jars[@]}" mods/
-            echo "Dùng ${#jars[@]} mod từ server-mods/."
+            # Mod tối ưu chỉ chạy trên server (không đưa vào gói người chơi)
+            extra=(server-mods/chi-server/*.jar); [ ${#extra[@]} -gt 0 ] && cp -f "${extra[@]}" mods/
+            echo "Dùng ${#jars[@]} mod từ server-mods/ + ${#extra[@]} mod tối ưu chỉ cho server."
           else
             echo "::warning::Không có server-mods/, giữ bộ mod cũ."
           fi

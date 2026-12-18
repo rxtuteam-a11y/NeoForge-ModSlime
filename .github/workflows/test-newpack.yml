@@ -37,7 +37,7 @@ jobs:
       - name: Bộ mod server-mods, config hiện tại, world thử mới
         run: |
           rm -rf mods world
-          mkdir mods && cp server-mods/*.jar mods/
+          mkdir mods && cp server-mods/*.jar mods/ && cp server-mods/chi-server/*.jar mods/ 2>/dev/null || true
           echo "Số mod: $(ls mods | wc -l)"
       - name: Khởi động, chờ Done, chạy thêm rồi tắt
         run: |
