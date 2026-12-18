@@ -29588,11 +29588,14 @@
   "biomesoplenty:biomesoplenty/all_biomes": {
     "criteria": {
       "aspen_glade": "2026-12-17 08:35:04 +0700",
+      "dune_beach": "2026-12-18 09:37:39 +0700",
       "gravel_beach": "2026-12-17 08:29:23 +0700",
+      "overgrown_greens": "2026-12-18 09:28:10 +0700",
       "seasonal_forest": "2026-12-17 08:25:01 +0700",
       "lavender_field": "2026-12-17 08:55:03 +0700",
       "maple_woods": "2026-12-17 09:15:37 +0700",
       "coniferous_forest": "2026-12-17 08:35:30 +0700",
+      "redwood_forest": "2026-12-18 09:28:20 +0700",
       "fir_clearing": "2026-12-17 08:35:01 +0700"
     },
     "done": false
@@ -29625,8 +29628,10 @@
     "criteria": {
       "minecraft:pillager": "2026-12-17 10:14:27 +0700",
       "minecraft:skeleton": "2026-12-17 15:31:13 +0700",
+      "minecraft:phantom": "2026-12-18 09:29:05 +0700",
       "minecraft:vindicator": "2026-12-17 10:20:06 +0700",
       "minecraft:enderman": "2026-12-17 09:10:21 +0700",
+      "minecraft:spider": "2026-12-18 09:29:21 +0700",
       "minecraft:zombie": "2026-12-17 08:31:04 +0700",
       "minecraft:husk": "2026-12-17 15:26:42 +0700"
     },
@@ -29708,10 +29713,13 @@
     "criteria": {
       "minecraft:deep_cold_ocean": "2026-12-17 09:14:24 +0700",
       "minecraft:cold_ocean": "2026-12-17 08:40:38 +0700",
+      "minecraft:old_growth_birch_forest": "2026-12-18 09:37:17 +0700",
+      "minecraft:beach": "2026-12-18 09:27:58 +0700",
       "minecraft:mushroom_fields": "2026-12-17 09:25:29 +0700",
       "minecraft:forest": "2026-12-17 17:05:41 +0700",
       "minecraft:ocean": "2026-12-17 09:56:38 +0700",
       "minecraft:deep_ocean": "2026-12-17 09:24:16 +0700",
+      "minecraft:sunflower_plains": "2026-12-18 09:42:42 +0700",
       "minecraft:river": "2026-12-17 08:34:57 +0700",
       "minecraft:stony_shore": "2026-12-17 10:33:19 +0700",
       "minecraft:plains": "2026-12-17 08:42:05 +0700"
@@ -29916,6 +29924,74 @@
     },
     "done": true
   },
+  "minecraft:story/obtain_armor": {
+    "criteria": {
+      "iron_chestplate": "2026-12-17 14:52:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/deflect_arrow": {
+    "criteria": {
+      "deflected_projectile": "2026-12-17 14:54:08 +0700"
+    },
+    "done": true
+  },
+  "morevillagers:first_workstation_get": {
+    "criteria": {
+      "blastfurnace": "2026-12-17 15:24:06 +0700"
+    },
+    "done": true
+  },
+  "morevillagers:all_workstations_get": {
+    "criteria": {
+      "smoker": "2026-12-17 16:31:29 +0700",
+      "blastfurnace": "2026-12-17 15:24:06 +0700",
+      "stonecutter": "2026-12-17 18:13:05 +0700"
+    },
+    "done": false
+  },
+  "lootr:1barrel": {
+    "criteria": {
+      "opened_barrel": "2026-12-17 15:24:13 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:main/eat_nourishing_food": {
+    "criteria": {
+      "nourishment": "2026-12-17 15:25:05 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/form_obsidian": {
+    "criteria": {
+      "obsidian": "2026-12-17 15:25:51 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:fighting_nightmares": {
+    "criteria": {
+      "fighting_nightmares_0": "2026-12-17 15:42:15 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/rope_arrow_create": {
+    "criteria": {
+      "has_item_minecraft_arrow_1": "2026-12-17 16:17:21 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/sus_sand": {
+    "criteria": {
+      "has_item_minecraft_sand_1": "2026-12-17 16:24:27 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/beyond_measure": {
+    "criteria": {
+      "granted": "2026-12-17 16:37:12 +0700"
+    },
+    "done": true
+  },
   "vampirism:vampire/blood_cult": {
     "criteria": {
       "main": "2026-12-17 16:58:13 +0700"
@@ -29928,18 +30004,6 @@
     },
     "done": false
   },
-  "minecraft:story/deflect_arrow": {
-    "criteria": {
-      "deflected_projectile": "2026-12-17 14:54:08 +0700"
-    },
-    "done": true
-  },
-  "jojoha:part2/beyond_measure": {
-    "criteria": {
-      "granted": "2026-12-17 16:37:12 +0700"
-    },
-    "done": true
-  },
   "vampirism:vampire/first_blood": {
     "criteria": {
       "main": "2026-12-17 16:58:13 +0700",
@@ -29947,35 +30011,11 @@
     },
     "done": true
   },
-  "born_in_chaos_v1:fighting_nightmares": {
-    "criteria": {
-      "fighting_nightmares_0": "2026-12-17 15:42:15 +0700"
-    },
-    "done": true
-  },
-  "vampirism:hunter/betrayal": {
-    "criteria": {
-      "kill": "2026-12-17 17:32:49 +0700"
-    },
-    "done": false
-  },
   "vampirism:vampire/kill_mother": {
     "criteria": {
       "main": "2026-12-17 16:58:13 +0700"
     },
     "done": false
-  },
-  "lootr:1barrel": {
-    "criteria": {
-      "opened_barrel": "2026-12-17 15:24:13 +0700"
-    },
-    "done": true
-  },
-  "minecraft:story/form_obsidian": {
-    "criteria": {
-      "obsidian": "2026-12-17 15:25:51 +0700"
-    },
-    "done": true
   },
   "vampirism:vampire/resurrect": {
     "criteria": {
@@ -29985,57 +30025,14 @@
   },
   "vampirism:vampire/bat": {
     "criteria": {
+      "action": "2026-12-18 09:01:08 +0700",
       "main": "2026-12-17 16:58:13 +0700"
     },
-    "done": false
-  },
-  "supplementaries:recipe/rope_arrow_create": {
-    "criteria": {
-      "has_item_minecraft_arrow_1": "2026-12-17 16:17:21 +0700"
-    },
     "done": true
-  },
-  "born_in_chaos_v1:the_wind_darkening": {
-    "criteria": {
-      "the_wind_darkening_0": "2026-12-17 17:15:30 +0700"
-    },
-    "done": true
-  },
-  "morevillagers:first_workstation_get": {
-    "criteria": {
-      "blastfurnace": "2026-12-17 15:24:06 +0700"
-    },
-    "done": true
-  },
-  "minecraft:story/obtain_armor": {
-    "criteria": {
-      "iron_chestplate": "2026-12-17 14:52:50 +0700"
-    },
-    "done": true
-  },
-  "supplementaries:recipe/sus_sand": {
-    "criteria": {
-      "has_item_minecraft_sand_1": "2026-12-17 16:24:27 +0700"
-    },
-    "done": true
-  },
-  "morevillagers:all_workstations_get": {
-    "criteria": {
-      "smoker": "2026-12-17 16:31:29 +0700",
-      "blastfurnace": "2026-12-17 15:24:06 +0700",
-      "stonecutter": "2026-12-17 18:13:05 +0700"
-    },
-    "done": false
   },
   "vampirism:vampire/extra_storage": {
     "criteria": {
       "main": "2026-12-17 16:58:13 +0700"
-    },
-    "done": false
-  },
-  "werewolves:little_red_riding_hood": {
-    "criteria": {
-      "action": "2026-12-17 17:32:49 +0700"
     },
     "done": false
   },
@@ -30057,9 +30054,75 @@
     },
     "done": true
   },
-  "farmersdelight:main/eat_nourishing_food": {
+  "born_in_chaos_v1:the_wind_darkening": {
     "criteria": {
-      "nourishment": "2026-12-17 15:25:05 +0700"
+      "the_wind_darkening_0": "2026-12-17 17:15:30 +0700"
+    },
+    "done": true
+  },
+  "vampirism:hunter/betrayal": {
+    "criteria": {
+      "kill": "2026-12-17 17:32:49 +0700"
+    },
+    "done": false
+  },
+  "werewolves:little_red_riding_hood": {
+    "criteria": {
+      "action": "2026-12-17 17:32:49 +0700"
+    },
+    "done": false
+  },
+  "idas:enchantingtower": {
+    "criteria": {
+      "in_enchantingtower": "2026-12-18 09:39:33 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:dark_metallurgy": {
+    "criteria": {
+      "dark_metallurgy_0": "2026-12-18 09:30:48 +0700"
+    },
+    "done": true
+  },
+  "lootr:25loot": {
+    "criteria": {
+      "opened_25": "2026-12-18 09:28:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/nether_wart_block": {
+    "criteria": {
+      "has_nether_wart": "2026-12-18 09:41:12 +0700"
+    },
+    "done": true
+  },
+  "vampiresdelight:main/get_vampire_orchid": {
+    "criteria": {
+      "vampire_orchid": "2026-12-18 09:31:46 +0700"
+    },
+    "done": true
+  },
+  "alexsmobs:alexsmobs/seagull_steal": {
+    "criteria": {
+      "ex": "2026-12-18 09:37:43 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/a_life_well_lived": {
+    "criteria": {
+      "granted": "2026-12-18 09:48:59 +0700"
+    },
+    "done": true
+  },
+  "vampirism:main/vampire_forest": {
+    "criteria": {
+      "main": "2026-12-18 09:28:21 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/stat_worthiness": {
+    "criteria": {
+      "granted": "2026-12-18 09:25:57 +0700"
     },
     "done": true
   },

@@ -22784,7 +22784,8 @@
       "lavender_field": "2026-12-17 00:26:52 +0700",
       "coniferous_forest": "2026-12-16 23:53:47 +0700",
       "redwood_forest": "2026-12-17 10:17:27 +0700",
-      "fir_clearing": "2026-12-16 23:52:55 +0700"
+      "fir_clearing": "2026-12-16 23:52:55 +0700",
+      "prairie": "2026-12-18 09:45:13 +0700"
     },
     "done": false
   },
@@ -29708,9 +29709,11 @@
     "criteria": {
       "apple": "2026-12-17 10:08:44 +0700",
       "bread": "2026-12-17 00:25:07 +0700",
+      "golden_apple": "2026-12-18 08:49:00 +0700",
       "rotten_flesh": "2026-12-17 10:01:06 +0700",
       "cooked_mutton": "2026-12-17 10:50:17 +0700",
       "glow_berries": "2026-12-16 23:58:42 +0700",
+      "rabbit": "2026-12-18 09:00:53 +0700",
       "cooked_beef": "2026-12-17 10:29:12 +0700",
       "carrot": "2026-12-16 23:58:47 +0700"
     },
@@ -29822,7 +29825,8 @@
   },
   "morevillagers:all_villages": {
     "criteria": {
-      "taiga": "2026-12-17 00:24:53 +0700"
+      "taiga": "2026-12-17 00:24:53 +0700",
+      "plains": "2026-12-18 09:48:44 +0700"
     },
     "done": false
   },
@@ -29888,6 +29892,7 @@
   },
   "morevillagers:all_workstations_get": {
     "criteria": {
+      "barrel": "2026-12-18 09:27:48 +0700",
       "blastfurnace": "2026-12-17 00:38:03 +0700"
     },
     "done": false
@@ -29909,6 +29914,7 @@
       "werewolves:liver": "2026-12-17 09:52:18 +0700",
       "minecraft:cooked_mutton": "2026-12-17 10:50:17 +0700",
       "minecraft:rotten_flesh": "2026-12-17 10:01:06 +0700",
+      "minecraft:rabbit": "2026-12-18 09:00:53 +0700",
       "minecraft:cooked_beef": "2026-12-17 10:29:12 +0700"
     },
     "done": false
@@ -29992,9 +29998,21 @@
     },
     "done": true
   },
+  "jojoha:part2/stat_strength": {
+    "criteria": {
+      "granted": "2026-12-17 10:52:20 +0700"
+    },
+    "done": true
+  },
   "lootr:1cart": {
     "criteria": {
       "opened_cart": "2026-12-17 10:53:06 +0700"
+    },
+    "done": true
+  },
+  "lootr:25loot": {
+    "criteria": {
+      "opened_25": "2026-12-17 10:55:02 +0700"
     },
     "done": true
   },
@@ -30003,12 +30021,6 @@
       "orange": "2026-12-17 11:22:38 +0700"
     },
     "done": false
-  },
-  "lootr:25loot": {
-    "criteria": {
-      "opened_25": "2026-12-17 10:55:02 +0700"
-    },
-    "done": true
   },
   "lootr:1barrel": {
     "criteria": {
@@ -30022,9 +30034,69 @@
     },
     "done": true
   },
-  "jojoha:part2/stat_strength": {
+  "supplementaries:recipe/item_lore_clear": {
     "criteria": {
-      "granted": "2026-12-17 10:52:20 +0700"
+      "has_item_supplementaries_soap_1": "2026-12-18 08:58:31 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/antique_book_clean": {
+    "criteria": {
+      "has_item_supplementaries_soap_1": "2026-12-18 08:58:31 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/form_obsidian": {
+    "criteria": {
+      "obsidian": "2026-12-18 09:01:38 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/trapped_present": {
+    "criteria": {
+      "has_item_minecraft_tripwire_hook_1": "2026-12-18 08:58:31 +0700"
+    },
+    "done": true
+  },
+  "create:andesite_alloy": {
+    "criteria": {
+      "0": "2026-12-18 09:37:23 +0700"
+    },
+    "done": true
+  },
+  "create:water_wheel": {
+    "criteria": {
+      "0": "2026-12-18 09:41:13 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/soap/clear": {
+    "criteria": {
+      "has_item_supplementaries_soap_1": "2026-12-18 08:58:31 +0700"
+    },
+    "done": true
+  },
+  "graveyard:graveyard/root": {
+    "criteria": {
+      "grave_01": "2026-12-18 09:03:56 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/trapped_chest": {
+    "criteria": {
+      "has_tripwire_hook": "2026-12-18 08:58:31 +0700"
+    },
+    "done": true
+  },
+  "dungeons_arise:find_bathhouse": {
+    "criteria": {
+      "location0": "2026-12-18 08:59:58 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/antique_map_clean": {
+    "criteria": {
+      "has_item_supplementaries_soap_1": "2026-12-18 08:58:31 +0700"
     },
     "done": true
   },

@@ -30083,117 +30083,9 @@
     },
     "done": true
   },
-  "jojoha:part2/beyond_measure": {
+  "farmersdelight:main/eat_nourishing_food": {
     "criteria": {
-      "granted": "2026-12-17 16:54:32 +0700"
-    },
-    "done": true
-  },
-  "create:copper": {
-    "criteria": {
-      "0": "2026-12-17 17:15:05 +0700"
-    },
-    "done": true
-  },
-  "farmersdelight:main/get_fd_seed": {
-    "criteria": {
-      "onion": "2026-12-17 17:09:15 +0700"
-    },
-    "done": true
-  },
-  "minecraft:adventure/shoot_arrow": {
-    "criteria": {
-      "shot_arrow": "2026-12-17 17:32:26 +0700"
-    },
-    "done": true
-  },
-  "cold_sweat:desperate_measures": {
-    "criteria": {
-      "freezing_on_fire": "2026-12-17 18:01:04 +0700"
-    },
-    "done": true
-  },
-  "sophisticatedbackpacks:recipes/misc/battery_upgrade": {
-    "criteria": {
-      "has_upgrade_base": "2026-12-17 18:50:40 +0700"
-    },
-    "done": true
-  },
-  "dungeons_arise:find_infested_temple_map": {
-    "criteria": {
-      "find_map": "2026-12-17 15:08:33 +0700"
-    },
-    "done": true
-  },
-  "sophisticatedbackpacks:recipes/misc/netherite_backpack": {
-    "criteria": {
-      "has_diamond_backpack": "2026-12-17 15:58:25 +0700"
-    },
-    "done": true
-  },
-  "lootr:emergency_escape_hatch": {
-    "criteria": {
-      "trapdoor_triggered": "2026-12-17 17:08:40 +0700"
-    },
-    "done": true
-  },
-  "minecraft:story/lava_bucket": {
-    "criteria": {
-      "lava_bucket": "2026-12-17 18:00:29 +0700"
-    },
-    "done": true
-  },
-  "lootr:50loot": {
-    "criteria": {
-      "opened_50": "2026-12-17 15:08:33 +0700"
-    },
-    "done": true
-  },
-  "sophisticatedbackpacks:recipes/misc/pump_upgrade": {
-    "criteria": {
-      "has_upgrade_base": "2026-12-17 18:50:40 +0700"
-    },
-    "done": true
-  },
-  "born_in_chaos_v1:junior_summoner": {
-    "criteria": {
-      "junior_summoner_0": "2026-12-17 16:13:48 +0700"
-    },
-    "done": true
-  },
-  "create:andesite_alloy": {
-    "criteria": {
-      "0": "2026-12-17 18:33:01 +0700"
-    },
-    "done": true
-  },
-  "born_in_chaos_v1:lifeturnedouttobeacomedy": {
-    "criteria": {
-      "lifeturnedouttobeacomedy_0": "2026-12-17 18:21:36 +0700"
-    },
-    "done": true
-  },
-  "create:andesite_casing": {
-    "criteria": {
-      "0": "2026-12-17 19:04:18 +0700"
-    },
-    "done": true
-  },
-  "graveyard:graveyard/root": {
-    "criteria": {
-      "grave_01": "2026-12-17 16:12:48 +0700"
-    },
-    "done": true
-  },
-  "dungeons_arise:find_monastery": {
-    "criteria": {
-      "location0": "2026-12-17 15:08:29 +0700"
-    },
-    "done": true
-  },
-  "vampirism:main/ancient_knowledge": {
-    "criteria": {
-      "blood_container": "2026-12-17 15:17:53 +0700"
+      "nourishment": "2026-12-17 15:00:07 +0700"
     },
     "done": true
   },
@@ -30203,15 +30095,45 @@
     },
     "done": true
   },
+  "jojoha:part2/stat_worthiness": {
+    "criteria": {
+      "granted": "2026-12-17 15:05:02 +0700"
+    },
+    "done": true
+  },
+  "dungeons_arise:find_monastery": {
+    "criteria": {
+      "location0": "2026-12-17 15:08:29 +0700"
+    },
+    "done": true
+  },
+  "dungeons_arise:find_infested_temple_map": {
+    "criteria": {
+      "find_map": "2026-12-17 15:08:33 +0700"
+    },
+    "done": true
+  },
+  "lootr:50loot": {
+    "criteria": {
+      "opened_50": "2026-12-17 15:08:33 +0700"
+    },
+    "done": true
+  },
+  "vampirism:main/ancient_knowledge": {
+    "criteria": {
+      "blood_container": "2026-12-17 15:17:53 +0700"
+    },
+    "done": true
+  },
   "jojoha:part2/a_life_well_lived": {
     "criteria": {
       "granted": "2026-12-17 15:31:32 +0700"
     },
     "done": true
   },
-  "farmersdelight:main/eat_nourishing_food": {
+  "sophisticatedbackpacks:recipes/misc/netherite_backpack": {
     "criteria": {
-      "nourishment": "2026-12-17 15:00:07 +0700"
+      "has_diamond_backpack": "2026-12-17 15:58:25 +0700"
     },
     "done": true
   },
@@ -30221,15 +30143,93 @@
     },
     "done": true
   },
+  "graveyard:graveyard/root": {
+    "criteria": {
+      "grave_01": "2026-12-17 16:12:48 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:junior_summoner": {
+    "criteria": {
+      "junior_summoner_0": "2026-12-17 16:13:48 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/beyond_measure": {
+    "criteria": {
+      "granted": "2026-12-17 16:54:32 +0700"
+    },
+    "done": true
+  },
+  "lootr:emergency_escape_hatch": {
+    "criteria": {
+      "trapdoor_triggered": "2026-12-17 17:08:40 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:main/get_fd_seed": {
+    "criteria": {
+      "onion": "2026-12-17 17:09:15 +0700"
+    },
+    "done": true
+  },
+  "create:copper": {
+    "criteria": {
+      "0": "2026-12-17 17:15:05 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/shoot_arrow": {
+    "criteria": {
+      "shot_arrow": "2026-12-17 17:32:26 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/lava_bucket": {
+    "criteria": {
+      "lava_bucket": "2026-12-17 18:00:29 +0700"
+    },
+    "done": true
+  },
+  "cold_sweat:desperate_measures": {
+    "criteria": {
+      "freezing_on_fire": "2026-12-17 18:01:04 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:lifeturnedouttobeacomedy": {
+    "criteria": {
+      "lifeturnedouttobeacomedy_0": "2026-12-17 18:21:36 +0700"
+    },
+    "done": true
+  },
+  "create:andesite_alloy": {
+    "criteria": {
+      "0": "2026-12-17 18:33:01 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/battery_upgrade": {
+    "criteria": {
+      "has_upgrade_base": "2026-12-17 18:50:40 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/pump_upgrade": {
+    "criteria": {
+      "has_upgrade_base": "2026-12-17 18:50:40 +0700"
+    },
+    "done": true
+  },
   "sophisticatedbackpacks:recipes/misc/tank_upgrade": {
     "criteria": {
       "has_upgrade_base": "2026-12-17 18:50:40 +0700"
     },
     "done": true
   },
-  "jojoha:part2/stat_worthiness": {
+  "create:andesite_casing": {
     "criteria": {
-      "granted": "2026-12-17 15:05:02 +0700"
+      "0": "2026-12-17 19:04:18 +0700"
     },
     "done": true
   },
