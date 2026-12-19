@@ -30492,23 +30492,23 @@
     },
     "done": true
   },
-  "supplementaries:recipe/antique_map": {
-    "criteria": {
-      "has_item_supplementaries_antique_ink_1": "2026-12-19 23:11:23 +0700"
-    },
-    "done": true
-  },
   "minecraft:adventure/minecraft_trials_edition": {
     "criteria": {
       "minecraft_trials_edition": "2026-12-19 23:10:41 +0700"
     },
     "done": true
   },
-  "minecraft:adventure/salvage_sherd": {
+  "supplementaries:recipe/antique_map": {
     "criteria": {
-      "has_sherd": "2026-12-19 23:12:41 +0700"
+      "has_item_supplementaries_antique_ink_1": "2026-12-19 23:11:23 +0700"
     },
-    "done": false
+    "done": true
+  },
+  "supplementaries:recipe/antique_book": {
+    "criteria": {
+      "has_item_supplementaries_antique_ink_1": "2026-12-19 23:11:23 +0700"
+    },
+    "done": true
   },
   "lootr:pot_opened": {
     "criteria": {
@@ -30522,11 +30522,11 @@
     },
     "done": false
   },
-  "supplementaries:recipe/antique_book": {
+  "minecraft:adventure/salvage_sherd": {
     "criteria": {
-      "has_item_supplementaries_antique_ink_1": "2026-12-19 23:11:23 +0700"
+      "has_sherd": "2026-12-19 23:12:41 +0700"
     },
-    "done": true
+    "done": false
   },
   "DataVersion": 3955
 }
