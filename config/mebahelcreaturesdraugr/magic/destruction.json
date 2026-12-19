@@ -1,0 +1,70 @@
+{
+  "staffs": {
+    "sparks": {
+      "damage": 6.0,
+      "cooldownTicks": 40,
+      "armorPenetration": 80
+    },
+    "chainLightning": {
+      "damage": 14.0,
+      "cooldownTicks": 50,
+      "armorPenetration": 80
+    },
+    "lightningCloak": {
+      "damage": 2.5,
+      "cooldownTicks": 600,
+      "armorPenetration": 80
+    },
+    "frostBite": {
+      "damage": 6.0,
+      "cooldownTicks": 40,
+      "armorPenetration": 80
+    },
+    "iceSpike": {
+      "damage": 14.0,
+      "cooldownTicks": 40,
+      "armorPenetration": 80
+    }
+  },
+  "creatures": {
+    "sparks": {
+      "armorPenetration": 15
+    },
+    "chainLightning": {
+      "armorPenetration": 15
+    },
+    "lightningCloak": {
+      "armorPenetration": 15
+    },
+    "frostBite": {
+      "armorPenetration": 15
+    },
+    "iceSpike": {
+      "armorPenetration": 15
+    },
+    "firebolt": {
+      "armorPenetration": 15
+    },
+    "dragonFireBreath": {
+      "armorPenetration": 15
+    },
+    "dragonFrostBreath": {
+      "armorPenetration": 15
+    },
+    "dragonFireShower": {
+      "armorPenetration": 15
+    },
+    "dragonFrostShower": {
+      "armorPenetration": 15
+    },
+    "dragonFireBall": {
+      "armorPenetration": 15
+    },
+    "dragonFrostBall": {
+      "armorPenetration": 15
+    },
+    "stormAtronachBomb": {
+      "armorPenetration": 15
+    }
+  }
+}

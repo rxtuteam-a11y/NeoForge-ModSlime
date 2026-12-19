@@ -1,0 +1,80 @@
+name: Thử khởi động server (bộ mod trong server-mods)
+on:
+  push:
+    branches: [claude/minecraft-server-web-launcher-onal90]
+    paths: [server-mods/**, .github/workflows/test-newpack.yml]
+  workflow_dispatch:
+env:
+  GDRIVE_MODS_ID: 1eKZVfJSo0c49VhZMonpZE5kURegY0V16
+jobs:
+  boot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/world/
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "21" }
+      - name: Libraries từ cache
+        id: modcache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            mods
+            libraries
+          key: modslime-mods-${{ env.GDRIVE_MODS_ID }}-v1
+      - name: Libraries từ Drive (khi thiếu cache)
+        if: steps.modcache.outputs.cache-hit != 'true'
+        run: |
+          python3 -m pip install -q gdown
+          gdown "$GDRIVE_MODS_ID" -O /tmp/m.zip
+          unzip -q -o /tmp/m.zip "NeoForge-ModSlime/libraries/*" -d /tmp/x
+          cp -rn /tmp/x/NeoForge-ModSlime/libraries ./
+      - name: Bộ mod server-mods, config hiện tại, world thử mới
+        run: |
+          rm -rf mods world
+          mkdir mods && cp server-mods/*.jar mods/ && cp server-mods/chi-server/*.jar mods/ 2>/dev/null || true
+          echo "Số mod: $(ls mods | wc -l)"
+      - name: Khởi động, chờ Done, chạy thêm rồi tắt
+        run: |
+          mkfifo /tmp/in
+          (sleep 100000 > /tmp/in) & HOLD=$!
+          java @user_jvm_args.txt @libraries/net/neoforged/neoforge/21.1.267/unix_args.txt nogui < /tmp/in > server.out 2>&1 &
+          PID=$!
+          exec 3>/tmp/in
+          ok=0
+          for i in $(seq 1 900); do
+            if grep -q 'Done (' server.out; then ok=1; break; fi
+            kill -0 $PID 2>/dev/null || break
+            sleep 1
+          done
+          echo "BOOT_OK=$ok sau ${i}s"
+          if [ $ok = 1 ]; then
+            echo "forceload add -200 -200 200 200" >&3; sleep 90
+            echo "locate structure #minecraft:village" >&3
+            echo "list" >&3; sleep 20
+            echo "save-all flush" >&3; sleep 15
+            echo "stop" >&3
+            for i in $(seq 1 300); do kill -0 $PID 2>/dev/null || break; sleep 1; done
+            kill -0 $PID 2>/dev/null && { echo "TREO khi tắt"; kill -9 $PID; }
+          fi
+          kill $HOLD 2>/dev/null || true
+          echo "===== Lỗi/cảnh báo đáng chú ý ====="
+          grep -nE 'ERROR|Exception|FATAL|Crash|crash' server.out | grep -vE 'Advancement|recipe|Recipe|loot_table|Couldn.t parse' | head -80 || true
+          echo "===== Cuối log ====="
+          tail -60 server.out
+          grep -q 'All dimensions are saved' server.out && echo "SHUTDOWN_OK=1"
+          [ $ok = 1 ]
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: newpack-logs
+          path: |
+            server.out
+            logs/
+            crash-reports/
+          retention-days: 3

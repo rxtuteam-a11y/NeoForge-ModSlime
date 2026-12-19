@@ -1,0 +1,112 @@
+{
+  "_info": "Weapon, bow and armor stats. Read once when the game starts: restart the game after a change (the in-game screen asks for it).",
+  "weapons": {
+    "ancient_nord_sword": {
+      "attackDamage": 5.5,
+      "durability": 680,
+      "enchantability": 19
+    },
+    "ancient_nord_axe": {
+      "attackDamage": 6.5,
+      "durability": 680,
+      "enchantability": 19
+    },
+    "stalhrim_sword": {
+      "attackDamage": 6.5,
+      "durability": 1550,
+      "enchantability": 18
+    },
+    "ebony_greatsword": {
+      "attackDamage": 10.0,
+      "durability": 2048,
+      "enchantability": 22
+    },
+    "ebony_axe": {
+      "attackDamage": 9.0,
+      "durability": 2048,
+      "enchantability": 22
+    },
+    "ebony_mace": {
+      "attackDamage": 8.0,
+      "durability": 2048,
+      "enchantability": 22
+    },
+    "ebony_dagger": {
+      "attackDamage": 6.0,
+      "durability": 2048,
+      "enchantability": 22
+    },
+    "dragonbone_greatsword": {
+      "attackDamage": 11.0,
+      "durability": 2800,
+      "enchantability": 25
+    },
+    "dragonbone_axe": {
+      "attackDamage": 10.0,
+      "durability": 2800,
+      "enchantability": 25
+    },
+    "dragonbone_mace": {
+      "attackDamage": 9.0,
+      "durability": 2800,
+      "enchantability": 25
+    },
+    "dragonbone_dagger": {
+      "attackDamage": 7.0,
+      "durability": 2800,
+      "enchantability": 25
+    }
+  },
+  "bows": {
+    "ancient_nord_bow": {
+      "arrowDamageBonus": 0.5,
+      "durability": 640,
+      "enchantability": 1
+    },
+    "stalhrim_bow": {
+      "arrowDamageBonus": 1.0,
+      "durability": 1280,
+      "enchantability": 1
+    },
+    "ebony_bow": {
+      "arrowDamageBonus": 1.0,
+      "durability": 1280,
+      "enchantability": 1
+    },
+    "dragonbone_bow": {
+      "arrowDamageBonus": 1.5,
+      "durability": 1600,
+      "enchantability": 1
+    }
+  },
+  "armor": {
+    "ebony_helmet": {
+      "durability": 462,
+      "protection": 3,
+      "enchantability": 22,
+      "toughness": 2.5,
+      "knockbackResistance": 0.05
+    },
+    "ebony_chestplate": {
+      "durability": 672,
+      "protection": 8,
+      "enchantability": 22,
+      "toughness": 2.5,
+      "knockbackResistance": 0.05
+    },
+    "ebony_leggings": {
+      "durability": 630,
+      "protection": 6,
+      "enchantability": 22,
+      "toughness": 2.5,
+      "knockbackResistance": 0.05
+    },
+    "ebony_boots": {
+      "durability": 546,
+      "protection": 3,
+      "enchantability": 22,
+      "toughness": 2.5,
+      "knockbackResistance": 0.05
+    }
+  }
+}

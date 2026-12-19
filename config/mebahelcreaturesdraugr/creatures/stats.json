@@ -1,0 +1,87 @@
+{
+  "_info": "One block per creature. health in health points (2 = 1 heart), armor 0-30 (Minecraft caps it at 30), toughness 0-20, damage in health points, *Percent values from 0 to 100. Applied when the config is saved in game or after /reload.",
+  "draugr": {
+    "health": 30,
+    "armor": 5,
+    "toughness": 0.0,
+    "meleeDamage": 6.0,
+    "blockChanceMinPercent": 8.0,
+    "blockChanceLowHealthPercent": 16.0,
+    "potionChancePercent": 5.0
+  },
+  "draugr_archer": {
+    "health": 30,
+    "armor": 3,
+    "toughness": 0.0,
+    "bonusArrowDamage": 0.0
+  },
+  "draugr_wight": {
+    "health": 34,
+    "armor": 5,
+    "toughness": 0.0,
+    "meleeDamage": 6.0
+  },
+  "draugr_scourge": {
+    "health": 38,
+    "armor": 3,
+    "toughness": 0.0
+  },
+  "draugr_overlord": {
+    "health": 400,
+    "armor": 15,
+    "toughness": 7.0,
+    "meleeDamage": 12.0,
+    "spinDamage": 10.0,
+    "groundStrikeDamage": 20.0,
+    "blockChanceMinPercent": 10.0,
+    "blockChanceLowHealthPercent": 20.0,
+    "magicResistancePercent": 15
+  },
+  "infernal_draugr": {
+    "health": 42,
+    "armor": 6,
+    "toughness": 4.0,
+    "meleeDamage": 7.0,
+    "fireboltDamage": 8.0,
+    "meleeDodgeChancePercent": 10
+  },
+  "skeleton_warrior": {
+    "health": 26,
+    "armor": 4,
+    "toughness": 0.0,
+    "meleeDamage": 5.0
+  },
+  "skeleton_warrior_head": {
+    "health": 8,
+    "armor": 2,
+    "toughness": 0.0
+  },
+  "flame_atronach": {
+    "health": 32,
+    "armor": 4,
+    "toughness": 0.0,
+    "damage": 8.0,
+    "fireResistancePercent": 66
+  },
+  "storm_atronach": {
+    "health": 80,
+    "armor": 9,
+    "toughness": 5.0,
+    "meleeDamage": 9.0,
+    "lightningBurstDamage": 16.0,
+    "lightningResistancePercent": 66
+  },
+  "skeletal_dragon": {
+    "health": 500,
+    "armor": 12,
+    "toughness": 7.0,
+    "baseMeleeDamage": 16.0,
+    "magicResistancePercent": 35
+  },
+  "dragon_priest": {
+    "health": 280,
+    "armor": 13,
+    "toughness": 7.0,
+    "magicResistancePercent": 25
+  }
+}

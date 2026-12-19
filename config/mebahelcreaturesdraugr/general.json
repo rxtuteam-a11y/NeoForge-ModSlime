@@ -1,0 +1,9 @@
+{
+  "_info": "General settings. Can also be edited in game: Options > Mebahel Mods > Draugr Invasion.",
+  "sharedDraugrChest": true,
+  "raidsScaleWithProgress": true,
+  "debug": {
+    "searchBehaviorLog": false,
+    "skeletalDragonNavigationLog": false
+  }
+}

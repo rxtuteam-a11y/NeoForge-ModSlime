@@ -1,0 +1,14 @@
+{
+  "_info": "How creatures search for a lost target, and what the Skeletal Dragon may do to blocks (block changes also need the mobGriefing game rule).",
+  "search": {
+    "enabled": true,
+    "durationSeconds": 20,
+    "hearingRangeBlocks": 12,
+    "sightRangeBlocks": 24
+  },
+  "skeletalDragon": {
+    "breaksBlocksWhenStuck": true,
+    "maxBlockHardness": 3.5,
+    "elementalAttacksChangeBlocks": true
+  }
+}
