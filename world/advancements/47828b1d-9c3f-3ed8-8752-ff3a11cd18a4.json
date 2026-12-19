@@ -30041,7 +30041,8 @@
   },
   "quark:content/get_all_corundum": {
     "criteria": {
-      "orange": "2026-12-17 11:22:38 +0700"
+      "orange": "2026-12-17 11:22:38 +0700",
+      "blue": "2026-12-19 23:46:51 +0700"
     },
     "done": false
   },
@@ -30261,9 +30262,15 @@
     },
     "done": true
   },
-  "farmersdelight:main/get_fd_seed": {
+  "farmersdelight:main/craft_knife": {
     "criteria": {
-      "onion": "2026-12-19 23:42:37 +0700"
+      "diamond_knife": "2026-12-19 23:38:14 +0700"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:iron_knife": {
+    "criteria": {
+      "has_iron_knife": "2026-12-19 23:38:14 +0700"
     },
     "done": true
   },
@@ -30273,9 +30280,9 @@
     },
     "done": true
   },
-  "farmersdelight:main/craft_knife": {
+  "farmersdelight:main/get_fd_seed": {
     "criteria": {
-      "diamond_knife": "2026-12-19 23:38:14 +0700"
+      "onion": "2026-12-19 23:42:37 +0700"
     },
     "done": true
   },
@@ -30292,9 +30299,21 @@
     },
     "done": true
   },
-  "kaleidoscope_cookery:iron_knife": {
+  "supplementaries:recipe/sus_sand": {
     "criteria": {
-      "has_iron_knife": "2026-12-19 23:38:14 +0700"
+      "has_item_minecraft_sand_1": "2026-12-19 23:46:19 +0700"
+    },
+    "done": true
+  },
+  "vampiresdelight:main/get_weathered_letter": {
+    "criteria": {
+      "weathered_letter": "2026-12-19 23:46:51 +0700"
+    },
+    "done": true
+  },
+  "croptopia:root": {
+    "criteria": {
+      "root": "2026-12-19 23:46:19 +0700"
     },
     "done": true
   },
