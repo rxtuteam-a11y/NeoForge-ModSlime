@@ -1,0 +1,143 @@
+{
+  "damage": {
+    "stand": 1.0,
+    "hamon": 1.0,
+    "vampire": 1.0,
+    "combat": 1.0,
+    "mobStands": 1.0,
+    "vampireMobs": 1.0,
+    "againstPlayers": 1.0,
+    "scaleWithMobHealth": false,
+    "scaleAboveHealth": 20.0,
+    "scaleUpTo": 20.0,
+    "maxPerHit": 0.0,
+    "pvpArmourCurve": true,
+    "modHitFloorPercent": 35.0
+  },
+  "standDamage": {
+    "jojoha:star_platinum": 1.0,
+    "jojoha:hermit_purple": 1.0,
+    "jojoha:the_world": 1.0,
+    "jojoha:hierophant_green": 1.0,
+    "jojoha:silver_chariot": 1.0,
+    "jojoha:magicians_red": 1.0,
+    "jojoha:anubis": 1.0
+  },
+  "combat": {
+    "movementKeys": true,
+    "parryLagAllowanceTicks": 3.0,
+    "lastStandHealthPercent": 40.0,
+    "groupsTakeTurns": true,
+    "groupMeleeAttackers": 2.0,
+    "timeStopperMoveTicks": 40.0,
+    "scytheSweepDamage": 6.0,
+    "scytheSweepRadius": 3.0,
+    "scytheSweepCooldownTicks": 50.0,
+    "clackerThrowDamage": 5.0,
+    "clackerSpinDamage": 6.5
+  },
+  "statuses": {
+    "mobsInflictStatuses": true,
+    "burningDamagePerSecond": 1.0,
+    "burningTicks": 100.0,
+    "staggerTicks": 18.0,
+    "sunlightYellowStunTicks": 30.0,
+    "vaporousFreezeTicks": 100.0,
+    "repeatStunPercent": 50.0,
+    "repeatStunWindowTicks": 60.0,
+    "bossStatusPercent": 50.0
+  },
+  "stand": {
+    "standBlockBreaking": "always",
+    "hardestBreakable": 4.0,
+    "blocksPerBlow": 2.0,
+    "standPlacementRange": 1.5,
+    "customIdles": true,
+    "magicianFlames": true,
+    "standDrainCombatSeconds": 110.0,
+    "standDrainIdleSeconds": 300.0,
+    "halfSummonRecoverySeconds": 30.0,
+    "defenseSkillCost": 25.0,
+    "defensePunchSlow": 1.5
+  },
+  "powers": {
+    "playerArrowOdds": 1.0,
+    "mobArrowOdds": 1.0,
+    "spiritLean": 4.0,
+    "standSpread": 0.5,
+    "legendaryTraitChance": 3.0,
+    "birthmarkChance": 2.0,
+    "secondHandChance": 20.0,
+    "fortunes": true,
+    "wickedTrembleTicks": 20.0,
+    "wickedTrembleRadius": 8.0,
+    "limbLoss": true,
+    "hermitPurpleMastery": 50.0,
+    "pillarManStartChance": 1.0,
+    "ultimateStrengthLevel": 2.0,
+    "ultimateStrengthSeconds": 10.0,
+    "wingFlightDrainPerSecond": 1.5,
+    "wingFlapCost": 3.0
+  },
+  "items": {
+    "soulChipsOnAnyArmor": false,
+    "starMirrorTicks": 1.0,
+    "fracturedShoulderPlate": 5.0,
+    "skullOfFortune": 1.5
+  },
+  "loot": {
+    "standArrows": 1.0,
+    "arrowheads": 1.0,
+    "requiemArrow": 1.0,
+    "heavensArrow": 1.0,
+    "memoryDiscs": 1.0,
+    "fishingArrows": 1.0,
+    "stoneMasks": 1.0,
+    "pathScrolls": 1.0,
+    "statCrystals": 1.0,
+    "anubis": 1.0,
+    "labyrinthKeys": 1.0,
+    "accessories": 1.0,
+    "bizarreFinds": 1.0,
+    "curios": 1.0
+  },
+  "spawns": {
+    "mobStandSpawnChance": 1.0,
+    "standUserPull": 3.0,
+    "standMobHealth": 50.0,
+    "standMobArmor": 4.0,
+    "anubisBearerOneIn": 500.0,
+    "vampireSpawnWeight": 5.0,
+    "willowSpawnChance": 25.0
+  },
+  "dungeons": {
+    "spawnerWaves": 3.0,
+    "spawnerWaveSize": 3.0,
+    "spawnerWaveDelaySeconds": 8.0,
+    "spawnerRange": 12.0,
+    "tntBarrelDamage": 10.0
+  },
+  "world": {
+    "dreamChance": 8.0,
+    "crows": true,
+    "bogWisps": true,
+    "landStorms": true,
+    "rockfalls": true,
+    "supporterPerks": true
+  },
+  "events": {
+    "firstEventDay": 7.0,
+    "vampireNight": true,
+    "vampireNightOneIn": 8.0,
+    "meteorShower": true,
+    "meteorShowerOneIn": 10.0,
+    "vampireRaid": true,
+    "vampireRaidOneIn": 12.0,
+    "roamingBands": true,
+    "roamingBandOneIn": 10.0,
+    "bandClashOneIn": 3.0,
+    "skirmishes": true,
+    "standUserApproach": true,
+    "roadTravellers": true
+  }
+}
