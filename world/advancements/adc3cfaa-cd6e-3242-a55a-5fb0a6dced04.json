@@ -30443,5 +30443,53 @@
     },
     "done": true
   },
+  "create:extendo_grip": {
+    "criteria": {
+      "0": "2026-12-19 21:41:53 +0700"
+    },
+    "done": true
+  },
+  "croptopia:gather_food": {
+    "criteria": {
+      "hamburger": "2026-12-19 21:26:54 +0700"
+    },
+    "done": false
+  },
+  "croptopia:eatcrafted": {
+    "criteria": {
+      "eat_crafted": "2026-12-19 21:37:09 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:main/craft_knife": {
+    "criteria": {
+      "diamond_knife": "2026-12-19 22:06:21 +0700"
+    },
+    "done": true
+  },
+  "create:burner": {
+    "criteria": {
+      "0": "2026-12-19 21:42:12 +0700"
+    },
+    "done": true
+  },
+  "croptopia:frying_pan": {
+    "criteria": {
+      "frying_pan": "2026-12-19 21:26:16 +0700"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:iron_knife": {
+    "criteria": {
+      "has_iron_knife": "2026-12-19 22:06:21 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:main/use_cutting_board": {
+    "criteria": {
+      "cutting_board": "2026-12-19 22:07:08 +0700"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
