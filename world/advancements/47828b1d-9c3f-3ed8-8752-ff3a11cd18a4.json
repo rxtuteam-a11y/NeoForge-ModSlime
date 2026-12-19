@@ -30249,15 +30249,52 @@
     },
     "done": true
   },
+  "jojoha:part3/a_broken_point": {
+    "criteria": {
+      "granted": "2026-12-19 22:45:47 +0700"
+    },
+    "done": true
+  },
   "jojoha:part3/the_arrow": {
     "criteria": {
       "granted": "2026-12-19 22:47:09 +0700"
     },
     "done": true
   },
-  "jojoha:part3/a_broken_point": {
+  "farmersdelight:main/get_fd_seed": {
     "criteria": {
-      "granted": "2026-12-19 22:45:47 +0700"
+      "onion": "2026-12-19 23:42:37 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/lava_bucket": {
+    "criteria": {
+      "lava_bucket": "2026-12-19 23:39:53 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:main/craft_knife": {
+    "criteria": {
+      "diamond_knife": "2026-12-19 23:38:14 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:trickor_treat": {
+    "criteria": {
+      "trickor_treat_0": "2026-12-19 23:42:37 +0700",
+      "trickor_treat_7": "2026-12-19 23:42:37 +0700"
+    },
+    "done": false
+  },
+  "alexscaves:alexscaves/cave_tablet": {
+    "criteria": {
+      "cave_tablet": "2026-12-19 23:42:37 +0700"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:iron_knife": {
+    "criteria": {
+      "has_iron_knife": "2026-12-19 23:38:14 +0700"
     },
     "done": true
   },

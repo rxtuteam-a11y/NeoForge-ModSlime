@@ -30528,5 +30528,11 @@
     },
     "done": false
   },
+  "minecraft:adventure/under_lock_and_key": {
+    "criteria": {
+      "under_lock_and_key": "2026-12-19 23:42:42 +0700"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
