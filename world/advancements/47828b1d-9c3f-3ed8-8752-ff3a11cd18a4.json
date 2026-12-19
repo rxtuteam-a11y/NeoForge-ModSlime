@@ -30249,5 +30249,17 @@
     },
     "done": true
   },
+  "jojoha:part3/the_arrow": {
+    "criteria": {
+      "granted": "2026-12-19 22:47:09 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part3/a_broken_point": {
+    "criteria": {
+      "granted": "2026-12-19 22:45:47 +0700"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }

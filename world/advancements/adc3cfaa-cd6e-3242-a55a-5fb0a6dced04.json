@@ -29802,6 +29802,7 @@
       "minecraft:drowned": "2026-12-18 22:59:11 +0700",
       "minecraft:zombie_villager": "2026-12-17 18:00:24 +0700",
       "minecraft:husk": "2026-12-17 14:47:48 +0700",
+      "minecraft:bogged": "2026-12-19 23:11:37 +0700",
       "minecraft:slime": "2026-12-17 17:25:35 +0700"
     },
     "done": false
@@ -30443,9 +30444,9 @@
     },
     "done": true
   },
-  "create:extendo_grip": {
+  "croptopia:frying_pan": {
     "criteria": {
-      "0": "2026-12-19 21:41:53 +0700"
+      "frying_pan": "2026-12-19 21:26:16 +0700"
     },
     "done": true
   },
@@ -30461,9 +30462,9 @@
     },
     "done": true
   },
-  "farmersdelight:main/craft_knife": {
+  "create:extendo_grip": {
     "criteria": {
-      "diamond_knife": "2026-12-19 22:06:21 +0700"
+      "0": "2026-12-19 21:41:53 +0700"
     },
     "done": true
   },
@@ -30473,9 +30474,9 @@
     },
     "done": true
   },
-  "croptopia:frying_pan": {
+  "farmersdelight:main/craft_knife": {
     "criteria": {
-      "frying_pan": "2026-12-19 21:26:16 +0700"
+      "diamond_knife": "2026-12-19 22:06:21 +0700"
     },
     "done": true
   },
@@ -30488,6 +30489,42 @@
   "farmersdelight:main/use_cutting_board": {
     "criteria": {
       "cutting_board": "2026-12-19 22:07:08 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/antique_map": {
+    "criteria": {
+      "has_item_supplementaries_antique_ink_1": "2026-12-19 23:11:23 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/minecraft_trials_edition": {
+    "criteria": {
+      "minecraft_trials_edition": "2026-12-19 23:10:41 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/salvage_sherd": {
+    "criteria": {
+      "has_sherd": "2026-12-19 23:12:41 +0700"
+    },
+    "done": false
+  },
+  "lootr:pot_opened": {
+    "criteria": {
+      "pot_opened": "2026-12-19 23:11:29 +0700"
+    },
+    "done": true
+  },
+  "lootr:archaeologist": {
+    "criteria": {
+      "got_pot": "2026-12-19 23:11:29 +0700"
+    },
+    "done": false
+  },
+  "supplementaries:recipe/antique_book": {
+    "criteria": {
+      "has_item_supplementaries_antique_ink_1": "2026-12-19 23:11:23 +0700"
     },
     "done": true
   },

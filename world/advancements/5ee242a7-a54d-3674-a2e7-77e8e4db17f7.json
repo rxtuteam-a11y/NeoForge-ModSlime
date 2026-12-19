@@ -30347,15 +30347,15 @@
     },
     "done": false
   },
-  "minecraft:adventure/whos_the_pillager_now": {
-    "criteria": {
-      "kill_pillager": "2026-12-19 13:45:40 +0700"
-    },
-    "done": true
-  },
   "jojoha:part3/a_soul_in_a_chip": {
     "criteria": {
       "granted": "2026-12-19 13:36:35 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/whos_the_pillager_now": {
+    "criteria": {
+      "kill_pillager": "2026-12-19 13:45:40 +0700"
     },
     "done": true
   },
