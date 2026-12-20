@@ -29591,6 +29591,7 @@
       "muskeg": "2026-12-18 11:06:56 +0700",
       "shrubland": "2026-12-20 10:33:00 +0700",
       "snowblossom_grove": "2026-12-18 11:06:34 +0700",
+      "rocky_shrubland": "2026-12-20 11:05:56 +0700",
       "old_growth_dead_forest": "2026-12-18 20:16:20 +0700",
       "redwood_forest": "2026-12-18 09:28:20 +0700",
       "aspen_glade": "2026-12-17 08:35:04 +0700",
@@ -29606,7 +29607,9 @@
       "lavender_field": "2026-12-17 08:55:03 +0700",
       "maple_woods": "2026-12-17 09:15:37 +0700",
       "fir_clearing": "2026-12-17 08:35:01 +0700",
+      "pumpkin_patch": "2026-12-20 11:13:05 +0700",
       "prairie": "2026-12-18 10:03:18 +0700",
+      "grassland": "2026-12-20 11:07:37 +0700",
       "snowy_coniferous_forest": "2026-12-18 11:08:40 +0700",
       "snowy_fir_clearing": "2026-12-18 11:06:28 +0700",
       "tundra": "2026-12-18 20:10:01 +0700",
@@ -29614,6 +29617,7 @@
       "field": "2026-12-18 11:02:39 +0700",
       "orchard": "2026-12-18 10:34:10 +0700",
       "overgrown_greens": "2026-12-18 09:28:10 +0700",
+      "bog": "2026-12-20 11:13:06 +0700",
       "snowy_maple_woods": "2026-12-18 11:06:40 +0700",
       "crag": "2026-12-18 10:44:13 +0700",
       "coniferous_forest": "2026-12-17 08:35:30 +0700",
@@ -29648,6 +29652,7 @@
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
       "minecraft:pillager": "2026-12-17 10:14:27 +0700",
+      "minecraft:cave_spider": "2026-12-20 11:42:39 +0700",
       "minecraft:skeleton": "2026-12-17 15:31:13 +0700",
       "minecraft:phantom": "2026-12-18 09:29:05 +0700",
       "minecraft:vindicator": "2026-12-17 10:20:06 +0700",
@@ -29750,6 +29755,7 @@
       "minecraft:sunflower_plains": "2026-12-18 09:42:42 +0700",
       "minecraft:cherry_grove": "2026-12-18 10:24:15 +0700",
       "minecraft:birch_forest": "2026-12-18 20:24:22 +0700",
+      "minecraft:windswept_hills": "2026-12-20 11:13:21 +0700",
       "minecraft:old_growth_spruce_taiga": "2026-12-18 11:04:23 +0700",
       "minecraft:snowy_beach": "2026-12-18 11:07:45 +0700",
       "minecraft:flower_forest": "2026-12-18 10:41:56 +0700",
@@ -29760,6 +29766,7 @@
       "minecraft:snowy_taiga": "2026-12-18 12:33:45 +0700",
       "minecraft:frozen_peaks": "2026-12-18 10:27:46 +0700",
       "minecraft:old_growth_birch_forest": "2026-12-18 09:37:17 +0700",
+      "minecraft:deep_dark": "2026-12-20 11:41:13 +0700",
       "minecraft:grove": "2026-12-20 10:33:45 +0700",
       "minecraft:meadow": "2026-12-18 20:26:04 +0700",
       "minecraft:plains": "2026-12-17 08:42:05 +0700"
@@ -30381,6 +30388,12 @@
     },
     "done": true
   },
+  "cold_sweat:full_insulation": {
+    "criteria": {
+      "requirement": "2026-12-20 10:26:53 +0700"
+    },
+    "done": true
+  },
   "farmersdelight:main/craft_knife": {
     "criteria": {
       "diamond_knife": "2026-12-20 10:27:44 +0700"
@@ -30393,9 +30406,21 @@
     },
     "done": true
   },
-  "cold_sweat:full_insulation": {
+  "minecraft:nether/obtain_blaze_rod": {
     "criteria": {
-      "requirement": "2026-12-20 10:26:53 +0700"
+      "blaze_rod": "2026-12-20 10:59:02 +0700"
+    },
+    "done": true
+  },
+  "vampiresdelight:main/get_weathered_letter": {
+    "criteria": {
+      "weathered_letter": "2026-12-20 11:15:15 +0700"
+    },
+    "done": true
+  },
+  "lootr:100loot": {
+    "criteria": {
+      "opened_100": "2026-12-20 11:43:21 +0700"
     },
     "done": true
   },
