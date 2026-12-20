@@ -30537,33 +30537,15 @@
     },
     "done": true
   },
-  "jojoha:part2/path_trickster": {
-    "criteria": {
-      "granted": "2026-12-20 00:19:08 +0700"
-    },
-    "done": true
-  },
   "sophisticatedbackpacks:recipes/misc/magnet_upgrade": {
     "criteria": {
       "has_pickup_upgrade": "2026-12-20 00:18:29 +0700"
     },
     "done": true
   },
-  "supplementaries:recipe/trapped_present": {
+  "sophisticatedbackpacks:recipes/misc/advanced_pickup_upgrade": {
     "criteria": {
-      "has_item_minecraft_tripwire_hook_1": "2026-12-20 00:55:57 +0700"
-    },
-    "done": true
-  },
-  "graveyard:graveyard/kill_graveyard_mob": {
-    "criteria": {
-      "skeleton_creeper": "2026-12-20 00:20:04 +0700"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/trapped_chest": {
-    "criteria": {
-      "has_tripwire_hook": "2026-12-20 00:55:57 +0700"
+      "has_pickup_upgrade": "2026-12-20 00:18:29 +0700"
     },
     "done": true
   },
@@ -30573,9 +30555,45 @@
     },
     "done": false
   },
-  "sophisticatedbackpacks:recipes/misc/advanced_pickup_upgrade": {
+  "jojoha:part2/path_trickster": {
     "criteria": {
-      "has_pickup_upgrade": "2026-12-20 00:18:29 +0700"
+      "granted": "2026-12-20 00:19:08 +0700"
+    },
+    "done": true
+  },
+  "graveyard:graveyard/kill_graveyard_mob": {
+    "criteria": {
+      "skeleton_creeper": "2026-12-20 00:20:04 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/trapped_present": {
+    "criteria": {
+      "has_item_minecraft_tripwire_hook_1": "2026-12-20 00:55:57 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/trapped_chest": {
+    "criteria": {
+      "has_tripwire_hook": "2026-12-20 00:55:57 +0700"
+    },
+    "done": true
+  },
+  "idas:tinkers_workshop": {
+    "criteria": {
+      "in_tinkers_workshop": "2026-12-20 14:32:11 +0700"
+    },
+    "done": true
+  },
+  "idas:redhorn_guild": {
+    "criteria": {
+      "in_redhorn_guild": "2026-12-20 14:30:10 +0700"
+    },
+    "done": true
+  },
+  "quark:content/get_forgotten_hat": {
+    "criteria": {
+      "get_forgotten_hat": "2026-12-20 15:16:10 +0700"
     },
     "done": true
   },
