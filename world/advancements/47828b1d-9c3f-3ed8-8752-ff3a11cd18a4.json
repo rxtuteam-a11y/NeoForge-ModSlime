@@ -30305,15 +30305,21 @@
     },
     "done": true
   },
+  "croptopia:root": {
+    "criteria": {
+      "root": "2026-12-19 23:46:19 +0700"
+    },
+    "done": true
+  },
   "vampiresdelight:main/get_weathered_letter": {
     "criteria": {
       "weathered_letter": "2026-12-19 23:46:51 +0700"
     },
     "done": true
   },
-  "croptopia:root": {
+  "jojoha:part3/stand_proud": {
     "criteria": {
-      "root": "2026-12-19 23:46:19 +0700"
+      "granted": "2026-12-20 10:05:42 +0700"
     },
     "done": true
   },

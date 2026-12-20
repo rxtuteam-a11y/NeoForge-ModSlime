@@ -29589,6 +29589,7 @@
     "criteria": {
       "forested_field": "2026-12-18 11:03:10 +0700",
       "muskeg": "2026-12-18 11:06:56 +0700",
+      "shrubland": "2026-12-20 10:33:00 +0700",
       "snowblossom_grove": "2026-12-18 11:06:34 +0700",
       "old_growth_dead_forest": "2026-12-18 20:16:20 +0700",
       "redwood_forest": "2026-12-18 09:28:20 +0700",
@@ -29600,6 +29601,7 @@
       "pasture": "2026-12-18 10:03:27 +0700",
       "marsh": "2026-12-18 10:42:26 +0700",
       "jade_cliffs": "2026-12-18 10:53:21 +0700",
+      "mystic_grove": "2026-12-20 10:33:01 +0700",
       "cold_desert": "2026-12-18 11:07:54 +0700",
       "lavender_field": "2026-12-17 08:55:03 +0700",
       "maple_woods": "2026-12-17 09:15:37 +0700",
@@ -29758,6 +29760,7 @@
       "minecraft:snowy_taiga": "2026-12-18 12:33:45 +0700",
       "minecraft:frozen_peaks": "2026-12-18 10:27:46 +0700",
       "minecraft:old_growth_birch_forest": "2026-12-18 09:37:17 +0700",
+      "minecraft:grove": "2026-12-20 10:33:45 +0700",
       "minecraft:meadow": "2026-12-18 20:26:04 +0700",
       "minecraft:plains": "2026-12-17 08:42:05 +0700"
     },
@@ -30357,6 +30360,42 @@
   "minecraft:adventure/whos_the_pillager_now": {
     "criteria": {
       "kill_pillager": "2026-12-19 13:45:40 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/gold_backpack": {
+    "criteria": {
+      "has_iron_backpack": "2026-12-20 09:45:02 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:lifeturnedouttobeacomedy": {
+    "criteria": {
+      "lifeturnedouttobeacomedy_0": "2026-12-20 09:57:27 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/shiny_gear": {
+    "criteria": {
+      "diamond_leggings": "2026-12-20 10:26:49 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:main/craft_knife": {
+    "criteria": {
+      "diamond_knife": "2026-12-20 10:27:44 +0700"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:iron_knife": {
+    "criteria": {
+      "has_iron_knife": "2026-12-20 10:27:44 +0700"
+    },
+    "done": true
+  },
+  "cold_sweat:full_insulation": {
+    "criteria": {
+      "requirement": "2026-12-20 10:26:53 +0700"
     },
     "done": true
   },
