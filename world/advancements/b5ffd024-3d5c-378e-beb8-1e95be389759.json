@@ -30405,6 +30405,12 @@
     },
     "done": true
   },
+  "graveyard:graveyard/scare_crows": {
+    "criteria": {
+      "scare": "2026-12-20 14:52:58 +0700"
+    },
+    "done": true
+  },
   "idas:tinkers_workshop": {
     "criteria": {
       "in_tinkers_workshop": "2026-12-20 15:01:18 +0700"
@@ -30426,12 +30432,6 @@
   "supplementaries:recipe/soap/clear": {
     "criteria": {
       "has_item_supplementaries_soap_1": "2026-12-20 15:02:00 +0700"
-    },
-    "done": true
-  },
-  "graveyard:graveyard/scare_crows": {
-    "criteria": {
-      "scare": "2026-12-20 14:52:58 +0700"
     },
     "done": true
   },

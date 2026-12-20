@@ -30579,15 +30579,15 @@
     },
     "done": true
   },
-  "idas:tinkers_workshop": {
-    "criteria": {
-      "in_tinkers_workshop": "2026-12-20 14:32:11 +0700"
-    },
-    "done": true
-  },
   "idas:redhorn_guild": {
     "criteria": {
       "in_redhorn_guild": "2026-12-20 14:30:10 +0700"
+    },
+    "done": true
+  },
+  "idas:tinkers_workshop": {
+    "criteria": {
+      "in_tinkers_workshop": "2026-12-20 14:32:11 +0700"
     },
     "done": true
   },
