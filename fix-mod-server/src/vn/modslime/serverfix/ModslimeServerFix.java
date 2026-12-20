@@ -8,6 +8,6 @@ public class ModslimeServerFix {
     public static final String MOD_ID = "modslime_serverfix";
 
     public ModslimeServerFix() {
-        System.out.println("[ModSlime ServerFix] Đã nạp: chống crash 'Cannot encode empty ItemStack' khi lưu mũi tên (Stand JOJO bắt mũi tên)");
+        System.out.println("[ModSlime ServerFix] Đã nạp: chống crash mũi tên rỗng (Stand JOJO) và Improved Mobs tìm đường khi mob = null");
     }
 }
