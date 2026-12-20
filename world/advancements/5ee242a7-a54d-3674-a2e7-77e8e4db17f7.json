@@ -30582,5 +30582,23 @@
     },
     "done": true
   },
+  "dungeons_arise:find_lighthouse": {
+    "criteria": {
+      "location0": "2026-12-20 16:41:32 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:exorcism": {
+    "criteria": {
+      "exorcism_0": "2026-12-20 16:51:41 +0700"
+    },
+    "done": true
+  },
+  "dungeons_arise:find_illager_windmill": {
+    "criteria": {
+      "location0": "2026-12-20 16:41:02 +0700"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }

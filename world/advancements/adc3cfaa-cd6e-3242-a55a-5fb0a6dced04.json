@@ -29714,6 +29714,7 @@
       "minecraft:lukewarm_ocean": "2026-12-18 10:05:57 +0700",
       "minecraft:stony_shore": "2026-12-17 01:14:13 +0700",
       "minecraft:snowy_plains": "2026-12-18 21:15:26 +0700",
+      "minecraft:old_growth_birch_forest": "2026-12-20 16:34:01 +0700",
       "minecraft:meadow": "2026-12-17 15:06:36 +0700",
       "minecraft:windswept_gravelly_hills": "2026-12-18 21:29:34 +0700",
       "minecraft:savanna": "2026-12-17 18:46:57 +0700",
@@ -29731,6 +29732,7 @@
     "criteria": {
       "minecraft:cooked_porkchop": "2026-12-16 23:21:17 +0700",
       "minecraft:cooked_mutton": "2026-12-17 00:25:55 +0700",
+      "minecraft:chicken": "2026-12-20 16:33:54 +0700",
       "minecraft:beef": "2026-12-18 22:14:29 +0700",
       "minecraft:cooked_beef": "2026-12-17 01:47:30 +0700"
     },
@@ -29739,6 +29741,7 @@
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
       "cooked_porkchop": "2026-12-16 23:21:17 +0700",
+      "chicken": "2026-12-20 16:33:54 +0700",
       "bread": "2026-12-17 16:13:13 +0700",
       "golden_apple": "2026-12-18 22:18:07 +0700",
       "cookie": "2026-12-17 17:14:41 +0700",
@@ -29801,7 +29804,9 @@
       "minecraft:cave_spider": "2026-12-19 23:54:54 +0700",
       "minecraft:breeze": "2026-12-19 23:48:24 +0700",
       "minecraft:silverfish": "2026-12-18 22:30:16 +0700",
+      "minecraft:stray": "2026-12-20 16:57:00 +0700",
       "minecraft:spider": "2026-12-17 17:37:27 +0700",
+      "minecraft:vex": "2026-12-20 16:55:00 +0700",
       "minecraft:zombie": "2026-12-16 23:30:58 +0700",
       "minecraft:creeper": "2026-12-17 17:37:31 +0700",
       "minecraft:drowned": "2026-12-18 22:59:11 +0700",
@@ -29898,7 +29903,8 @@
       "huntingpost": "2026-12-18 10:59:06 +0700",
       "blastfurnace": "2026-12-16 23:44:43 +0700",
       "woodworkingtable": "2026-12-18 10:58:15 +0700",
-      "fletchingtable": "2026-12-18 10:54:47 +0700"
+      "fletchingtable": "2026-12-18 10:54:47 +0700",
+      "brewingstand": "2026-12-20 17:01:32 +0700"
     },
     "done": false
   },
@@ -30594,6 +30600,24 @@
   "quark:content/get_forgotten_hat": {
     "criteria": {
       "get_forgotten_hat": "2026-12-20 15:16:10 +0700"
+    },
+    "done": true
+  },
+  "create:sturdy_sheet": {
+    "criteria": {
+      "0": "2026-12-20 16:41:57 +0700"
+    },
+    "done": true
+  },
+  "create:brass": {
+    "criteria": {
+      "0": "2026-12-20 16:41:43 +0700"
+    },
+    "done": true
+  },
+  "graveyard:graveyard/scare_crows": {
+    "criteria": {
+      "scare": "2026-12-20 16:54:08 +0700"
     },
     "done": true
   },

@@ -29693,9 +29693,12 @@
       "minecraft:pillager": "2026-12-16 23:56:42 +0700",
       "minecraft:skeleton": "2026-12-17 00:35:26 +0700",
       "minecraft:phantom": "2026-12-16 23:37:22 +0700",
+      "minecraft:cave_spider": "2026-12-20 16:38:23 +0700",
       "minecraft:vindicator": "2026-12-17 01:18:44 +0700",
       "minecraft:enderman": "2026-12-17 00:13:37 +0700",
+      "minecraft:stray": "2026-12-20 16:55:42 +0700",
       "minecraft:spider": "2026-12-19 02:21:10 +0700",
+      "minecraft:vex": "2026-12-20 16:55:46 +0700",
       "minecraft:zombie": "2026-12-16 23:05:33 +0700",
       "minecraft:creeper": "2026-12-19 03:55:37 +0700",
       "minecraft:drowned": "2026-12-19 01:23:27 +0700",
@@ -30438,6 +30441,42 @@
   "supplementaries:recipe/antique_map_clean": {
     "criteria": {
       "has_item_supplementaries_soap_1": "2026-12-20 15:02:00 +0700"
+    },
+    "done": true
+  },
+  "minecraft:nether/brew_potion": {
+    "criteria": {
+      "potion": "2026-12-20 17:01:16 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:dismantledto_bones": {
+    "criteria": {
+      "dismantledto_bones_0": "2026-12-20 17:00:10 +0700"
+    },
+    "done": true
+  },
+  "create:brass": {
+    "criteria": {
+      "0": "2026-12-20 16:42:04 +0700"
+    },
+    "done": true
+  },
+  "idas:redhorn_guild": {
+    "criteria": {
+      "in_redhorn_guild": "2026-12-20 16:54:03 +0700"
+    },
+    "done": true
+  },
+  "quark:content/get_forgotten_hat": {
+    "criteria": {
+      "get_forgotten_hat": "2026-12-20 16:32:01 +0700"
+    },
+    "done": true
+  },
+  "lootr:100loot": {
+    "criteria": {
+      "opened_100": "2026-12-20 16:34:01 +0700"
     },
     "done": true
   },

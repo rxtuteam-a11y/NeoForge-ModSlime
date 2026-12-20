@@ -1,4 +1,4 @@
-name: Thử khởi động server (bộ mod trong server-mods)
+name: Thử khởi động server (bộ mod trong server-mods, world thật)
 on:
   push:
     branches: [claude/minecraft-server-web-launcher-onal90]
@@ -12,11 +12,6 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-        with:
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /*
-            !/world/
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: "21" }
       - name: Libraries từ cache
@@ -36,8 +31,9 @@ jobs:
           cp -rn /tmp/x/NeoForge-ModSlime/libraries ./
       - name: Bộ mod server-mods, config hiện tại, world thử mới
         run: |
-          rm -rf mods world
+          rm -rf mods
           mkdir mods && cp server-mods/*.jar mods/ && cp server-mods/chi-server/*.jar mods/ 2>/dev/null || true
+          bash fix-mod-server/build.sh libraries mods/modslime-serverfix-1.0.0.jar
           echo "Số mod: $(ls mods | wc -l)"
       - name: Khởi động, chờ Done, chạy thêm rồi tắt
         run: |
@@ -54,15 +50,25 @@ jobs:
           done
           echo "BOOT_OK=$ok sau ${i}s"
           if [ $ok = 1 ]; then
-            echo "forceload add -200 -200 200 200" >&3; sleep 90
-            echo "locate structure #minecraft:village" >&3
-            echo "list" >&3; sleep 20
+            # Nạp đúng các vùng người chơi đang ở trên world thật (nơi server crash)
+            echo "forceload add -6534 -559 -6334 -359" >&3; sleep 60
+            echo "forceload add -10583 -1425 -10383 -1225" >&3; sleep 60
+            echo "time add 6000" >&3; sleep 90
+            echo "execute in minecraft:overworld run summon minecraft:skeleton -6434 80 -459" >&3
+            echo "execute in minecraft:overworld run summon minecraft:arrow -6434 90 -459 {Motion:[0.0,-1.0,0.0]}" >&3; sleep 5
+            echo "execute in minecraft:overworld run data get entity @e[type=minecraft:arrow,limit=1]" >&3; sleep 5
+            echo "forceload remove all" >&3; sleep 20
+            echo "list" >&3; sleep 5
             echo "save-all flush" >&3; sleep 15
             echo "stop" >&3
             for i in $(seq 1 300); do kill -0 $PID 2>/dev/null || break; sleep 1; done
             kill -0 $PID 2>/dev/null && { echo "TREO khi tắt"; kill -9 $PID; }
           fi
           kill $HOLD 2>/dev/null || true
+          echo "===== CRASH ====="
+          grep -n "ModSlime ServerFix\|AbstractArrowMixin\|modslime_serverfix" server.out | head -10
+          grep -n -A70 'Encountered an unexpected exception\|Exception in server tick loop' server.out | head -120 || true
+          for f in crash-reports/*.txt; do [ -f "$f" ] && { echo "### $f"; head -n 120 "$f"; }; done
           echo "===== Lỗi/cảnh báo đáng chú ý ====="
           grep -nE 'ERROR|Exception|FATAL|Crash|crash' server.out | grep -vE 'Advancement|recipe|Recipe|loot_table|Couldn.t parse' | head -80 || true
           echo "===== Cuối log ====="
