@@ -1,0 +1,5 @@
+{
+  "_info": "Conjuration: how long a summoned atronach stays, whether summoned by a staff or by a creature (seconds).",
+  "flameAtronachDurationSeconds": 120,
+  "stormAtronachDurationSeconds": 120
+}
