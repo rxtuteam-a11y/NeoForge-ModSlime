@@ -30325,33 +30325,9 @@
     },
     "done": true
   },
-  "minecraft:story/shiny_gear": {
-    "criteria": {
-      "diamond_chestplate": "2026-12-20 14:46:35 +0700"
-    },
-    "done": true
-  },
   "sophisticatedbackpacks:recipes/misc/netherite_backpack": {
     "criteria": {
       "has_diamond_backpack": "2026-12-20 14:09:08 +0700"
-    },
-    "done": true
-  },
-  "born_in_chaos_v1:good_demoman": {
-    "criteria": {
-      "good_demoman_0": "2026-12-20 14:43:23 +0700"
-    },
-    "done": true
-  },
-  "supplementaries:recipe/rope_arrow_add": {
-    "criteria": {
-      "has_item_supplementaries_rope_arrow_1": "2026-12-20 14:56:39 +0700"
-    },
-    "done": true
-  },
-  "alexsmobs:alexsmobs/seagull_steal": {
-    "criteria": {
-      "ex": "2026-12-20 14:50:33 +0700"
     },
     "done": true
   },
@@ -30364,6 +30340,30 @@
   "lootr:100loot": {
     "criteria": {
       "opened_100": "2026-12-20 14:32:22 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:good_demoman": {
+    "criteria": {
+      "good_demoman_0": "2026-12-20 14:43:23 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/shiny_gear": {
+    "criteria": {
+      "diamond_chestplate": "2026-12-20 14:46:35 +0700"
+    },
+    "done": true
+  },
+  "alexsmobs:alexsmobs/seagull_steal": {
+    "criteria": {
+      "ex": "2026-12-20 14:50:33 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/rope_arrow_add": {
+    "criteria": {
+      "has_item_supplementaries_rope_arrow_1": "2026-12-20 14:56:39 +0700"
     },
     "done": true
   },
