@@ -301,16 +301,31 @@ def detect_network_info(force=False):
 # Logging, Process Metrics & Minecraft Log Parser
 # ============================================================
 
+_PANEL_PREFIXES = ("[Panel]", "[Cloud]", "[GitHub", "[Google Drive]", "[Auto")
+
+
 def append_log(buf, line, max_lines=1500):
     clean = line.rstrip("\r\n")
+    if CLOUD_MODE and clean.startswith(_PANEL_PREFIXES):
+        print(clean, flush=True)  # hiện trong panel.log / log GitHub Actions để dễ kiểm tra lỗi
     with lock:
         buf.append(clean)
         if len(buf) > max_lines:
             del buf[: len(buf) - max_lines]
 
 
+_CRASH_MARKERS = ("Encountered an unexpected exception", "crash report has been saved",
+                  "Considering it to be crashed", "Preparing crash report", "Exception in server tick loop")
+
+
 def _parse_minecraft_log_line(line: str):
-    global server_ready, next_autosave_ts
+    global server_ready, next_autosave_ts, crash_detected, user_stop_requested
+    # Quản trị viên gõ /stop trong game: "[Tên: Stopping the server]" -> tắt có chủ ý, không tự bật lại
+    if re.search(r"\[[A-Za-z0-9_.]{1,32}: Stopping the server\]", line):
+        user_stop_requested = True
+    if not crash_detected and any(m in line for m in _CRASH_MARKERS):
+        crash_detected = True
+        append_log(console_lines, "[Panel] Phát hiện server bị crash: " + line.strip()[:300])
     if "Saved the game" in line:
         world_saved_event.set()
     # Dòng log thật của Minecraft khi bắt đầu tắt (không khớp tin nhắn chat "<Tên> ...")
@@ -864,10 +879,12 @@ def start_minecraft_server():
             ensure_mods_on_linux_bg()
             return False, "Đang tải bộ mod từ Google Drive, hãy xem Console và bấm lại sau 30 giây!"
 
-    global server_stopping, _stop_watchdog_started
+    global server_stopping, _stop_watchdog_started, crash_detected, user_stop_requested
     with lock:
         server_stopping = False
         _stop_watchdog_started = False
+        crash_detected = False
+        user_stop_requested = False
         server_ready = False
         online_players.clear()
         server_start_time = time.time()
@@ -899,6 +916,7 @@ def start_minecraft_server():
         if RCLONE_REMOTE:
             backup_to_gdrive("Server Stopped")
         server_stopped_since = time.time()
+        _maybe_auto_restart()
 
     try:
         server_proc = subprocess.Popen(
@@ -942,6 +960,30 @@ def send_server_command(command_str: str):
 
 server_stopping = False
 _stop_watchdog_started = False
+crash_detected = False        # log Minecraft có dấu hiệu crash trong phiên chạy hiện tại
+user_stop_requested = False   # tắt bằng nút TẮT / lệnh stop ở console web / hết giờ phiên
+auto_restart_times = []       # mốc thời gian các lần tự bật lại (chống vòng lặp crash)
+
+
+def _maybe_auto_restart():
+    """Server tự tắt mà không ai bấm TẮT (crash, hoặc tắt bất thường) -> tự bật lại ngay trong
+    phiên GitHub, tối đa 3 lần/30 phút, không bật lại khi sắp hết giờ phiên."""
+    if not CLOUD_MODE or user_stop_requested:
+        return
+    now = time.time()
+    if CLOUD_DEADLINE and now >= CLOUD_DEADLINE - 15 * 60:
+        return
+    auto_restart_times[:] = [t for t in auto_restart_times if now - t < 30 * 60]
+    reason = "crash" if crash_detected else "tắt bất thường (không ai bấm TẮT)"
+    if len(auto_restart_times) >= 3:
+        append_log(console_lines, f"[Panel] Server {reason} quá 3 lần trong 30 phút — không tự bật lại nữa.")
+        return
+    auto_restart_times.append(now)
+    append_log(console_lines, f"[Panel] Server {reason} — world đã lưu, tự động bật lại sau 10 giây "
+                              f"(lần {len(auto_restart_times)}/3)...")
+    time.sleep(10)
+    ok, msg = start_minecraft_server()
+    append_log(console_lines, f"[Panel] Tự bật lại: {msg}")
 
 
 def start_stop_watchdog():
@@ -988,8 +1030,10 @@ def start_stop_watchdog():
 
 
 def stop_minecraft_server():
+    global user_stop_requested
     if not is_server_running():
         return False, "Server đã tắt sẵn!"
+    user_stop_requested = True
     append_log(console_lines, "[Panel] Đang tạm dừng Chunky, lưu World (save-all flush) và tắt Server an toàn...")
     send_server_command("chunky pause")
     time.sleep(0.3)
