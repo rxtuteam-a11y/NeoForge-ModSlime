@@ -164,6 +164,34 @@ jobs:
           cd web-panel && python3 -c "import app,sys; ok,msg=app.sync_to_github('Lưu dự phòng cuối phiên'); print(msg); sys.exit(0 if ok else 1)" \
             || { echo "::error::Không đẩy được world lên GitHub"; exit 1; }
 
+      - name: 6b. Lưu log & báo cáo crash của phiên (để kiểm tra lỗi)
+        if: always() && steps.dup.outputs.skip != 'true'
+        continue-on-error: true
+        run: |
+          shopt -s nullglob
+          reports=(crash-reports/*.txt)
+          if [ ${#reports[@]} -gt 0 ]; then
+            latest=$(ls -t crash-reports/*.txt | head -1)
+            echo "::warning::Có ${#reports[@]} báo cáo crash, mới nhất: $latest"
+            head -n 80 "$latest"
+          else
+            echo "Không có báo cáo crash trong phiên này."
+          fi
+          echo "=== Thông báo của Web Panel ==="
+          grep -aE '^\[(Panel|Cloud)\]' panel.log | tail -n 40 || true
+      - name: 6c. Tải log phiên lên Actions (giữ 7 ngày)
+        if: always() && steps.dup.outputs.skip != 'true'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: server-logs-${{ github.run_number }}
+          path: |
+            logs/latest.log
+            logs/debug.log
+            crash-reports/
+            panel.log
+          if-no-files-found: ignore
+          retention-days: 7
       - name: 7. Báo trạng thái offline cho trang web
         if: always() && steps.dup.outputs.skip != 'true'
         env:

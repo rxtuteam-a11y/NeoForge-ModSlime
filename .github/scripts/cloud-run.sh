@@ -116,7 +116,7 @@ while kill -0 "$PANEL_PID" 2>/dev/null; do
   # latest.log bị tạo lại (server khởi động lại) -> in lại từ đầu thay vì im lặng mãi
   if [ "$N" -lt "$LAST_PRINTED" ]; then LAST_PRINTED=0; fi
   if [ "$N" -gt "$LAST_PRINTED" ]; then
-    sed -n "$((LAST_PRINTED + 1)),${N}p" logs/latest.log | tail -n 40
+    sed -n "$((LAST_PRINTED + 1)),${N}p" logs/latest.log | tail -n 400
     LAST_PRINTED=$N
   fi
   if [ -n "${PLAYIT_PID:-}" ] && ! kill -0 "$PLAYIT_PID" 2>/dev/null && [ -z "${PLAYIT_DEAD:-}" ]; then
