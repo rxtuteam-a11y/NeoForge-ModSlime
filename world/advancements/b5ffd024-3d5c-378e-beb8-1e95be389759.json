@@ -29626,6 +29626,7 @@
       "minecraft:snowy_slopes": "2026-12-19 02:17:21 +0700",
       "minecraft:beach": "2026-12-16 23:00:24 +0700",
       "minecraft:mushroom_fields": "2026-12-19 02:57:21 +0700",
+      "minecraft:forest": "2026-12-20 14:52:54 +0700",
       "minecraft:taiga": "2026-12-19 01:16:08 +0700",
       "minecraft:deep_ocean": "2026-12-17 00:56:55 +0700",
       "minecraft:river": "2026-12-16 23:16:10 +0700",
@@ -29878,9 +29879,10 @@
   },
   "create:wrench_goggles": {
     "criteria": {
-      "0": "2026-12-17 00:09:15 +0700"
+      "0": "2026-12-17 00:09:15 +0700",
+      "1": "2026-12-20 15:15:30 +0700"
     },
-    "done": false
+    "done": true
   },
   "minecraft:adventure/shoot_arrow": {
     "criteria": {
@@ -30323,21 +30325,9 @@
     },
     "done": true
   },
-  "born_in_chaos_v1:fighting_nightmares": {
-    "criteria": {
-      "fighting_nightmares_0": "2026-12-20 01:33:32 +0700"
-    },
-    "done": true
-  },
   "vampirism:vampire/kill_mother": {
     "criteria": {
       "main": "2026-12-20 00:16:06 +0700"
-    },
-    "done": false
-  },
-  "born_in_chaos_v1:squireofthe_dark_lord": {
-    "criteria": {
-      "squireofthe_dark_lord_6": "2026-12-20 00:19:33 +0700"
     },
     "done": false
   },
@@ -30350,19 +30340,8 @@
   },
   "vampirism:vampire/bat": {
     "criteria": {
+      "action": "2026-12-20 14:57:30 +0700",
       "main": "2026-12-20 00:16:06 +0700"
-    },
-    "done": false
-  },
-  "born_in_chaos_v1:the_wind_darkening": {
-    "criteria": {
-      "the_wind_darkening_0": "2026-12-20 00:30:49 +0700"
-    },
-    "done": true
-  },
-  "born_in_chaos_v1:junior_summoner": {
-    "criteria": {
-      "junior_summoner_0": "2026-12-20 01:06:33 +0700"
     },
     "done": true
   },
@@ -30378,17 +30357,17 @@
     },
     "done": false
   },
-  "vampirism:main/ancient_knowledge": {
-    "criteria": {
-      "blood_container": "2026-12-20 00:35:48 +0700"
-    },
-    "done": true
-  },
   "vampirism:vampire/sniped": {
     "criteria": {
       "main": "2026-12-20 00:16:06 +0700"
     },
     "done": false
+  },
+  "vampirism:vampire/become_vampire": {
+    "criteria": {
+      "main": "2026-12-20 00:16:06 +0700"
+    },
+    "done": true
   },
   "jojoha:part2/path_envious": {
     "criteria": {
@@ -30396,9 +30375,69 @@
     },
     "done": true
   },
-  "vampirism:vampire/become_vampire": {
+  "born_in_chaos_v1:squireofthe_dark_lord": {
     "criteria": {
-      "main": "2026-12-20 00:16:06 +0700"
+      "squireofthe_dark_lord_6": "2026-12-20 00:19:33 +0700"
+    },
+    "done": false
+  },
+  "born_in_chaos_v1:the_wind_darkening": {
+    "criteria": {
+      "the_wind_darkening_0": "2026-12-20 00:30:49 +0700"
+    },
+    "done": true
+  },
+  "vampirism:main/ancient_knowledge": {
+    "criteria": {
+      "blood_container": "2026-12-20 00:35:48 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:junior_summoner": {
+    "criteria": {
+      "junior_summoner_0": "2026-12-20 01:06:33 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:fighting_nightmares": {
+    "criteria": {
+      "fighting_nightmares_0": "2026-12-20 01:33:32 +0700"
+    },
+    "done": true
+  },
+  "idas:tinkers_workshop": {
+    "criteria": {
+      "in_tinkers_workshop": "2026-12-20 15:01:18 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/item_lore_clear": {
+    "criteria": {
+      "has_item_supplementaries_soap_1": "2026-12-20 15:02:00 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/antique_book_clean": {
+    "criteria": {
+      "has_item_supplementaries_soap_1": "2026-12-20 15:02:00 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/soap/clear": {
+    "criteria": {
+      "has_item_supplementaries_soap_1": "2026-12-20 15:02:00 +0700"
+    },
+    "done": true
+  },
+  "graveyard:graveyard/scare_crows": {
+    "criteria": {
+      "scare": "2026-12-20 14:52:58 +0700"
+    },
+    "done": true
+  },
+  "supplementaries:recipe/antique_map_clean": {
+    "criteria": {
+      "has_item_supplementaries_soap_1": "2026-12-20 15:02:00 +0700"
     },
     "done": true
   },
