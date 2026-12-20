@@ -702,10 +702,17 @@ world_saved_event = threading.Event()
 world_stop_saved_event = threading.Event()
 
 
-def save_world_snapshot(timeout=120):
+def save_world_snapshot(timeout=120, light=False):
     """save-off -> save-all flush -> chờ Minecraft báo 'Saved the game' để bản lưu không bị ghi dở.
+    light=True (lưu tự động định kỳ): KHÔNG ép ghi toàn bộ world (save-all flush làm server đứng
+    vài giây mỗi lần) mà dùng bản Minecraft tự lưu gần nhất (5 phút/lần): chỉ tạm dừng ghi đĩa
+    rồi chờ vài giây cho lượt ghi đang dở xong. Khi tắt server vẫn luôn lưu đầy đủ.
     Luôn gọi save_world_resume() sau khi sao lưu xong."""
     if not is_server_running() or server_stopping:
+        return True
+    if light:
+        send_server_command("save-off")
+        time.sleep(6)
         return True
     world_saved_event.clear()
     send_server_command("save-off")
@@ -742,7 +749,7 @@ def auto_backup_loop():
                     f"[Auto-Save 24/7] Đến chu kỳ {autosave_interval_min} phút — đang lưu World vào ổ đĩa và đẩy lên GitHub...",
                 )
                 try:
-                    save_world_snapshot()
+                    save_world_snapshot(light=True)
                     if is_server_running():
                         sync_to_github(f"Auto-Save 24/7 ({autosave_interval_min}m)")
                 finally:
