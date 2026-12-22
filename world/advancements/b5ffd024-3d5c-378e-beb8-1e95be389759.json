@@ -29581,27 +29581,31 @@
   },
   "biomesoplenty:biomesoplenty/all_biomes": {
     "criteria": {
-      "volcanic_plains": "2026-12-21 23:36:26 +0700",
-      "lavender_field": "2026-12-16 23:02:04 +0700",
       "shrubland": "2026-12-21 23:39:09 +0700",
-      "old_growth_woodland": "2026-12-21 23:36:24 +0700",
-      "maple_woods": "2026-12-17 01:09:12 +0700",
+      "rocky_shrubland": "2026-12-22 23:11:02 +0700",
       "old_growth_dead_forest": "2026-12-17 01:09:56 +0700",
       "redwood_forest": "2026-12-19 02:07:33 +0700",
+      "aspen_glade": "2026-12-16 23:18:30 +0700",
+      "dune_beach": "2026-12-16 23:00:23 +0700",
+      "floodplain": "2026-12-21 23:36:52 +0700",
+      "seasonal_forest": "2026-12-16 22:54:36 +0700",
+      "highland": "2026-12-22 23:02:46 +0700",
+      "dead_forest": "2026-12-17 01:09:59 +0700",
+      "jacaranda_glade": "2026-12-22 23:02:45 +0700",
+      "marsh": "2026-12-22 23:00:59 +0700",
+      "volcanic_plains": "2026-12-21 23:36:26 +0700",
+      "lavender_field": "2026-12-16 23:02:04 +0700",
+      "old_growth_woodland": "2026-12-21 23:36:24 +0700",
+      "maple_woods": "2026-12-17 01:09:12 +0700",
       "fir_clearing": "2026-12-16 23:18:34 +0700",
       "pumpkin_patch": "2026-12-18 22:04:38 +0700",
       "grassland": "2026-12-17 01:47:13 +0700",
       "prairie": "2026-12-19 02:08:42 +0700",
-      "aspen_glade": "2026-12-16 23:18:30 +0700",
-      "dune_beach": "2026-12-16 23:00:23 +0700",
       "gravel_beach": "2026-12-16 22:57:17 +0700",
       "orchard": "2026-12-16 23:00:22 +0700",
       "field": "2026-12-17 00:59:20 +0700",
-      "floodplain": "2026-12-21 23:36:52 +0700",
       "overgrown_greens": "2026-12-17 01:53:53 +0700",
-      "seasonal_forest": "2026-12-16 22:54:36 +0700",
       "tropics": "2026-12-21 23:43:13 +0700",
-      "dead_forest": "2026-12-17 01:09:59 +0700",
       "crag": "2026-12-17 01:01:05 +0700",
       "coniferous_forest": "2026-12-16 23:19:22 +0700"
     },
@@ -29639,6 +29643,7 @@
       "minecraft:lukewarm_ocean": "2026-12-21 23:36:10 +0700",
       "minecraft:stony_shore": "2026-12-17 01:14:20 +0700",
       "minecraft:deep_cold_ocean": "2026-12-17 01:14:55 +0700",
+      "minecraft:old_growth_birch_forest": "2026-12-22 23:37:24 +0700",
       "minecraft:ocean": "2026-12-17 00:21:09 +0700",
       "minecraft:sunflower_plains": "2026-12-17 00:21:41 +0700",
       "minecraft:meadow": "2026-12-19 02:10:11 +0700",
@@ -30395,7 +30400,8 @@
   },
   "born_in_chaos_v1:squireofthe_dark_lord": {
     "criteria": {
-      "squireofthe_dark_lord_6": "2026-12-20 00:19:33 +0700"
+      "squireofthe_dark_lord_6": "2026-12-20 00:19:33 +0700",
+      "squireofthe_dark_lord_0": "2026-12-22 21:22:41 +0700"
     },
     "done": false
   },
@@ -30538,6 +30544,7 @@
       "blastfurnace": "2026-12-20 21:57:26 +0700",
       "lectern": "2026-12-22 05:40:09 +0700",
       "oceanographytable": "2026-12-20 22:09:28 +0700",
+      "stonecutter": "2026-12-22 22:30:28 +0700",
       "grindstone": "2026-12-22 05:42:52 +0700",
       "composter": "2026-12-22 05:55:05 +0700"
     },
@@ -30742,15 +30749,33 @@
     },
     "done": true
   },
+  "born_in_chaos_v1:good_demoman": {
+    "criteria": {
+      "good_demoman_0": "2026-12-22 05:19:47 +0700"
+    },
+    "done": true
+  },
   "morevillagers:all_professions_traded": {
     "criteria": {
       "librarian": "2026-12-22 05:47:21 +0700"
     },
     "done": false
   },
-  "born_in_chaos_v1:good_demoman": {
+  "supplementaries:adventure/road_sign": {
     "criteria": {
-      "good_demoman_0": "2026-12-22 05:19:47 +0700"
+      "structure_found": "2026-12-22 23:03:52 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part1/the_mask": {
+    "criteria": {
+      "granted": "2026-12-22 20:44:58 +0700"
+    },
+    "done": true
+  },
+  "idas:tinkers_citadel": {
+    "criteria": {
+      "in_tinkers_citadel": "2026-12-22 23:10:54 +0700"
     },
     "done": true
   },

@@ -30932,5 +30932,35 @@
     },
     "done": true
   },
+  "minecraft:husbandry/breed_an_animal": {
+    "criteria": {
+      "bred": "2026-12-22 20:41:49 +0700"
+    },
+    "done": true
+  },
+  "alexsmobs:alexsmobs/crocodile": {
+    "criteria": {
+      "interact": "2026-12-22 20:41:08 +0700"
+    },
+    "done": true
+  },
+  "alexsmobs:alexsmobs/crocodile_chestplate": {
+    "criteria": {
+      "crocodile_chestplate": "2026-12-22 20:53:57 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:horror_underthe_mantle": {
+    "criteria": {
+      "horror_underthe_mantle_0": "2026-12-22 21:27:31 +0700"
+    },
+    "done": true
+  },
+  "alexsmobs:alexsmobs/breed_crocodile": {
+    "criteria": {
+      "tame": "2026-12-22 20:41:49 +0700"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }

@@ -30024,13 +30024,15 @@
   },
   "morevillagers:all_workstations_get": {
     "criteria": {
+      "barrel": "2026-12-22 23:23:57 +0700",
       "smoker": "2026-12-17 16:31:29 +0700",
       "blastfurnace": "2026-12-17 15:24:06 +0700",
       "blueprinttable": "2026-12-19 23:41:40 +0700",
       "oceanographytable": "2026-12-18 22:54:46 +0700",
       "woodworkingtable": "2026-12-19 09:13:17 +0700",
       "stonecutter": "2026-12-17 18:13:05 +0700",
-      "fletchingtable": "2026-12-18 22:56:35 +0700"
+      "fletchingtable": "2026-12-18 22:56:35 +0700",
+      "grindstone": "2026-12-22 23:14:02 +0700"
     },
     "done": false
   },
@@ -30338,7 +30340,9 @@
   },
   "morevillagers:all_professions_traded": {
     "criteria": {
-      "woodworker": "2026-12-19 09:18:05 +0700"
+      "cleric": "2026-12-22 22:31:48 +0700",
+      "woodworker": "2026-12-19 09:18:05 +0700",
+      "librarian": "2026-12-22 22:09:41 +0700"
     },
     "done": false
   },
@@ -30650,6 +30654,7 @@
   },
   "born_in_chaos_v1:squireofthe_dark_lord": {
     "criteria": {
+      "squireofthe_dark_lord_3": "2026-12-22 21:47:06 +0700",
       "squireofthe_dark_lord_0": "2026-12-21 10:41:24 +0700"
     },
     "done": false
@@ -30678,9 +30683,27 @@
     },
     "done": true
   },
+  "jojoha:part2/path_warrior": {
+    "criteria": {
+      "granted": "2026-12-21 22:43:46 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part2/path_envious": {
+    "criteria": {
+      "granted": "2026-12-21 22:44:34 +0700"
+    },
+    "done": true
+  },
   "jojoha:part2/path_wisdom": {
     "criteria": {
       "granted": "2026-12-21 22:44:38 +0700"
+    },
+    "done": true
+  },
+  "idas:labyrinth": {
+    "criteria": {
+      "in_labyrinth": "2026-12-21 23:02:14 +0700"
     },
     "done": true
   },
@@ -30696,27 +30719,45 @@
     },
     "done": false
   },
-  "jojoha:part2/path_warrior": {
-    "criteria": {
-      "granted": "2026-12-21 22:43:46 +0700"
-    },
-    "done": true
-  },
-  "idas:labyrinth": {
-    "criteria": {
-      "in_labyrinth": "2026-12-21 23:02:14 +0700"
-    },
-    "done": true
-  },
   "born_in_chaos_v1:guidetothenextworld": {
     "criteria": {
       "guidetothenextworld_0": "2026-12-21 23:03:01 +0700"
     },
     "done": true
   },
-  "jojoha:part2/path_envious": {
+  "jojoha:part1/the_change": {
     "criteria": {
-      "granted": "2026-12-21 22:44:34 +0700"
+      "granted": "2026-12-22 22:10:51 +0700"
+    },
+    "done": true
+  },
+  "alexsmobs:alexsmobs/crocodile": {
+    "criteria": {
+      "killed_by": "2026-12-22 21:10:34 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:double_trouble": {
+    "criteria": {
+      "double_trouble_0": "2026-12-22 21:23:25 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part1/first_feeding": {
+    "criteria": {
+      "granted": "2026-12-22 22:16:49 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part1/the_mask": {
+    "criteria": {
+      "granted": "2026-12-22 21:31:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/enchant_item": {
+    "criteria": {
+      "enchanted_item": "2026-12-22 21:35:24 +0700"
     },
     "done": true
   },
