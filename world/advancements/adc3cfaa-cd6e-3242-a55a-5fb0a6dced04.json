@@ -30926,5 +30926,11 @@
     },
     "done": true
   },
+  "minecraft:story/shiny_gear": {
+    "criteria": {
+      "diamond_leggings": "2026-12-22 19:56:14 +0700"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
