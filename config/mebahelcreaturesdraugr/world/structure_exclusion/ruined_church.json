@@ -1,0 +1,16 @@
+{
+  "_info": "This structure is NOT generated within 'chunks' chunks (a square around its start chunk, 1 chunk = 16 blocks) of a spot where one of the listed structures can generate. Add or remove entries freely (any structure id, including other mods'); 0 chunks disables an entry. Applied to new chunks after /reload or a save from the in-game screen.",
+  "structure": "mebahelcreaturesdraugr:ruined_church",
+  "exclusions": [
+    { "structure": "mebahelcreaturesdraugr:draugr_fort", "chunks": 16 },
+    { "structure": "mebahelcreaturesdraugr:draugr_bastion", "chunks": 8 },
+    { "structure": "mebahelcreaturesdraugr:dragon_mound", "chunks": 6 },
+    { "structure": "mebahelcreaturesdraugr:dragon_priest_mound", "chunks": 6 },
+    { "structure": "mebahelcreaturesdraugr:draugr_tower", "chunks": 4 },
+    { "structure": "minecraft:village_plains", "chunks": 4 },
+    { "structure": "minecraft:village_desert", "chunks": 4 },
+    { "structure": "minecraft:village_savanna", "chunks": 4 },
+    { "structure": "minecraft:village_snowy", "chunks": 4 },
+    { "structure": "minecraft:village_taiga", "chunks": 4 }
+  ]
+}

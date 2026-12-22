@@ -1,0 +1,10 @@
+{
+  "_info": "Natural spawn frequency of each creature: 0 disables it, 10 is the normal frequency.",
+  "draugr": 10,
+  "draugr_archer": 10,
+  "draugr_wight": 10,
+  "draugr_scourge": 10,
+  "skeleton_warrior": 10,
+  "flame_atronach": 10,
+  "infernal_draugr": 10
+}

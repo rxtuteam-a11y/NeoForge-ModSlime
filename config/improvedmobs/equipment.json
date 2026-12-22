@@ -1,0 +1,1360 @@
+{
+  "version": 2,
+  "__comment": [
+    "Mobs will be able to equip items declared here",
+    "Value is the item. It also accepts item components. The default config has an example with a harming potion",
+    "Weight is the weight of an item. Higher weight means that the item is more likely to get choosen",
+    "Quality is a modifier applied to the weight. The final weight used is weight + quality * current difficulty"
+  ],
+  "MAINHAND": [
+    {
+      "value": "minecraft:crossbow",
+      "weight": 309.0,
+      "quality": 3.184748649597168
+    },
+    {
+      "value": "minecraft:diamond_axe",
+      "weight": 668.0,
+      "quality": 2.464506149291992
+    },
+    {
+      "value": "minecraft:diamond_sword",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "minecraft:enchanted_book",
+      "weight": 200.0,
+      "quality": 3.6840314865112305
+    },
+    {
+      "value": "minecraft:fishing_rod",
+      "weight": 613.0,
+      "quality": 2.5351791381835938
+    },
+    {
+      "value": "minecraft:golden_axe",
+      "weight": 2380.0,
+      "quality": 1.6134415864944458
+    },
+    {
+      "value": "minecraft:golden_sword",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "minecraft:iron_axe",
+      "weight": 1430.0,
+      "quality": 1.9120516777038574
+    },
+    {
+      "value": "minecraft:iron_sword",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "minecraft:lava_bucket",
+      "weight": 247.0,
+      "quality": 3.432752847671509
+    },
+    {
+      "value": "minecraft:netherite_axe",
+      "weight": 573.0,
+      "quality": 2.592963218688965
+    },
+    {
+      "value": "minecraft:netherite_sword",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "minecraft:stone_axe",
+      "weight": 2199.0,
+      "quality": 1.6566652059555054
+    },
+    {
+      "value": "minecraft:stone_sword",
+      "weight": 2199.0,
+      "quality": 1.656648874282837
+    },
+    {
+      "value": "minecraft:trident",
+      "weight": 676.0,
+      "quality": 2.454176902770996
+    },
+    {
+      "value": "minecraft:wooden_axe",
+      "weight": 2372.0,
+      "quality": 1.6154488325119019
+    },
+    {
+      "value": "minecraft:wooden_sword",
+      "weight": 2372.0,
+      "quality": 1.6154391765594482
+    },
+    {
+      "value": "alexscaves:desolate_dagger",
+      "weight": 668.0,
+      "quality": 2.46449875831604
+    },
+    {
+      "value": "alexsmobs:skelewag_sword",
+      "weight": 1430.0,
+      "quality": 1.9120384454727173
+    },
+    {
+      "value": "alexsmobs:tendon_whip",
+      "weight": 1430.0,
+      "quality": 1.9120393991470337
+    },
+    {
+      "value": "born_in_chaos_v1:birch_branches",
+      "weight": 1294.0,
+      "quality": 1.9767076969146729
+    },
+    {
+      "value": "born_in_chaos_v1:carrot_sword",
+      "weight": 888.0,
+      "quality": 2.2413885593414307
+    },
+    {
+      "value": "born_in_chaos_v1:dark_ritual_dagger",
+      "weight": 880.0,
+      "quality": 2.2476000785827637
+    },
+    {
+      "value": "born_in_chaos_v1:darkwarblade",
+      "weight": 415.0,
+      "quality": 2.8869686126708984
+    },
+    {
+      "value": "born_in_chaos_v1:frostbitten_blade",
+      "weight": 744.0,
+      "quality": 2.3767495155334473
+    },
+    {
+      "value": "born_in_chaos_v1:great_reaper_axe",
+      "weight": 744.0,
+      "quality": 2.376758575439453
+    },
+    {
+      "value": "born_in_chaos_v1:icy_sweetness",
+      "weight": 571.0,
+      "quality": 2.596813678741455
+    },
+    {
+      "value": "born_in_chaos_v1:intoxicating_dagger",
+      "weight": 744.0,
+      "quality": 2.3767495155334473
+    },
+    {
+      "value": "born_in_chaos_v1:nightmare_scythe",
+      "weight": 904.0,
+      "quality": 2.227635145187378
+    },
+    {
+      "value": "born_in_chaos_v1:nut_hammer",
+      "weight": 1410.0,
+      "quality": 1.9211139678955078
+    },
+    {
+      "value": "born_in_chaos_v1:sharpened_dark_metal_sword",
+      "weight": 744.0,
+      "quality": 2.376751184463501
+    },
+    {
+      "value": "born_in_chaos_v1:shell_mace",
+      "weight": 1102.0,
+      "quality": 2.085555076599121
+    },
+    {
+      "value": "born_in_chaos_v1:skullbreaker_hammer",
+      "weight": 614.0,
+      "quality": 2.534334897994995
+    },
+    {
+      "value": "born_in_chaos_v1:soul_cutlass",
+      "weight": 904.0,
+      "quality": 2.227627754211426
+    },
+    {
+      "value": "born_in_chaos_v1:soulbane",
+      "weight": 463.0,
+      "quality": 2.783459186553955
+    },
+    {
+      "value": "born_in_chaos_v1:spider_bite_sword",
+      "weight": 728.0,
+      "quality": 2.3943216800689697
+    },
+    {
+      "value": "born_in_chaos_v1:spiritual_sword",
+      "weight": 1063.0,
+      "quality": 2.1108837127685547
+    },
+    {
+      "value": "born_in_chaos_v1:supreme_measure",
+      "weight": 100.0,
+      "quality": 4.6415886878967285
+    },
+    {
+      "value": "born_in_chaos_v1:sweet_axe",
+      "weight": 888.0,
+      "quality": 2.2413947582244873
+    },
+    {
+      "value": "born_in_chaos_v1:sweet_sword",
+      "weight": 888.0,
+      "quality": 2.2413885593414307
+    },
+    {
+      "value": "born_in_chaos_v1:trident_hayfork",
+      "weight": 1560.0,
+      "quality": 1.857568621635437
+    },
+    {
+      "value": "born_in_chaos_v1:wood_splitter_axe",
+      "weight": 1331.0,
+      "quality": 1.9582774639129639
+    },
+    {
+      "value": "create:cardboard_sword",
+      "weight": 398.0,
+      "quality": 2.9279139041900635
+    },
+    {
+      "value": "creaturefeature:heavy_axe",
+      "weight": 668.0,
+      "quality": 2.464506149291992
+    },
+    {
+      "value": "graveyard:bone_dagger",
+      "weight": 2199.0,
+      "quality": 1.656648874282837
+    },
+    {
+      "value": "jojoha:anubis",
+      "weight": 902.0,
+      "quality": 2.2295281887054443
+    },
+    {
+      "value": "jojoha:meteorite_axe",
+      "weight": 458.0,
+      "quality": 2.793534517288208
+    },
+    {
+      "value": "jojoha:pluck",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "kaleidoscope_cookery:diamond_kitchen_knife",
+      "weight": 668.0,
+      "quality": 2.4645018577575684
+    },
+    {
+      "value": "kaleidoscope_cookery:gold_kitchen_knife",
+      "weight": 2380.0,
+      "quality": 1.6134319305419922
+    },
+    {
+      "value": "kaleidoscope_cookery:iron_kitchen_knife",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    },
+    {
+      "value": "kaleidoscope_cookery:netherite_kitchen_knife",
+      "weight": 573.0,
+      "quality": 2.592958927154541
+    },
+    {
+      "value": "kaleidoscope_cookery:sickle",
+      "weight": 613.0,
+      "quality": 2.536083936691284
+    },
+    {
+      "value": "mebahelcreaturesdraugr:stalhrim_sword",
+      "weight": 636.0,
+      "quality": 2.5050313472747803
+    },
+    {
+      "value": "mebahelcreaturesdraugr:weapon/ancient_nord/ancient_nord_axe",
+      "weight": 899.0,
+      "quality": 2.232015609741211
+    },
+    {
+      "value": "mebahelcreaturesdraugr:weapon/ancient_nord/ancient_nord_sword",
+      "weight": 899.0,
+      "quality": 2.23201322555542
+    },
+    {
+      "value": "mebahelcreaturesdraugr:weapon/dragonbone/dragonbone_axe",
+      "weight": 471.0,
+      "quality": 2.7680277824401855
+    },
+    {
+      "value": "mebahelcreaturesdraugr:weapon/dragonbone/dragonbone_dagger",
+      "weight": 471.0,
+      "quality": 2.768021583557129
+    },
+    {
+      "value": "mebahelcreaturesdraugr:weapon/dragonbone/dragonbone_greatsword",
+      "weight": 471.0,
+      "quality": 2.7680304050445557
+    },
+    {
+      "value": "mebahelcreaturesdraugr:weapon/dragonbone/dragonbone_mace",
+      "weight": 471.0,
+      "quality": 2.7680253982543945
+    },
+    {
+      "value": "mebahelcreaturesdraugr:weapon/ebony/ebony_axe",
+      "weight": 549.0,
+      "quality": 2.630423069000244
+    },
+    {
+      "value": "mebahelcreaturesdraugr:weapon/ebony/ebony_dagger",
+      "weight": 549.0,
+      "quality": 2.6304168701171875
+    },
+    {
+      "value": "mebahelcreaturesdraugr:weapon/ebony/ebony_greatsword",
+      "weight": 549.0,
+      "quality": 2.6304256916046143
+    },
+    {
+      "value": "mebahelcreaturesdraugr:weapon/ebony/ebony_mace",
+      "weight": 549.0,
+      "quality": 2.630420684814453
+    },
+    {
+      "value": "vampirism:basic_crossbow",
+      "weight": 309.0,
+      "quality": 3.184748649597168
+    },
+    {
+      "value": "vampirism:basic_double_crossbow",
+      "weight": 309.0,
+      "quality": 3.184748649597168
+    },
+    {
+      "value": "vampirism:basic_tech_crossbow",
+      "weight": 291.0,
+      "quality": 3.2499337196350098
+    },
+    {
+      "value": "vampirism:enhanced_crossbow",
+      "weight": 291.0,
+      "quality": 3.2499337196350098
+    },
+    {
+      "value": "vampirism:enhanced_double_crossbow",
+      "weight": 291.0,
+      "quality": 3.2499337196350098
+    },
+    {
+      "value": "vampirism:enhanced_tech_crossbow",
+      "weight": 269.0,
+      "quality": 3.336826801300049
+    },
+    {
+      "value": "vampirism:heart_seeker_enhanced",
+      "weight": 617.0,
+      "quality": 2.5297927856445312
+    },
+    {
+      "value": "vampirism:heart_seeker_normal",
+      "weight": 1074.0,
+      "quality": 2.1033780574798584
+    },
+    {
+      "value": "vampirism:heart_seeker_ultimate",
+      "weight": 524.0,
+      "quality": 2.672039031982422
+    },
+    {
+      "value": "vampirism:heart_striker_enhanced",
+      "weight": 617.0,
+      "quality": 2.529797077178955
+    },
+    {
+      "value": "vampirism:heart_striker_normal",
+      "weight": 1074.0,
+      "quality": 2.1033804416656494
+    },
+    {
+      "value": "vampirism:heart_striker_ultimate",
+      "weight": 524.0,
+      "quality": 2.6720457077026367
+    },
+    {
+      "value": "vampirism:hunter_axe_enhanced",
+      "weight": 650.0,
+      "quality": 2.4862778186798096
+    },
+    {
+      "value": "vampirism:hunter_axe_normal",
+      "weight": 1430.0,
+      "quality": 1.9120662212371826
+    },
+    {
+      "value": "vampirism:hunter_axe_ultimate",
+      "weight": 576.0,
+      "quality": 2.588008403778076
+    },
+    {
+      "value": "vampirism:pitchfork",
+      "weight": 1430.0,
+      "quality": 1.9120516777038574
+    },
+    {
+      "value": "vampirism:stake",
+      "weight": 2372.0,
+      "quality": 1.615436315536499
+    },
+    {
+      "value": "werewolves:silver_axe",
+      "weight": 1430.0,
+      "quality": 1.9120516777038574
+    },
+    {
+      "value": "werewolves:silver_sword",
+      "weight": 1430.0,
+      "quality": 1.9120416641235352
+    }
+  ],
+  "OFFHAND": [
+    {
+      "value": "minecraft:bow",
+      "weight": 550.0,
+      "quality": 2.628345489501953
+    },
+    {
+      "value": "minecraft:ender_pearl",
+      "weight": 277.0,
+      "quality": 3.302360773086548
+    },
+    {
+      "value": "minecraft:flint_and_steel",
+      "weight": 500.0,
+      "quality": 2.713580369949341
+    },
+    {
+      "value": {
+        "id": "minecraft:lingering_potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:harming"
+          }
+        }
+      },
+      "weight": 310.0,
+      "quality": 3.1801507472991943
+    },
+    {
+      "value": "minecraft:shield",
+      "weight": 512.0,
+      "quality": 2.691678047180176
+    },
+    {
+      "value": "minecraft:snowball",
+      "weight": 814.0,
+      "quality": 2.3073384761810303
+    },
+    {
+      "value": {
+        "id": "minecraft:splash_potion",
+        "components": {
+          "minecraft:potion_contents": {
+            "potion": "minecraft:harming"
+          }
+        }
+      },
+      "weight": 310.0,
+      "quality": 3.1801507472991943
+    },
+    {
+      "value": "minecraft:tnt",
+      "weight": 142.0,
+      "quality": 4.1231770515441895
+    },
+    {
+      "value": "minecraft:wind_charge",
+      "weight": 233.0,
+      "quality": 3.4970345497131348
+    },
+    {
+      "value": "alexscaves:resistor_shield",
+      "weight": 309.0,
+      "quality": 3.184995412826538
+    },
+    {
+      "value": "jojoha:ancient_bow",
+      "weight": 550.0,
+      "quality": 2.628345489501953
+    },
+    {
+      "value": "kaleidoscope_cookery:stockpot_lid",
+      "weight": 659.0,
+      "quality": 2.475325584411621
+    },
+    {
+      "value": "mebahelcreaturesdraugr:bow/ancient_nord/ancient_nord_bow",
+      "weight": 465.0,
+      "quality": 2.779309034347534
+    },
+    {
+      "value": "mebahelcreaturesdraugr:bow/dragonbone_bow",
+      "weight": 333.0,
+      "quality": 3.1072325706481934
+    },
+    {
+      "value": "mebahelcreaturesdraugr:bow/ebony_bow",
+      "weight": 362.0,
+      "quality": 3.0202581882476807
+    },
+    {
+      "value": "mebahelcreaturesdraugr:bow/stalhrim_bow",
+      "weight": 362.0,
+      "quality": 3.0202581882476807
+    },
+    {
+      "value": "supplementaries:bomb",
+      "weight": 105.0,
+      "quality": 4.559698581695557
+    },
+    {
+      "value": "supplementaries:bomb_blue",
+      "weight": 85.0,
+      "quality": 4.890612602233887
+    }
+  ],
+  "FEET": [
+    {
+      "value": "minecraft:chainmail_boots",
+      "weight": 1670.0,
+      "quality": 1.815881371498108
+    },
+    {
+      "value": "minecraft:diamond_boots",
+      "weight": 223.0,
+      "quality": 3.552003860473633
+    },
+    {
+      "value": "minecraft:golden_boots",
+      "weight": 1606.0,
+      "quality": 1.8396999835968018
+    },
+    {
+      "value": "minecraft:iron_boots",
+      "weight": 753.0,
+      "quality": 2.3678128719329834
+    },
+    {
+      "value": "minecraft:leather_boots",
+      "weight": 2307.0,
+      "quality": 1.630462408065796
+    },
+    {
+      "value": "minecraft:netherite_boots",
+      "weight": 170.0,
+      "quality": 3.8885703086853027
+    },
+    {
+      "value": "alexscaves:diving_boots",
+      "weight": 627.0,
+      "quality": 2.516608715057373
+    },
+    {
+      "value": "alexscaves:gingerbread_boots",
+      "weight": 694.0,
+      "quality": 2.4330239295959473
+    },
+    {
+      "value": "alexscaves:hazmat_boots",
+      "weight": 573.0,
+      "quality": 2.5932016372680664
+    },
+    {
+      "value": "alexscaves:rainbounce_boots",
+      "weight": 638.0,
+      "quality": 2.501335859298706
+    },
+    {
+      "value": "alexsmobs:flying_fish_boots",
+      "weight": 2454.0,
+      "quality": 1.5970475673675537
+    },
+    {
+      "value": "alexsmobs:roadrunner_boots",
+      "weight": 261.0,
+      "quality": 3.371042251586914
+    },
+    {
+      "value": "born_in_chaos_v1:dark_metal_armor_boots",
+      "weight": 134.0,
+      "quality": 4.199885368347168
+    },
+    {
+      "value": "born_in_chaos_v1:nightmare_mantleofthe_night_boots",
+      "weight": 454.0,
+      "quality": 2.801203966140747
+    },
+    {
+      "value": "cold_sweat:chameleon_boots",
+      "weight": 662.0,
+      "quality": 2.471330165863037
+    },
+    {
+      "value": "cold_sweat:goat_fur_boots",
+      "weight": 1635.0,
+      "quality": 1.8286364078521729
+    },
+    {
+      "value": "cold_sweat:hoglin_boots",
+      "weight": 455.0,
+      "quality": 2.800363779067993
+    },
+    {
+      "value": "create:cardboard_boots",
+      "weight": 3565.0,
+      "quality": 1.4102078676223755
+    },
+    {
+      "value": "create:copper_diving_boots",
+      "weight": 2399.0,
+      "quality": 1.609357476234436
+    },
+    {
+      "value": "create:netherite_diving_boots",
+      "weight": 170.0,
+      "quality": 3.8885703086853027
+    },
+    {
+      "value": "jojoha:meteorite_boots",
+      "weight": 84.0,
+      "quality": 4.912529945373535
+    },
+    {
+      "value": "kaleidoscope_cookery:farmer_boots",
+      "weight": 268.0,
+      "quality": 3.3405399322509766
+    },
+    {
+      "value": "mebahelcreaturesdraugr:armor/ebony/ebony_boots",
+      "weight": 167.0,
+      "quality": 3.910724639892578
+    },
+    {
+      "value": "vampirism:armor_of_swiftness_feet_enhanced",
+      "weight": 674.0,
+      "quality": 2.4570581912994385
+    },
+    {
+      "value": "vampirism:armor_of_swiftness_feet_normal",
+      "weight": 1702.0,
+      "quality": 1.8041974306106567
+    },
+    {
+      "value": "vampirism:armor_of_swiftness_feet_ultimate",
+      "weight": 210.0,
+      "quality": 3.6209492683410645
+    },
+    {
+      "value": "vampirism:hunter_coat_feet_enhanced",
+      "weight": 109.0,
+      "quality": 4.50662088394165
+    },
+    {
+      "value": "vampirism:hunter_coat_feet_normal",
+      "weight": 212.0,
+      "quality": 3.6131644248962402
+    },
+    {
+      "value": "vampirism:hunter_coat_feet_ultimate",
+      "weight": 107.0,
+      "quality": 4.527606010437012
+    },
+    {
+      "value": "vampirism:vampire_clothing_boots",
+      "weight": 1297.0,
+      "quality": 1.9751511812210083
+    },
+    {
+      "value": "werewolves:dark_pelt_boots",
+      "weight": 1150.0,
+      "quality": 2.056056499481201
+    },
+    {
+      "value": "werewolves:pelt_boots",
+      "weight": 1614.0,
+      "quality": 1.8365672826766968
+    },
+    {
+      "value": "werewolves:silver_boots",
+      "weight": 651.0,
+      "quality": 2.4849438667297363
+    },
+    {
+      "value": "werewolves:white_pelt_boots",
+      "weight": 386.0,
+      "quality": 2.9585297107696533
+    }
+  ],
+  "LEGS": [
+    {
+      "value": "minecraft:chainmail_leggings",
+      "weight": 592.0,
+      "quality": 2.5652828216552734
+    },
+    {
+      "value": "minecraft:diamond_leggings",
+      "weight": 236.0,
+      "quality": 3.481865406036377
+    },
+    {
+      "value": "minecraft:golden_leggings",
+      "weight": 777.0,
+      "quality": 2.343341112136841
+    },
+    {
+      "value": "minecraft:iron_leggings",
+      "weight": 420.0,
+      "quality": 2.874603509902954
+    },
+    {
+      "value": "minecraft:leather_leggings",
+      "weight": 1490.0,
+      "quality": 1.8858518600463867
+    },
+    {
+      "value": "minecraft:netherite_leggings",
+      "weight": 176.0,
+      "quality": 3.842167615890503
+    },
+    {
+      "value": "alexscaves:diving_leggings",
+      "weight": 346.0,
+      "quality": 3.0661087036132812
+    },
+    {
+      "value": "alexscaves:gingerbread_leggings",
+      "weight": 370.0,
+      "quality": 2.9989676475524902
+    },
+    {
+      "value": "alexscaves:hazmat_leggings",
+      "weight": 329.0,
+      "quality": 3.1183974742889404
+    },
+    {
+      "value": "alexscaves:primordial_pants",
+      "weight": 636.0,
+      "quality": 2.50396990776062
+    },
+    {
+      "value": "alexsmobs:centipede_leggings",
+      "weight": 253.0,
+      "quality": 3.404320240020752
+    },
+    {
+      "value": "alexsmobs:emu_leggings",
+      "weight": 515.0,
+      "quality": 2.6868088245391846
+    },
+    {
+      "value": "born_in_chaos_v1:dark_metal_armor_leggings",
+      "weight": 116.0,
+      "quality": 4.408071994781494
+    },
+    {
+      "value": "born_in_chaos_v1:nightmare_mantleofthe_night_leggings",
+      "weight": 218.0,
+      "quality": 3.578331708908081
+    },
+    {
+      "value": "cold_sweat:chameleon_leggings",
+      "weight": 365.0,
+      "quality": 3.012860059738159
+    },
+    {
+      "value": "cold_sweat:goat_fur_leggings",
+      "weight": 541.0,
+      "quality": 2.6434617042541504
+    },
+    {
+      "value": "cold_sweat:hoglin_leggings",
+      "weight": 282.0,
+      "quality": 3.2814948558807373
+    },
+    {
+      "value": "create:cardboard_leggings",
+      "weight": 3319.0,
+      "quality": 1.4442458152770996
+    },
+    {
+      "value": "jojoha:meteorite_leggings",
+      "weight": 114.0,
+      "quality": 4.4329938888549805
+    },
+    {
+      "value": "kaleidoscope_cookery:farmer_leggings",
+      "weight": 204.0,
+      "quality": 3.655449151992798
+    },
+    {
+      "value": "mebahelcreaturesdraugr:armor/ebony/ebony_leggings",
+      "weight": 171.0,
+      "quality": 3.877626419067383
+    },
+    {
+      "value": "vampirism:armor_of_swiftness_legs_enhanced",
+      "weight": 373.0,
+      "quality": 2.991682529449463
+    },
+    {
+      "value": "vampirism:armor_of_swiftness_legs_normal",
+      "weight": 1205.0,
+      "quality": 2.024204730987549
+    },
+    {
+      "value": "vampirism:armor_of_swiftness_legs_ultimate",
+      "weight": 224.0,
+      "quality": 3.546508312225342
+    },
+    {
+      "value": "vampirism:hunter_coat_legs_enhanced",
+      "weight": 218.0,
+      "quality": 3.577345848083496
+    },
+    {
+      "value": "vampirism:hunter_coat_legs_normal",
+      "weight": 300.0,
+      "quality": 3.2157769203186035
+    },
+    {
+      "value": "vampirism:hunter_coat_legs_ultimate",
+      "weight": 106.0,
+      "quality": 4.5481648445129395
+    },
+    {
+      "value": "vampirism:vampire_clothing_legs",
+      "weight": 989.0,
+      "quality": 2.162235975265503
+    },
+    {
+      "value": "werewolves:dark_pelt_leggings",
+      "weight": 860.0,
+      "quality": 2.2646946907043457
+    },
+    {
+      "value": "werewolves:pelt_leggings",
+      "weight": 1399.0,
+      "quality": 1.9258835315704346
+    },
+    {
+      "value": "werewolves:silver_leggings",
+      "weight": 376.0,
+      "quality": 2.984530448913574
+    },
+    {
+      "value": "werewolves:white_pelt_leggings",
+      "weight": 407.0,
+      "quality": 2.9049458503723145
+    }
+  ],
+  "CHEST": [
+    {
+      "value": "minecraft:chainmail_chestplate",
+      "weight": 412.0,
+      "quality": 2.893781900405884
+    },
+    {
+      "value": "minecraft:diamond_chestplate",
+      "weight": 167.0,
+      "quality": 3.905543327331543
+    },
+    {
+      "value": "minecraft:elytra",
+      "weight": 1360.0,
+      "quality": 1.944161295890808
+    },
+    {
+      "value": "minecraft:golden_chestplate",
+      "weight": 414.0,
+      "quality": 2.889418125152588
+    },
+    {
+      "value": "minecraft:iron_chestplate",
+      "weight": 317.0,
+      "quality": 3.157651901245117
+    },
+    {
+      "value": "minecraft:leather_chestplate",
+      "weight": 890.0,
+      "quality": 2.23896861076355
+    },
+    {
+      "value": "minecraft:netherite_chestplate",
+      "weight": 135.0,
+      "quality": 4.189515590667725
+    },
+    {
+      "value": "alexscaves:cloak_of_darkness",
+      "weight": 341.0,
+      "quality": 3.0829904079437256
+    },
+    {
+      "value": "alexscaves:diving_chestplate",
+      "weight": 290.0,
+      "quality": 3.2538013458251953
+    },
+    {
+      "value": "alexscaves:gingerbread_chestplate",
+      "weight": 536.0,
+      "quality": 2.65215802192688
+    },
+    {
+      "value": "alexscaves:hazmat_chestplate",
+      "weight": 455.0,
+      "quality": 2.799860715866089
+    },
+    {
+      "value": "alexscaves:primordial_tunic",
+      "weight": 489.0,
+      "quality": 2.7345681190490723
+    },
+    {
+      "value": "alexsmobs:crocodile_chestplate",
+      "weight": 332.0,
+      "quality": 3.1088755130767822
+    },
+    {
+      "value": "alexsmobs:rocky_chestplate",
+      "weight": 379.0,
+      "quality": 2.9766228199005127
+    },
+    {
+      "value": "alexsmobs:tarantula_hawk_elytra",
+      "weight": 590.0,
+      "quality": 2.5674946308135986
+    },
+    {
+      "value": "alexsmobs:unsettling_kimono",
+      "weight": 830.0,
+      "quality": 2.292475938796997
+    },
+    {
+      "value": "born_in_chaos_v1:dark_metal_armor_chestplate",
+      "weight": 84.0,
+      "quality": 4.908329486846924
+    },
+    {
+      "value": "born_in_chaos_v1:nightmare_mantleofthe_night_chestplate",
+      "weight": 191.0,
+      "quality": 3.7396886348724365
+    },
+    {
+      "value": "born_in_chaos_v1:spiny_shell_armor_chestplate",
+      "weight": 202.0,
+      "quality": 3.66829514503479
+    },
+    {
+      "value": "cold_sweat:chameleon_chestplate",
+      "weight": 284.0,
+      "quality": 3.2763965129852295
+    },
+    {
+      "value": "cold_sweat:goat_fur_chestplate",
+      "weight": 381.0,
+      "quality": 2.971275806427002
+    },
+    {
+      "value": "cold_sweat:hoglin_chestplate",
+      "weight": 238.0,
+      "quality": 3.474043369293213
+    },
+    {
+      "value": "create:cardboard_chestplate",
+      "weight": 2256.0,
+      "quality": 1.6425151824951172
+    },
+    {
+      "value": "create:copper_backtank",
+      "weight": 245.0,
+      "quality": 3.4421088695526123
+    },
+    {
+      "value": "create:netherite_backtank",
+      "weight": 111.0,
+      "quality": 4.477554798126221
+    },
+    {
+      "value": "jojoha:meteorite_chestplate",
+      "weight": 94.0,
+      "quality": 4.722522735595703
+    },
+    {
+      "value": "kaleidoscope_cookery:farmer_chest_plate",
+      "weight": 241.0,
+      "quality": 3.461343288421631
+    },
+    {
+      "value": "mebahelcreaturesdraugr:armor/ebony/ebony_chestplate",
+      "weight": 131.0,
+      "quality": 4.23836088180542
+    },
+    {
+      "value": "quark:backpack",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "vampirism:armor_of_swiftness_chest_enhanced",
+      "weight": 285.0,
+      "quality": 3.27040958404541
+    },
+    {
+      "value": "vampirism:armor_of_swiftness_chest_normal",
+      "weight": 727.0,
+      "quality": 2.395097494125366
+    },
+    {
+      "value": "vampirism:armor_of_swiftness_chest_ultimate",
+      "weight": 157.0,
+      "quality": 3.990706443786621
+    },
+    {
+      "value": "vampirism:hunter_coat_chest_enhanced",
+      "weight": 153.0,
+      "quality": 4.021409511566162
+    },
+    {
+      "value": "vampirism:hunter_coat_chest_normal",
+      "weight": 239.0,
+      "quality": 3.4682834148406982
+    },
+    {
+      "value": "vampirism:hunter_coat_chest_ultimate",
+      "weight": 125.0,
+      "quality": 4.300743579864502
+    },
+    {
+      "value": "vampirism:vampire_cloak_black_blue",
+      "weight": 665.0,
+      "quality": 2.467167854309082
+    },
+    {
+      "value": "vampirism:vampire_cloak_black_red",
+      "weight": 665.0,
+      "quality": 2.467167854309082
+    },
+    {
+      "value": "vampirism:vampire_cloak_black_white",
+      "weight": 665.0,
+      "quality": 2.467167854309082
+    },
+    {
+      "value": "vampirism:vampire_cloak_red_black",
+      "weight": 665.0,
+      "quality": 2.467167854309082
+    },
+    {
+      "value": "vampirism:vampire_cloak_white_black",
+      "weight": 665.0,
+      "quality": 2.467167854309082
+    },
+    {
+      "value": "werewolves:dark_pelt_chestplate",
+      "weight": 773.0,
+      "quality": 2.3465423583984375
+    },
+    {
+      "value": "werewolves:pelt_chestplate",
+      "weight": 1244.0,
+      "quality": 2.0027003288269043
+    },
+    {
+      "value": "werewolves:silver_chestplate",
+      "weight": 285.0,
+      "quality": 3.270519495010376
+    },
+    {
+      "value": "werewolves:white_pelt_chestplate",
+      "weight": 392.0,
+      "quality": 2.9427385330200195
+    }
+  ],
+  "HEAD": [
+    {
+      "value": "minecraft:chainmail_helmet",
+      "weight": 429.0,
+      "quality": 2.8564257621765137
+    },
+    {
+      "value": "minecraft:diamond_helmet",
+      "weight": 189.0,
+      "quality": 3.7522058486938477
+    },
+    {
+      "value": "minecraft:golden_helmet",
+      "weight": 425.0,
+      "quality": 2.863926649093628
+    },
+    {
+      "value": "minecraft:iron_helmet",
+      "weight": 436.0,
+      "quality": 2.8411777019500732
+    },
+    {
+      "value": "minecraft:leather_helmet",
+      "weight": 1138.0,
+      "quality": 2.06325364112854
+    },
+    {
+      "value": "minecraft:netherite_helmet",
+      "weight": 155.0,
+      "quality": 4.004865646362305
+    },
+    {
+      "value": "minecraft:shulker_shell",
+      "weight": 555.0,
+      "quality": 2.620741367340088
+    },
+    {
+      "value": "minecraft:turtle_helmet",
+      "weight": 412.0,
+      "quality": 2.894207239151001
+    },
+    {
+      "value": "alexscaves:diving_helmet",
+      "weight": 379.0,
+      "quality": 2.9748218059539795
+    },
+    {
+      "value": "alexscaves:gingerbread_helmet",
+      "weight": 405.0,
+      "quality": 2.9105494022369385
+    },
+    {
+      "value": "alexscaves:hazmat_mask",
+      "weight": 359.0,
+      "quality": 3.0302813053131104
+    },
+    {
+      "value": "alexscaves:hood_of_darkness",
+      "weight": 122.0,
+      "quality": 4.334517478942871
+    },
+    {
+      "value": "alexscaves:primordial_helmet",
+      "weight": 207.0,
+      "quality": 3.6393039226531982
+    },
+    {
+      "value": "alexsmobs:fedora",
+      "weight": 373.0,
+      "quality": 2.9918715953826904
+    },
+    {
+      "value": "alexsmobs:frontier_cap",
+      "weight": 182.0,
+      "quality": 3.797319173812866
+    },
+    {
+      "value": "alexsmobs:froststalker_helmet",
+      "weight": 214.0,
+      "quality": 3.5978965759277344
+    },
+    {
+      "value": "alexsmobs:moose_headgear",
+      "weight": 203.0,
+      "quality": 3.660712242126465
+    },
+    {
+      "value": "alexsmobs:novelty_hat",
+      "weight": 395.0,
+      "quality": 2.9349372386932373
+    },
+    {
+      "value": "alexsmobs:sombrero",
+      "weight": 363.0,
+      "quality": 3.0191256999969482
+    },
+    {
+      "value": "alexsmobs:spiked_turtle_shell",
+      "weight": 145.0,
+      "quality": 4.0949482917785645
+    },
+    {
+      "value": "born_in_chaos_v1:damned_demomans_hat_helmet",
+      "weight": 352.0,
+      "quality": 3.0501701831817627
+    },
+    {
+      "value": "born_in_chaos_v1:dark_metal_armor_helmet",
+      "weight": 88.0,
+      "quality": 4.843424320220947
+    },
+    {
+      "value": "born_in_chaos_v1:killer_rabbit_ears_helmet",
+      "weight": 351.0,
+      "quality": 3.052982807159424
+    },
+    {
+      "value": "born_in_chaos_v1:lord_pumpkinheads_hat_helmet",
+      "weight": 135.0,
+      "quality": 4.199113845825195
+    },
+    {
+      "value": "born_in_chaos_v1:missionary_hat_helmet",
+      "weight": 179.0,
+      "quality": 3.816624164581299
+    },
+    {
+      "value": "born_in_chaos_v1:nightmare_mantleofthe_night_helmet",
+      "weight": 110.0,
+      "quality": 4.483310699462891
+    },
+    {
+      "value": "born_in_chaos_v1:spiny_shell_armor_helmet",
+      "weight": 186.0,
+      "quality": 3.7740604877471924
+    },
+    {
+      "value": "born_in_chaos_v1:spiritual_guide_sombrero_helmet",
+      "weight": 180.0,
+      "quality": 3.810851812362671
+    },
+    {
+      "value": "cold_sweat:chameleon_helmet",
+      "weight": 387.0,
+      "quality": 2.954144239425659
+    },
+    {
+      "value": "cold_sweat:goat_fur_helmet",
+      "weight": 393.0,
+      "quality": 2.9391987323760986
+    },
+    {
+      "value": "cold_sweat:hoglin_helmet",
+      "weight": 176.0,
+      "quality": 3.837808847427368
+    },
+    {
+      "value": "create:cardboard_helmet",
+      "weight": 1259.0,
+      "quality": 1.9951740503311157
+    },
+    {
+      "value": "create:copper_diving_helmet",
+      "weight": 423.0,
+      "quality": 2.86940336227417
+    },
+    {
+      "value": "create:goggles",
+      "weight": 0.0,
+      "quality": 0.0
+    },
+    {
+      "value": "create:netherite_diving_helmet",
+      "weight": 155.0,
+      "quality": 4.004865646362305
+    },
+    {
+      "value": "jojoha:meteorite_helmet",
+      "weight": 87.0,
+      "quality": 4.8486151695251465
+    },
+    {
+      "value": "kaleidoscope_cookery:straw_hat",
+      "weight": 138.0,
+      "quality": 4.169056415557861
+    },
+    {
+      "value": "kaleidoscope_cookery:straw_hat_flower",
+      "weight": 138.0,
+      "quality": 4.169056415557861
+    },
+    {
+      "value": "mebahelcreaturesdraugr:armor/ebony/ebony_helmet",
+      "weight": 149.0,
+      "quality": 4.062997817993164
+    },
+    {
+      "value": "quark:forgotten_hat",
+      "weight": 4060.0,
+      "quality": 1.3503882884979248
+    },
+    {
+      "value": "vampirism:armor_of_swiftness_head_enhanced",
+      "weight": 391.0,
+      "quality": 2.94533109664917
+    },
+    {
+      "value": "vampirism:armor_of_swiftness_head_normal",
+      "weight": 931.0,
+      "quality": 2.2063519954681396
+    },
+    {
+      "value": "vampirism:armor_of_swiftness_head_ultimate",
+      "weight": 176.0,
+      "quality": 3.8385305404663086
+    },
+    {
+      "value": "vampirism:hunter_coat_head_enhanced",
+      "weight": 109.0,
+      "quality": 4.504921913146973
+    },
+    {
+      "value": "vampirism:hunter_coat_head_normal",
+      "weight": 177.0,
+      "quality": 3.832298994064331
+    },
+    {
+      "value": "vampirism:hunter_coat_head_ultimate",
+      "weight": 107.0,
+      "quality": 4.524246692657471
+    },
+    {
+      "value": "vampirism:hunter_hat_head_0",
+      "weight": 454.0,
+      "quality": 2.8017733097076416
+    },
+    {
+      "value": "vampirism:hunter_hat_head_1",
+      "weight": 454.0,
+      "quality": 2.8017733097076416
+    },
+    {
+      "value": "vampirism:vampire_clothing_crown",
+      "weight": 775.0,
+      "quality": 2.3452868461608887
+    },
+    {
+      "value": "vampirism:vampire_clothing_hat",
+      "weight": 775.0,
+      "quality": 2.3452868461608887
+    },
+    {
+      "value": "werewolves:dark_pelt_helmet",
+      "weight": 750.0,
+      "quality": 2.370727777481079
+    },
+    {
+      "value": "werewolves:pelt_helmet",
+      "weight": 905.0,
+      "quality": 2.227050542831421
+    },
+    {
+      "value": "werewolves:silver_helmet",
+      "weight": 377.0,
+      "quality": 2.98183274269104
+    },
+    {
+      "value": "werewolves:white_pelt_helmet",
+      "weight": 276.0,
+      "quality": 3.3089728355407715
+    }
+  ]
+}
