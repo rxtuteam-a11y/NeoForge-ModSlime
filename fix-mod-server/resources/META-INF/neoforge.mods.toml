@@ -1,0 +1,20 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "modslime_serverfix"
+version = "1.0.0"
+displayName = "ModSlime ServerFix"
+description = "Chong crash server: Stand JOJO bat mui ten (Cannot encode empty ItemStack), Improved Mobs tim duong khi mob = null."
+displayTest = "IGNORE_ALL_VERSION"
+
+[[dependencies.modslime_serverfix]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[mixins]]
+config = "modslime_serverfix.mixins.json"
