@@ -29733,6 +29733,7 @@
       "bread": "2026-12-17 00:25:07 +0700",
       "golden_apple": "2026-12-18 08:49:00 +0700",
       "rotten_flesh": "2026-12-17 10:01:06 +0700",
+      "cookie": "2026-12-22 21:34:51 +0700",
       "cooked_mutton": "2026-12-17 10:50:17 +0700",
       "glow_berries": "2026-12-16 23:58:42 +0700",
       "sweet_berries": "2026-12-19 09:35:50 +0700",
@@ -29744,7 +29745,9 @@
       "apple": "2026-12-17 10:08:44 +0700",
       "cooked_chicken": "2026-12-21 22:11:00 +0700",
       "rabbit": "2026-12-18 09:00:53 +0700",
+      "cooked_cod": "2026-12-22 21:57:17 +0700",
       "mushroom_stew": "2026-12-18 10:05:54 +0700",
+      "cooked_salmon": "2026-12-22 20:33:44 +0700",
       "carrot": "2026-12-16 23:58:47 +0700"
     },
     "done": false
@@ -29927,7 +29930,11 @@
   "morevillagers:all_workstations_get": {
     "criteria": {
       "barrel": "2026-12-18 09:27:48 +0700",
-      "blastfurnace": "2026-12-17 00:38:03 +0700"
+      "smoker": "2026-12-22 23:06:39 +0700",
+      "blastfurnace": "2026-12-17 00:38:03 +0700",
+      "woodworkingtable": "2026-12-22 21:55:54 +0700",
+      "stonecutter": "2026-12-22 23:20:52 +0700",
+      "grindstone": "2026-12-22 23:20:44 +0700"
     },
     "done": false
   },
@@ -29951,13 +29958,15 @@
       "minecraft:porkchop": "2026-12-21 09:34:15 +0700",
       "minecraft:salmon": "2026-12-18 10:01:52 +0700",
       "minecraft:beef": "2026-12-21 08:50:28 +0700",
+      "minecraft:cooked_cod": "2026-12-22 21:57:17 +0700",
       "minecraft:cooked_beef": "2026-12-17 10:29:12 +0700",
       "minecraft:cooked_mutton": "2026-12-17 10:50:17 +0700",
       "minecraft:rotten_flesh": "2026-12-17 10:01:06 +0700",
       "faction": "2026-12-21 10:33:58 +0700",
       "minecraft:chicken": "2026-12-21 10:35:18 +0700",
       "minecraft:rabbit": "2026-12-18 09:00:53 +0700",
-      "minecraft:cooked_chicken": "2026-12-21 22:11:00 +0700"
+      "minecraft:cooked_chicken": "2026-12-21 22:11:00 +0700",
+      "minecraft:cooked_salmon": "2026-12-22 20:33:44 +0700"
     },
     "done": false
   },
@@ -30310,6 +30319,7 @@
   "born_in_chaos_v1:trickor_treat": {
     "criteria": {
       "trickor_treat_0": "2026-12-19 23:42:37 +0700",
+      "trickor_treat_6": "2026-12-22 21:51:37 +0700",
       "trickor_treat_7": "2026-12-19 23:42:37 +0700"
     },
     "done": false
@@ -30523,6 +30533,90 @@
       "killed": "2026-12-21 22:55:45 +0700"
     },
     "done": false
+  },
+  "morevillagers:first_trade": {
+    "criteria": {
+      "villagertrade": "2026-12-22 20:31:56 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/trade": {
+    "criteria": {
+      "traded": "2026-12-22 20:31:56 +0700"
+    },
+    "done": true
+  },
+  "create:copper": {
+    "criteria": {
+      "0": "2026-12-22 20:57:34 +0700"
+    },
+    "done": true
+  },
+  "create:encased_fan": {
+    "criteria": {
+      "0": "2026-12-22 21:11:13 +0700"
+    },
+    "done": true
+  },
+  "create:fan_processing": {
+    "criteria": {
+      "0": "2026-12-22 21:13:10 +0700"
+    },
+    "done": true
+  },
+  "create:chute": {
+    "criteria": {
+      "0": "2026-12-22 21:28:26 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/battery_upgrade": {
+    "criteria": {
+      "has_upgrade_base": "2026-12-22 21:54:15 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/advanced_jukebox_upgrade": {
+    "criteria": {
+      "has_jukebox_upgrade": "2026-12-22 21:55:43 +0700"
+    },
+    "done": true
+  },
+  "farmersdelight:main/plant_all_crops": {
+    "criteria": {
+      "kelp": "2026-12-22 21:40:07 +0700"
+    },
+    "done": false
+  },
+  "croptopia:gather_food": {
+    "criteria": {
+      "calamari": "2026-12-22 21:51:57 +0700"
+    },
+    "done": false
+  },
+  "alexsmobs:alexsmobs/lost_tentacle": {
+    "criteria": {
+      "capsid": "2026-12-22 21:55:54 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/pump_upgrade": {
+    "criteria": {
+      "has_upgrade_base": "2026-12-22 21:54:15 +0700"
+    },
+    "done": true
+  },
+  "create:belt": {
+    "criteria": {
+      "0": "2026-12-22 21:44:51 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/tank_upgrade": {
+    "criteria": {
+      "has_upgrade_base": "2026-12-22 21:54:15 +0700"
+    },
+    "done": true
   },
   "DataVersion": 3955
 }
