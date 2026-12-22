@@ -1,0 +1,54 @@
+{
+  "dropChance": 0.005,
+  "damageShare": 0.35,
+  "referenceDamage": 5.5,
+  "maxDamageShift": 2.5,
+  "weapons": [
+    {
+      "id": "mebahelcreaturesdraugr:weapon/ancient_nord/ancient_nord_sword",
+      "weight": 45.0
+    },
+    {
+      "id": "mebahelcreaturesdraugr:weapon/ancient_nord/ancient_nord_axe",
+      "weight": 45.0
+    },
+    {
+      "id": "minecraft:iron_sword",
+      "weight": 1.5
+    },
+    {
+      "id": "minecraft:iron_axe",
+      "weight": 1.5
+    },
+    {
+      "id": "mebahelcreaturesdraugr:weapon/ebony/ebony_dagger",
+      "weight": 1.0
+    },
+    {
+      "id": "mebahelcreaturesdraugr:weapon/ebony/ebony_mace",
+      "weight": 0.5
+    },
+    {
+      "id": "mebahelcreaturesdraugr:weapon/ebony/ebony_axe",
+      "weight": 0.3
+    },
+    {
+      "id": "mebahelcreaturesdraugr:stalhrim_sword",
+      "weight": 1.5
+    }
+  ],
+  "bows": [
+    {
+      "id": "mebahelcreaturesdraugr:bow/ancient_nord/ancient_nord_bow",
+      "weight": 94.0
+    },
+    {
+      "id": "mebahelcreaturesdraugr:bow/ebony_bow",
+      "weight": 3.0
+    },
+    {
+      "id": "mebahelcreaturesdraugr:bow/stalhrim_bow",
+      "weight": 3.0
+    }
+  ]
+}
