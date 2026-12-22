@@ -30811,6 +30811,12 @@
     },
     "done": true
   },
+  "born_in_chaos_v1:dark_creator": {
+    "criteria": {
+      "dark_creator_0": "2026-12-22 04:50:58 +0700"
+    },
+    "done": true
+  },
   "born_in_chaos_v1:charm_collector": {
     "criteria": {
       "charm_collector_1": "2026-12-22 04:51:01 +0700",
@@ -30818,69 +30824,9 @@
     },
     "done": false
   },
-  "werewolves:dog_soldiers": {
-    "criteria": {
-      "forest": "2026-12-22 05:12:17 +0700"
-    },
-    "done": true
-  },
   "born_in_chaos_v1:big_boy": {
     "criteria": {
       "big_boy_0": "2026-12-22 04:53:18 +0700"
-    },
-    "done": true
-  },
-  "born_in_chaos_v1:dismantledto_bones": {
-    "criteria": {
-      "dismantledto_bones_0": "2026-12-22 05:42:57 +0700"
-    },
-    "done": true
-  },
-  "born_in_chaos_v1:good_demoman": {
-    "criteria": {
-      "good_demoman_0": "2026-12-22 06:34:11 +0700"
-    },
-    "done": true
-  },
-  "alexsmobs:alexsmobs/lost_tentacle": {
-    "criteria": {
-      "capsid": "2026-12-22 07:01:36 +0700"
-    },
-    "done": true
-  },
-  "jojoha:part2/into_the_bonelands": {
-    "criteria": {
-      "granted": "2026-12-22 05:09:36 +0700"
-    },
-    "done": true
-  },
-  "born_in_chaos_v1:symphonyof_chaos": {
-    "criteria": {
-      "symphonyof_chaos_0": "2026-12-22 05:43:10 +0700"
-    },
-    "done": false
-  },
-  "born_in_chaos_v1:dark_creator": {
-    "criteria": {
-      "dark_creator_0": "2026-12-22 04:50:58 +0700"
-    },
-    "done": true
-  },
-  "sophisticatedbackpacks:recipes/misc/iron_backpack_from_copper": {
-    "criteria": {
-      "has_copper_backpack": "2026-12-22 07:08:37 +0700"
-    },
-    "done": true
-  },
-  "jojoha:part2/path_warrior": {
-    "criteria": {
-      "granted": "2026-12-22 05:56:12 +0700"
-    },
-    "done": true
-  },
-  "jojoha:part1/the_mask": {
-    "criteria": {
-      "granted": "2026-12-22 07:08:55 +0700"
     },
     "done": true
   },
@@ -30890,9 +30836,45 @@
     },
     "done": true
   },
+  "jojoha:part2/into_the_bonelands": {
+    "criteria": {
+      "granted": "2026-12-22 05:09:36 +0700"
+    },
+    "done": true
+  },
+  "werewolves:dog_soldiers": {
+    "criteria": {
+      "forest": "2026-12-22 05:12:17 +0700"
+    },
+    "done": true
+  },
+  "idas:pumpkin_cafe": {
+    "criteria": {
+      "in_pumpkin_cafe": "2026-12-22 05:21:51 +0700"
+    },
+    "done": true
+  },
   "jojoha:part2/path_envious": {
     "criteria": {
       "granted": "2026-12-22 05:33:28 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:dismantledto_bones": {
+    "criteria": {
+      "dismantledto_bones_0": "2026-12-22 05:42:57 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:symphonyof_chaos": {
+    "criteria": {
+      "symphonyof_chaos_0": "2026-12-22 05:43:10 +0700"
+    },
+    "done": false
+  },
+  "jojoha:part2/path_warrior": {
+    "criteria": {
+      "granted": "2026-12-22 05:56:12 +0700"
     },
     "done": true
   },
@@ -30902,9 +30884,9 @@
     },
     "done": true
   },
-  "born_in_chaos_v1:naughty_child": {
+  "born_in_chaos_v1:good_demoman": {
     "criteria": {
-      "naughty_child_0": "2026-12-22 07:00:15 +0700"
+      "good_demoman_0": "2026-12-22 06:34:11 +0700"
     },
     "done": true
   },
@@ -30914,15 +30896,33 @@
     },
     "done": true
   },
+  "born_in_chaos_v1:naughty_child": {
+    "criteria": {
+      "naughty_child_0": "2026-12-22 07:00:15 +0700"
+    },
+    "done": true
+  },
   "born_in_chaos_v1:wrong_santa": {
     "criteria": {
       "wrong_santa_0": "2026-12-22 07:00:56 +0700"
     },
     "done": true
   },
-  "idas:pumpkin_cafe": {
+  "alexsmobs:alexsmobs/lost_tentacle": {
     "criteria": {
-      "in_pumpkin_cafe": "2026-12-22 05:21:51 +0700"
+      "capsid": "2026-12-22 07:01:36 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/iron_backpack_from_copper": {
+    "criteria": {
+      "has_copper_backpack": "2026-12-22 07:08:37 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part1/the_mask": {
+    "criteria": {
+      "granted": "2026-12-22 07:08:55 +0700"
     },
     "done": true
   },
