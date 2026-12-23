@@ -3,6 +3,6 @@
   "minVersion": "0.8",
   "package": "vn.modslime.serverfix.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["AbstractArrowMixin", "ImprovedMobsPathFindingMixin", "ImprovedMobsUtilsMixin"],
+  "mixins": ["AbstractArrowMixin", "ImprovedMobsPathFindingMixin", "ImprovedMobsUtilsMixin", "HierophantFieldMixin"],
   "injectors": { "defaultRequire": 1 }
 }
