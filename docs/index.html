@@ -483,15 +483,16 @@ footer{margin-top:22px;text-align:center;color:var(--faint);font-size:12.5px}
   const esc = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
 
   let badTokenWarned = false;
+  let tokenExpired = false;   // token lưu trong máy đã hết hạn -> coi như không có token
   async function gh(path, opts = {}) {
     const headers = { Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", ...(opts.headers || {}) };
-    if (cfg.token && !opts.noToken) headers.Authorization = "Bearer " + cfg.token;
+    if (cfg.token && !opts.noToken && !tokenExpired) headers.Authorization = "Bearer " + cfg.token;
     const r = await fetch("https://api.github.com/repos/" + cfg.repo + path, { ...opts, headers, cache: "no-store" });
     // Token hết hạn/bị xoá: vẫn đọc trạng thái công khai không cần token, và báo rõ cách sửa
     if (r.status === 401 && cfg.token && !opts.noToken) {
-      if (!badTokenWarned) { badTokenWarned = true; toast("Token GitHub đã hết hạn hoặc bị xoá. Bấm ⚙ Cài đặt và dán token mới.", true); }
-      if (!opts.method || opts.method === "GET") return gh(path, { ...opts, noToken: true });
-      const e = new Error("Token GitHub đã hết hạn hoặc bị xoá — bấm ⚙ Cài đặt và dán token mới"); e.status = 401; throw e;
+      tokenExpired = true;
+      if (!badTokenWarned) { badTokenWarned = true; toast("Token GitHub (hoặc link chia sẻ) đã hết hạn. Vẫn xem được trạng thái; muốn bật/tắt server hãy xin link chia sẻ mới.", true); }
+      const e = new Error("Token GitHub đã hết hạn — xin chủ server link chia sẻ mới (hoặc ⚙ Cài đặt, dán token mới)"); e.status = 401; throw e;
     }
     if (r.status === 204) return null;
     const body = await r.text();
@@ -517,14 +518,21 @@ footer{margin-top:22px;text-align:center;color:var(--faint);font-size:12.5px}
     try {
       // status.json do workflow ghi ở nhánh server-status
       try {
+        const r = await fetch(`https://raw.githubusercontent.com/${cfg.repo}/server-status/status.json?t=${Date.now()}`, { cache: "no-store" });
+        if (r.status === 404) cloud.status = null;
+        else if (!r.ok) throw new Error("Không đọc được trạng thái (" + r.status + ")");
+        else cloud.status = await r.json();
+      } catch (e) {
+        // dự phòng qua API (chỉ khi có token còn hạn, để không chạm giới hạn 60 lần/giờ)
+        if (!cfg.token || tokenExpired) throw e;
         const st = await gh("/contents/status.json?ref=server-status", { headers: { Accept: "application/vnd.github.raw+json" } });
         cloud.status = typeof st === "string" ? JSON.parse(st) : st;
-      } catch (e) { if (e.status === 404) cloud.status = null; else throw e; }
+      }
 
-      if (cfg.token) {
+      if (cfg.token && !tokenExpired) {
         let runs;
         try { runs = await gh(`/actions/workflows/${WORKFLOW}/runs?per_page=1`); tokenOk = true; }
-        catch (e) { if (e.status === 401 || e.status === 403 || e.status === 404) { tokenOk = false; cloud.run = null; throw new Error("GitHub token không hợp lệ hoặc thiếu quyền Actions"); } throw e; }
+        catch (e) { if (e.status === 401 || e.status === 403 || e.status === 404) { tokenOk = false; cloud.run = null; if (e.status !== 401) throw new Error("GitHub token thiếu quyền Actions"); } else throw e; }
         cloud.run = runs.workflow_runs && runs.workflow_runs[0] || null;
         if (cloud.run && cloud.run.status !== "completed") {
           const j = await gh(`/actions/runs/${cloud.run.id}/jobs`);
@@ -883,7 +891,7 @@ footer{margin-top:22px;text-align:center;color:var(--faint);font-size:12.5px}
     cfg.mode = editMode; cfg.token = $("ghToken").value.trim(); cfg.repo = $("ghRepo").value.trim() || defaultRepo();
     cfg.localUrl = $("localUrl").value.trim().replace(/\/+$/, "");
     LS.set("mode", cfg.mode); LS.set("gh_token", cfg.token); LS.set("gh_repo", cfg.repo); LS.set("local_url", cfg.localUrl);
-    tokenOk = null; srvCfg = null; cloudTimer = 0;
+    tokenOk = null; srvCfg = null; cloudTimer = 0; tokenExpired = false; badTokenWarned = false;
     if (!servedByPanel) panelBase = cfg.mode === "local" ? cfg.localUrl : "";
     $("ovSettings").classList.remove("show");
     lastLogSig = "";
@@ -894,7 +902,7 @@ footer{margin-top:22px;text-align:center;color:var(--faint);font-size:12.5px}
   let cloudTimer = 0;
   async function tick() {
     if (!servedByPanel && cfg.mode === "local") panelBase = cfg.localUrl;
-    if (!servedByPanel && cfg.mode === "cloud" && Date.now() - cloudTimer > (cfg.token ? 5000 : 60000)) {
+    if (!servedByPanel && cfg.mode === "cloud" && Date.now() - cloudTimer > (cfg.token && !tokenExpired ? 5000 : 30000)) {
       cloudTimer = Date.now(); await pollCloud();
     }
     await pollPanel();
