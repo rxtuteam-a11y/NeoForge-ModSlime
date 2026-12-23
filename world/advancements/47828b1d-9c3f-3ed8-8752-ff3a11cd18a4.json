@@ -29740,6 +29740,7 @@
       "salmon": "2026-12-18 10:01:52 +0700",
       "cooked_beef": "2026-12-17 10:29:12 +0700",
       "beef": "2026-12-21 08:50:28 +0700",
+      "baked_potato": "2026-12-23 15:41:47 +0700",
       "porkchop": "2026-12-21 09:34:15 +0700",
       "golden_carrot": "2026-12-19 09:56:25 +0700",
       "apple": "2026-12-17 10:08:44 +0700",
@@ -30570,7 +30571,37 @@
     },
     "done": true
   },
+  "farmersdelight:main/plant_all_crops": {
+    "criteria": {
+      "kelp": "2026-12-22 21:40:07 +0700"
+    },
+    "done": false
+  },
+  "create:belt": {
+    "criteria": {
+      "0": "2026-12-22 21:44:51 +0700"
+    },
+    "done": true
+  },
+  "croptopia:gather_food": {
+    "criteria": {
+      "calamari": "2026-12-22 21:51:57 +0700"
+    },
+    "done": false
+  },
   "sophisticatedbackpacks:recipes/misc/battery_upgrade": {
+    "criteria": {
+      "has_upgrade_base": "2026-12-22 21:54:15 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/pump_upgrade": {
+    "criteria": {
+      "has_upgrade_base": "2026-12-22 21:54:15 +0700"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/tank_upgrade": {
     "criteria": {
       "has_upgrade_base": "2026-12-22 21:54:15 +0700"
     },
@@ -30582,39 +30613,1480 @@
     },
     "done": true
   },
-  "farmersdelight:main/plant_all_crops": {
-    "criteria": {
-      "kelp": "2026-12-22 21:40:07 +0700"
-    },
-    "done": false
-  },
-  "croptopia:gather_food": {
-    "criteria": {
-      "calamari": "2026-12-22 21:51:57 +0700"
-    },
-    "done": false
-  },
   "alexsmobs:alexsmobs/lost_tentacle": {
     "criteria": {
       "capsid": "2026-12-22 21:55:54 +0700"
     },
     "done": true
   },
-  "sophisticatedbackpacks:recipes/misc/pump_upgrade": {
+  "chromeware:recipes/quickhack_contagion": {
     "criteria": {
-      "has_upgrade_base": "2026-12-22 21:54:15 +0700"
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
     },
     "done": true
   },
-  "create:belt": {
+  "chromeware:recipes/quickhack_reboot_optics_t5": {
     "criteria": {
-      "0": "2026-12-22 21:44:51 +0700"
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
     },
     "done": true
   },
-  "sophisticatedbackpacks:recipes/misc/tank_upgrade": {
+  "chromeware:recipes/quickhack_reboot_optics_t3": {
     "criteria": {
-      "has_upgrade_base": "2026-12-22 21:54:15 +0700"
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_reboot_optics_t4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_reboot_optics_t2": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/thermal_regulator_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/immuno_pump": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_request_backup_t3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_request_backup_t4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_request_backup_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/clutch_padding": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/amplifier": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/kinetic_actuator_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/kerenzikov": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/hydrothruster_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/camillo_ram_manager": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/feline_hand_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_suicide_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/arachnid_optics_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cellular_adapter": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ram_reallocator": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/berserk_biodyne": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/leeroy_ligament_system": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/deep_field_visual_interface": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/carapace_front_plate": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/titanium_bones": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/jet_ankle_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/spring_joints": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cogito_lattice": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/projectile_launcher_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_request_backup": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "creatorsword:recipes/misc/sword_pedestal_from_depot": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/berserk_zetatech": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/rangeguard": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/handle_wrap": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_memory_wipe_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_memory_wipe_t4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sentry": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/feedback_circuit": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/memory_boost": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/hydrothruster_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/crimson_afterglow_smithing": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/tendons_extra_reserve": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_overheat_t2": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_overheat_t3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_overheat_t4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_overheat_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/clockwork_heart_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/scarab": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/stalker": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_cripple_movement": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/feline_hand_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_bait_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_bait_t2": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_bait_t3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_bait_t4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/adrenaline_booster": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/threat_evac": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/atomic_sensors": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/kinetic_frame": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_suicide": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/shock_absorber_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/biomonitor": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ram_manual_override": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/thermal_regulator_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/jet_ankle_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/optical_calibrator_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/subdermal_armor": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/electromag_recycler": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/adrenaline_converter": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "creatorsword:recipes/tools/capture_box": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_short_circuit": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/countershell": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "creatorsword:recipes/tools/frogport_grapple": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/identity_scrambler": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_system_collapse": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/rara_avis": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_weapon_glitch_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_weapon_glitch_t3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_weapon_glitch_t4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_detonate_grenade_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/lynx_paws": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/berserk_adrenaline": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/golem_arm_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/black_mamba": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/overclock": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/doomsayer": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/reaper_blade_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/fortified_ankles": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/augment_table": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_cyberpsychosis_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/behavioral_imprint_synced_faceplate": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/obsidian_core_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/peripheral_inverse": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_synapse_burnout": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/berserk_open_arms": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyberdeck_netdriver": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan_warp_dancer": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyberdeck_microcyber": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cox_2_cybersomatic_optimizer": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/jenkins_tendons": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/stabber": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyberdeck_biotech": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/isometric_stabilizer": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/obsidian_core_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_cyberware_malfunction_t4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_cyberware_malfunction_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_cyberware_malfunction_t3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/buoyancy_chamber_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyberdeck_paraline": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/clockwork_heart_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_short_circuit_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_short_circuit_t4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_short_circuit_t3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_short_circuit_t2": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/carapace": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ram_upgrade": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/defenzikov": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ice_yellow": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyberdeck_arasaka": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_reboot_optics": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/microrotors": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_synapse_burnout_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_synapse_burnout_t4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_bait": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/reaper_blade_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_weapon_glitch": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/nano_plating": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/scar_coalescer": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/body_pod": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/relic": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/netherite_creator_sword_smithing": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/buoyancy_chamber_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/adreno_trigger": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan_zetatech": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/heal_on_kill": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/self_ice": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/projectile_launcher_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/shock_absorber_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ice_traceback": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/newton_module": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/proxishield": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/surgery_chair": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/bionic_joints": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/revulsor": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/mechatronic_core": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/lynx_stabilizer": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/axolotl": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "creatorsword:recipes/misc/brass_sword_pedestal": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/kiroshi_zoom": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "creatorsword:recipes/combat/cogwheel_shield": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/reinforced_tendons": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_cripple_movement_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_cripple_movement_t4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_cripple_movement_t3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_cyberpsychosis": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/bioconductor": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/shock_n_awe": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/tyrosine_injector": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_component_t2": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_component_t3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_component_t4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_component_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/biopurifier_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/kinetic_actuator_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/clairvoyant": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_memory_wipe": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/os_chargeback": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/heatsink": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/feen_x": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/visual_cortex_support": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/arachnid_optics_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ram_recoup": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ex_disk": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_shard_ejector": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/built_in_cooker": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/kiroshi_optics": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/neofiber": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/tidecrest_smithing": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/trial_smithing": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_cyberware_malfunction": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "creatorsword:recipes/misc/sword_pedestal": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/reflex_tuner": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/golem_arm_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/limiter": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_detonate_grenade": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_overheat": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/biopurifier_refined": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_contagion_t5": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_contagion_t3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quickhack_contagion_t4": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ice_green": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/misc/optical_calibrator_prototype": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/empty_syringe": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "clockware:recipes/decorations/ripperdoc_table": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/blood_pump": {
+    "criteria": {
+      "has_the_recipe": "2026-12-23 15:06:38 +0700"
+    },
+    "done": true
+  },
+  "chromeware:root": {
+    "criteria": {
+      "chromed": "2026-12-23 15:07:03 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyber_arm": {
+    "criteria": {
+      "has_3": "2026-12-23 15:17:26 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyber_leg": {
+    "criteria": {
+      "has_4": "2026-12-23 15:17:26 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/mantis_blades": {
+    "criteria": {
+      "has_3": "2026-12-23 15:17:26 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/mantis_spin_to_win": {
+    "criteria": {
+      "has_3": "2026-12-23 15:17:26 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/gorilla_feedbacker": {
+    "criteria": {
+      "has_2": "2026-12-23 15:20:14 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan": {
+    "criteria": {
+      "has_6": "2026-12-23 15:20:19 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quantum_tuner": {
+    "criteria": {
+      "has_4": "2026-12-23 15:20:19 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/second_heart": {
+    "criteria": {
+      "has_4": "2026-12-23 15:20:20 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/chest_machine_gun": {
+    "criteria": {
+      "has_2": "2026-12-23 15:22:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/projectile_launch_system": {
+    "criteria": {
+      "has_2": "2026-12-23 15:22:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/chrome_compressor": {
+    "criteria": {
+      "has_5": "2026-12-23 15:30:06 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/zetatech_berserk": {
+    "criteria": {
+      "has_1": "2026-12-23 15:37:48 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/trajectory_analysis": {
+    "criteria": {
+      "has_2": "2026-12-23 15:56:57 +0700"
+    },
+    "done": true
+  },
+  "morevillagers:master_trade": {
+    "criteria": {
+      "villagertrade": "2026-12-23 19:21:23 +0700"
+    },
+    "done": true
+  },
+  "create:mechanical_mixer": {
+    "criteria": {
+      "0": "2026-12-23 20:09:24 +0700"
+    },
+    "done": true
+  },
+  "create:funnel": {
+    "criteria": {
+      "0": "2026-12-23 20:22:43 +0700"
+    },
+    "done": true
+  },
+  "create:mechanical_crafter": {
+    "criteria": {
+      "0": "2026-12-23 19:20:36 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ice_blue": {
+    "criteria": {
+      "has_1": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyber_torso": {
+    "criteria": {
+      "has_0": "2026-12-23 19:37:20 +0700"
+    },
+    "done": true
+  },
+  "create:brass": {
+    "criteria": {
+      "0": "2026-12-23 20:04:20 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyber_head": {
+    "criteria": {
+      "has_0": "2026-12-23 19:37:20 +0700"
+    },
+    "done": true
+  },
+  "morevillagers:all_professions_traded": {
+    "criteria": {
+      "woodworker": "2026-12-23 19:21:23 +0700"
+    },
+    "done": false
+  },
+  "chromeware:recipes/mantis_wallclimber": {
+    "criteria": {
+      "has_0": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:squireofthe_dark_lord": {
+    "criteria": {
+      "squireofthe_dark_lord_6": "2026-12-23 19:56:21 +0700"
+    },
+    "done": false
+  },
+  "create:millstone": {
+    "criteria": {
+      "0": "2026-12-23 20:22:43 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ice_purple": {
+    "criteria": {
+      "has_1": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/gorilla_jackhammer": {
+    "criteria": {
+      "has_0": "2026-12-23 19:37:20 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyberdeck": {
+    "criteria": {
+      "has_3": "2026-12-23 19:37:20 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/optical_camo": {
+    "criteria": {
+      "has_3": "2026-12-23 20:11:55 +0700"
+    },
+    "done": true
+  },
+  "create:rose_quartz": {
+    "criteria": {
+      "0": "2026-12-23 20:11:55 +0700"
+    },
+    "done": true
+  },
+  "create:crafter_lazy_000": {
+    "criteria": {
+      "0": "2026-12-23 19:36:50 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/pls_shotgun": {
+    "criteria": {
+      "has_0": "2026-12-23 19:37:20 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/epimorphic_skeleton": {
+    "criteria": {
+      "has_0": "2026-12-23 19:37:20 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/gorilla_arms": {
+    "criteria": {
+      "has_0": "2026-12-23 19:37:20 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/os_automatic_activation": {
+    "criteria": {
+      "has_3": "2026-12-23 20:08:06 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/chitin": {
+    "criteria": {
+      "has_3": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/relic_netrunner": {
+    "criteria": {
+      "has_3": "2026-12-23 20:08:06 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/pain_editor": {
+    "criteria": {
+      "has_2": "2026-12-23 19:44:43 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan_limitbreaker": {
+    "criteria": {
+      "has_0": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/gorilla_manhandler": {
+    "criteria": {
+      "has_1": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "create:deployer": {
+    "criteria": {
+      "0": "2026-12-23 19:17:40 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan_blink": {
+    "criteria": {
+      "has_0": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cockatrice": {
+    "criteria": {
+      "has_3": "2026-12-23 20:11:55 +0700",
+      "has_2": "2026-12-23 20:11:55 +0700"
+    },
+    "done": true
+  },
+  "create:compacting": {
+    "criteria": {
+      "0": "2026-12-23 20:11:24 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan_apogee": {
+    "criteria": {
+      "has_0": "2026-12-23 20:11:55 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/jenkins_reverse": {
+    "criteria": {
+      "has_1": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/monowire": {
+    "criteria": {
+      "has_2": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan_fast_forward": {
+    "criteria": {
+      "has_0": "2026-12-23 20:14:54 +0700"
     },
     "done": true
   },

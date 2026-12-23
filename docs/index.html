@@ -290,7 +290,7 @@ footer{margin-top:22px;text-align:center;color:var(--faint);font-size:12.5px}
       <a class="dl" href="https://github.com/rxtuteam-a11y/NeoForge-ModSlime/releases/download/client-pack-latest/ModSlime-Client-Full.zip">
         <span class="ico"><svg class="ic"><use href="#i-down"/></svg></span>
         <span><b>Tải trọn gói mod + config cho người chơi</b>
-        <small>Bộ mod Vampires + JOJO (98 mod) — giải nén, thay thư mục mods trong instance NeoForge 1.21.1.</small></span>
+        <small>Bộ mod Vampires + JOJO + Create (luôn là bản mới nhất) — giải nén, thay thư mục mods trong instance NeoForge 1.21.1.</small></span>
       </a>
       <div class="players" id="playerList"></div>
     </div>
@@ -482,10 +482,17 @@ footer{margin-top:22px;text-align:center;color:var(--faint);font-size:12.5px}
   };
   const esc = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
 
+  let badTokenWarned = false;
   async function gh(path, opts = {}) {
     const headers = { Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", ...(opts.headers || {}) };
-    if (cfg.token) headers.Authorization = "Bearer " + cfg.token;
+    if (cfg.token && !opts.noToken) headers.Authorization = "Bearer " + cfg.token;
     const r = await fetch("https://api.github.com/repos/" + cfg.repo + path, { ...opts, headers, cache: "no-store" });
+    // Token hết hạn/bị xoá: vẫn đọc trạng thái công khai không cần token, và báo rõ cách sửa
+    if (r.status === 401 && cfg.token && !opts.noToken) {
+      if (!badTokenWarned) { badTokenWarned = true; toast("Token GitHub đã hết hạn hoặc bị xoá. Bấm ⚙ Cài đặt và dán token mới.", true); }
+      if (!opts.method || opts.method === "GET") return gh(path, { ...opts, noToken: true });
+      const e = new Error("Token GitHub đã hết hạn hoặc bị xoá — bấm ⚙ Cài đặt và dán token mới"); e.status = 401; throw e;
+    }
     if (r.status === 204) return null;
     const body = await r.text();
     let data = null; try { data = body ? JSON.parse(body) : null; } catch { data = body; }
