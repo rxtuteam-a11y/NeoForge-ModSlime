@@ -17,8 +17,8 @@ on:
         default: ""
   # Upload/xoá file .jar trực tiếp trong thư mục server-mods trên GitHub -> tự chạy thử và làm lại gói cho người chơi
   push:
-    branches: [main]
-    paths: ["server-mods/**"]
+    branches: [main, claude/minecraft-server-web-launcher-onal90]
+    paths: ["server-mods/**", ".github/workflows/quan-ly-mod.yml", ".github/scripts/boot-test.sh", "fix-mod-server/**"]
 
 permissions:
   contents: write
