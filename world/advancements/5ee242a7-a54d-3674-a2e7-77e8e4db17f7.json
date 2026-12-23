@@ -30833,12 +30833,6 @@
     },
     "done": true
   },
-  "chromeware:recipes/ice_blue": {
-    "criteria": {
-      "has_3": "2026-12-23 19:31:22 +0700"
-    },
-    "done": true
-  },
   "clockware:recipes/misc/kinetic_actuator_refined": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
@@ -30935,12 +30929,6 @@
     },
     "done": true
   },
-  "chromeware:recipes/sandevistan": {
-    "criteria": {
-      "has_5": "2026-12-23 20:09:17 +0700"
-    },
-    "done": true
-  },
   "chromeware:recipes/cogito_lattice": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
@@ -30953,33 +30941,15 @@
     },
     "done": true
   },
-  "chromeware:recipes/cyber_arm": {
-    "criteria": {
-      "has_5": "2026-12-23 20:09:27 +0700"
-    },
-    "done": true
-  },
   "chromeware:recipes/quickhack_request_backup": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
     },
     "done": true
   },
-  "chromeware:recipes/relic_humanity_share": {
-    "criteria": {
-      "has_1": "2026-12-23 20:19:30 +0700"
-    },
-    "done": true
-  },
   "creatorsword:recipes/misc/sword_pedestal_from_depot": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/ice_purple": {
-    "criteria": {
-      "has_3": "2026-12-23 20:19:30 +0700"
     },
     "done": true
   },
@@ -31049,18 +31019,6 @@
     },
     "done": true
   },
-  "create:andesite_alloy": {
-    "criteria": {
-      "0": "2026-12-23 20:09:27 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/cyberdeck": {
-    "criteria": {
-      "has_1": "2026-12-23 20:07:15 +0700"
-    },
-    "done": true
-  },
   "chromeware:recipes/quickhack_overheat_t2": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
@@ -31112,12 +31070,6 @@
   "clockware:recipes/misc/feline_hand_prototype": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/optical_camo": {
-    "criteria": {
-      "has_1": "2026-12-23 20:19:30 +0700"
     },
     "done": true
   },
@@ -31271,12 +31223,6 @@
     },
     "done": true
   },
-  "chromeware:recipes/lynx_climbing_soles": {
-    "criteria": {
-      "has_3": "2026-12-23 19:33:34 +0700"
-    },
-    "done": true
-  },
   "chromeware:recipes/quickhack_weapon_glitch_t5": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
@@ -31313,12 +31259,6 @@
     },
     "done": true
   },
-  "chromeware:recipes/epimorphic_skeleton": {
-    "criteria": {
-      "has_1": "2026-12-23 20:09:27 +0700"
-    },
-    "done": true
-  },
   "clockware:recipes/misc/golem_arm_prototype": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
@@ -31331,21 +31271,9 @@
     },
     "done": true
   },
-  "chromeware:recipes/gorilla_arms": {
-    "criteria": {
-      "has_2": "2026-12-23 20:09:27 +0700"
-    },
-    "done": true
-  },
   "chromeware:recipes/overclock": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/zetatech_berserk": {
-    "criteria": {
-      "has_6": "2026-12-23 20:07:15 +0700"
     },
     "done": true
   },
@@ -31406,12 +31334,6 @@
   "chromeware:recipes/berserk_open_arms": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/relic_manual_override": {
-    "criteria": {
-      "has_2": "2026-12-23 20:19:30 +0700"
     },
     "done": true
   },
@@ -31529,18 +31451,6 @@
     },
     "done": true
   },
-  "create:copper": {
-    "criteria": {
-      "0": "2026-12-23 20:04:39 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/relic_netrunner": {
-    "criteria": {
-      "has_2": "2026-12-23 20:19:30 +0700"
-    },
-    "done": true
-  },
   "chromeware:recipes/carapace": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
@@ -31553,27 +31463,9 @@
     },
     "done": true
   },
-  "chromeware:recipes/cyber_leg": {
-    "criteria": {
-      "has_2": "2026-12-23 20:09:27 +0700"
-    },
-    "done": true
-  },
   "chromeware:recipes/defenzikov": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/pain_editor": {
-    "criteria": {
-      "has_3": "2026-12-23 20:07:15 +0700"
-    },
-    "done": true
-  },
-  "cold_sweat:insulate_armor": {
-    "criteria": {
-      "requirement": "2026-12-23 19:33:52 +0700"
     },
     "done": true
   },
@@ -31616,12 +31508,6 @@
   "chromeware:recipes/quickhack_bait": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/the_oracle": {
-    "criteria": {
-      "has_2": "2026-12-23 20:19:30 +0700"
     },
     "done": true
   },
@@ -31691,12 +31577,6 @@
     },
     "done": true
   },
-  "chromeware:recipes/cyberdeck_rippler": {
-    "criteria": {
-      "has_2": "2026-12-23 20:19:30 +0700"
-    },
-    "done": true
-  },
   "chromeware:recipes/self_ice": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
@@ -31721,27 +31601,9 @@
     },
     "done": true
   },
-  "chromeware:recipes/chrome_compressor": {
-    "criteria": {
-      "has_5": "2026-12-23 20:08:00 +0700"
-    },
-    "done": true
-  },
   "chromeware:recipes/newton_module": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/second_heart": {
-    "criteria": {
-      "has_3": "2026-12-23 20:09:27 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/cockatrice": {
-    "criteria": {
-      "has_4": "2026-12-23 20:19:30 +0700"
     },
     "done": true
   },
@@ -31760,12 +31622,6 @@
   "chromeware:recipes/bionic_joints": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/mantis_blades": {
-    "criteria": {
-      "has_3": "2026-12-23 20:16:35 +0700"
     },
     "done": true
   },
@@ -31895,12 +31751,6 @@
     },
     "done": true
   },
-  "minecraft:clockware/get_any_clockware": {
-    "criteria": {
-      "get_any_clockware": "2026-12-23 20:20:27 +0700"
-    },
-    "done": true
-  },
   "chromeware:recipes/clairvoyant": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
@@ -31949,18 +31799,6 @@
     },
     "done": true
   },
-  "chromeware:recipes/mantis_spin_to_win": {
-    "criteria": {
-      "has_3": "2026-12-23 20:16:35 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/universal_booster": {
-    "criteria": {
-      "has_2": "2026-12-23 20:07:15 +0700"
-    },
-    "done": true
-  },
   "chromeware:recipes/ex_disk": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
@@ -31988,18 +31826,6 @@
   "chromeware:recipes/neofiber": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/monowire": {
-    "criteria": {
-      "has_3": "2026-12-23 20:07:15 +0700"
-    },
-    "done": true
-  },
-  "chromeware:root": {
-    "criteria": {
-      "chromed": "2026-12-23 19:31:05 +0700"
     },
     "done": true
   },
@@ -32108,6 +31934,402 @@
   "chromeware:recipes/blood_pump": {
     "criteria": {
       "has_the_recipe": "2026-12-23 19:30:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:root": {
+    "criteria": {
+      "chromed": "2026-12-23 19:31:05 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ice_blue": {
+    "criteria": {
+      "has_3": "2026-12-23 19:31:22 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/lynx_climbing_soles": {
+    "criteria": {
+      "has_3": "2026-12-23 19:33:34 +0700"
+    },
+    "done": true
+  },
+  "cold_sweat:insulate_armor": {
+    "criteria": {
+      "requirement": "2026-12-23 19:33:52 +0700"
+    },
+    "done": true
+  },
+  "create:copper": {
+    "criteria": {
+      "0": "2026-12-23 20:04:39 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyberdeck": {
+    "criteria": {
+      "has_1": "2026-12-23 20:07:15 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/zetatech_berserk": {
+    "criteria": {
+      "has_6": "2026-12-23 20:07:15 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/pain_editor": {
+    "criteria": {
+      "has_3": "2026-12-23 20:07:15 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/universal_booster": {
+    "criteria": {
+      "has_2": "2026-12-23 20:07:15 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/monowire": {
+    "criteria": {
+      "has_3": "2026-12-23 20:07:15 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/chrome_compressor": {
+    "criteria": {
+      "has_5": "2026-12-23 20:08:00 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan": {
+    "criteria": {
+      "has_5": "2026-12-23 20:09:17 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyber_arm": {
+    "criteria": {
+      "has_5": "2026-12-23 20:09:27 +0700"
+    },
+    "done": true
+  },
+  "create:andesite_alloy": {
+    "criteria": {
+      "0": "2026-12-23 20:09:27 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/epimorphic_skeleton": {
+    "criteria": {
+      "has_1": "2026-12-23 20:09:27 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/gorilla_arms": {
+    "criteria": {
+      "has_2": "2026-12-23 20:09:27 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyber_leg": {
+    "criteria": {
+      "has_2": "2026-12-23 20:09:27 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/second_heart": {
+    "criteria": {
+      "has_3": "2026-12-23 20:09:27 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/mantis_blades": {
+    "criteria": {
+      "has_3": "2026-12-23 20:16:35 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/mantis_spin_to_win": {
+    "criteria": {
+      "has_3": "2026-12-23 20:16:35 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/relic_humanity_share": {
+    "criteria": {
+      "has_1": "2026-12-23 20:19:30 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ice_purple": {
+    "criteria": {
+      "has_3": "2026-12-23 20:19:30 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/optical_camo": {
+    "criteria": {
+      "has_1": "2026-12-23 20:19:30 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/relic_manual_override": {
+    "criteria": {
+      "has_2": "2026-12-23 20:19:30 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/relic_netrunner": {
+    "criteria": {
+      "has_2": "2026-12-23 20:19:30 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/the_oracle": {
+    "criteria": {
+      "has_2": "2026-12-23 20:19:30 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyberdeck_rippler": {
+    "criteria": {
+      "has_2": "2026-12-23 20:19:30 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cockatrice": {
+    "criteria": {
+      "has_4": "2026-12-23 20:19:30 +0700"
+    },
+    "done": true
+  },
+  "minecraft:clockware/get_any_clockware": {
+    "criteria": {
+      "get_any_clockware": "2026-12-23 20:20:27 +0700"
+    },
+    "done": true
+  },
+  "create:mechanical_crafter": {
+    "criteria": {
+      "0": "2026-12-23 22:38:46 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyber_torso": {
+    "criteria": {
+      "has_3": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/mantis_long_long_man": {
+    "criteria": {
+      "has_1": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "create:brass": {
+    "criteria": {
+      "0": "2026-12-23 21:07:02 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyber_head": {
+    "criteria": {
+      "has_2": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/mantis_wallclimber": {
+    "criteria": {
+      "has_2": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/gorilla_feedbacker": {
+    "criteria": {
+      "has_1": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/quantum_tuner": {
+    "criteria": {
+      "has_2": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/gorilla_jackhammer": {
+    "criteria": {
+      "has_2": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/trajectory_analysis": {
+    "criteria": {
+      "has_1": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/berserk_militech": {
+    "criteria": {
+      "has_1": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "create:wrench_goggles": {
+    "criteria": {
+      "0": "2026-12-23 21:17:01 +0700"
+    },
+    "done": false
+  },
+  "chromeware:recipes/chest_machine_gun": {
+    "criteria": {
+      "has_0": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/pls_shotgun": {
+    "criteria": {
+      "has_1": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/os_automatic_activation": {
+    "criteria": {
+      "has_1": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "create:sturdy_sheet": {
+    "criteria": {
+      "0": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/chitin": {
+    "criteria": {
+      "has_1": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/kerenzikov_lore_accurate": {
+    "criteria": {
+      "has_2": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/relic_together_forever": {
+    "criteria": {
+      "has_1": "2026-12-23 21:07:12 +0700"
+    },
+    "done": true
+  },
+  "create:spout": {
+    "criteria": {
+      "0": "2026-12-23 22:11:59 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan_limitbreaker": {
+    "criteria": {
+      "has_2": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/gorilla_manhandler": {
+    "criteria": {
+      "has_2": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/para_bellum": {
+    "criteria": {
+      "has_1": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan_falcon": {
+    "criteria": {
+      "has_0": "2026-12-23 20:56:28 +0700"
+    },
+    "done": true
+  },
+  "minecraft:clockware/get_masterwork_clockware": {
+    "criteria": {
+      "get_masterwork_clockware": "2026-12-23 21:42:48 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan_blink": {
+    "criteria": {
+      "has_1": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyberdeck_canto": {
+    "criteria": {
+      "has_1": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan_apogee": {
+    "criteria": {
+      "has_1": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/jenkins_reverse": {
+    "criteria": {
+      "has_3": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/painducer": {
+    "criteria": {
+      "has_2": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ice_black": {
+    "criteria": {
+      "has_2": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/projectile_launch_system": {
+    "criteria": {
+      "has_0": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ankles_long_jump": {
+    "criteria": {
+      "has_1": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/dense_marrow": {
+    "criteria": {
+      "has_2": "2026-12-23 20:55:51 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/monowire_grapple": {
+    "criteria": {
+      "has_0": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan_fast_forward": {
+    "criteria": {
+      "has_1": "2026-12-23 20:58:57 +0700"
+    },
+    "done": true
+  },
+  "create:precision_mechanism": {
+    "criteria": {
+      "0": "2026-12-23 20:58:57 +0700"
     },
     "done": true
   },

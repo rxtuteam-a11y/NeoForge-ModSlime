@@ -20929,6 +20929,7 @@
   },
   "biomesoplenty:biomesoplenty/all_biomes": {
     "criteria": {
+      "spider_nest": "2026-12-23 21:21:02 +0700",
       "woodland": "2026-12-22 05:14:53 +0700",
       "shrubland": "2026-12-20 18:58:47 +0700",
       "rocky_shrubland": "2026-12-22 05:21:40 +0700",
@@ -29711,22 +29712,26 @@
       "minecraft:forest": "2026-12-17 16:50:49 +0700",
       "minecraft:taiga": "2026-12-22 04:59:02 +0700",
       "minecraft:deep_ocean": "2026-12-17 00:56:54 +0700",
+      "minecraft:lush_caves": "2026-12-23 21:06:30 +0700",
       "minecraft:deep_cold_ocean": "2026-12-17 01:14:55 +0700",
       "minecraft:ice_spikes": "2026-12-18 10:38:17 +0700",
       "minecraft:frozen_ocean": "2026-12-18 10:38:18 +0700",
       "minecraft:frozen_river": "2026-12-18 10:21:20 +0700",
       "minecraft:ocean": "2026-12-17 00:21:12 +0700",
+      "minecraft:jungle": "2026-12-23 21:05:07 +0700",
       "minecraft:sunflower_plains": "2026-12-17 00:19:23 +0700",
       "minecraft:cherry_grove": "2026-12-17 15:15:58 +0700",
       "minecraft:birch_forest": "2026-12-22 05:00:36 +0700",
       "minecraft:windswept_hills": "2026-12-22 05:03:40 +0700",
       "minecraft:old_growth_spruce_taiga": "2026-12-22 04:59:38 +0700",
       "minecraft:snowy_beach": "2026-12-18 21:15:02 +0700",
+      "minecraft:bamboo_jungle": "2026-12-23 21:08:22 +0700",
       "minecraft:deep_lukewarm_ocean": "2026-12-18 10:05:59 +0700",
       "minecraft:flower_forest": "2026-12-17 00:32:44 +0700",
       "minecraft:beach": "2026-12-17 00:17:50 +0700",
       "minecraft:dark_forest": "2026-12-17 14:45:00 +0700",
       "minecraft:mangrove_swamp": "2026-12-22 05:06:27 +0700",
+      "minecraft:sparse_jungle": "2026-12-23 21:21:24 +0700",
       "minecraft:river": "2026-12-16 23:18:20 +0700",
       "minecraft:lukewarm_ocean": "2026-12-18 10:05:57 +0700",
       "minecraft:stony_shore": "2026-12-17 01:14:13 +0700",
@@ -29776,6 +29781,7 @@
       "melon_slice": "2026-12-16 23:39:50 +0700",
       "golden_carrot": "2026-12-18 21:33:34 +0700",
       "apple": "2026-12-19 01:07:45 +0700",
+      "enchanted_golden_apple": "2026-12-23 23:36:38 +0700",
       "potato": "2026-12-18 21:58:48 +0700",
       "mushroom_stew": "2026-12-17 15:00:07 +0700",
       "rabbit_stew": "2026-12-17 17:13:43 +0700",
@@ -29875,9 +29881,10 @@
   "lootr:social": {
     "criteria": {
       "opened_barrel": "2026-12-16 23:45:09 +0700",
-      "opened_chest": "2026-12-16 23:41:38 +0700"
+      "opened_chest": "2026-12-16 23:41:38 +0700",
+      "opened_cart": "2026-12-23 21:11:56 +0700"
     },
-    "done": false
+    "done": true
   },
   "lootr:1chest": {
     "criteria": {
@@ -29938,6 +29945,7 @@
       "lectern": "2026-12-20 21:53:20 +0700",
       "woodworkingtable": "2026-12-18 10:58:15 +0700",
       "stonecutter": "2026-12-20 21:59:10 +0700",
+      "cauldron": "2026-12-23 21:51:45 +0700",
       "composter": "2026-12-22 01:42:05 +0700"
     },
     "done": false
@@ -30501,6 +30509,7 @@
   },
   "croptopia:gather_food": {
     "criteria": {
+      "glowing_calamari": "2026-12-23 21:11:15 +0700",
       "calamari": "2026-12-20 17:50:56 +0700",
       "hamburger": "2026-12-19 21:26:54 +0700"
     },
@@ -32503,12 +32512,6 @@
     },
     "done": true
   },
-  "create:funnel": {
-    "criteria": {
-      "0": "2026-12-23 20:11:16 +0700"
-    },
-    "done": true
-  },
   "create:stressometer_maxed": {
     "criteria": {
       "0": "2026-12-23 19:49:20 +0700"
@@ -32518,6 +32521,90 @@
   "create:stressometer": {
     "criteria": {
       "0": "2026-12-23 19:49:20 +0700"
+    },
+    "done": true
+  },
+  "create:funnel": {
+    "criteria": {
+      "0": "2026-12-23 20:11:16 +0700"
+    },
+    "done": true
+  },
+  "creaturefeature:sinister": {
+    "criteria": {
+      "0": "2026-12-23 21:10:06 +0700"
+    },
+    "done": true
+  },
+  "lootr:1cart": {
+    "criteria": {
+      "opened_cart": "2026-12-23 21:11:56 +0700"
+    },
+    "done": true
+  },
+  "artifacts:chest_slayer": {
+    "criteria": {
+      "kill_mimic": "2026-12-23 21:22:50 +0700"
+    },
+    "done": true
+  },
+  "minecraft:clockware/get_masterwork_clockware": {
+    "criteria": {
+      "get_masterwork_clockware": "2026-12-23 21:44:24 +0700"
+    },
+    "done": true
+  },
+  "minecraft:clockware/get_any_clockware": {
+    "criteria": {
+      "get_any_clockware": "2026-12-23 21:44:24 +0700"
+    },
+    "done": true
+  },
+  "create:copper_casing": {
+    "criteria": {
+      "0": "2026-12-23 21:52:12 +0700"
+    },
+    "done": true
+  },
+  "create:arm_blaze_burner": {
+    "criteria": {
+      "0": "2026-12-23 22:06:45 +0700"
+    },
+    "done": true
+  },
+  "create:mechanical_pump_0": {
+    "criteria": {
+      "0": "2026-12-23 22:11:57 +0700"
+    },
+    "done": true
+  },
+  "create:shifting_gears": {
+    "criteria": {
+      "0": "2026-12-23 22:18:01 +0700"
+    },
+    "done": true
+  },
+  "create:steam_engine": {
+    "criteria": {
+      "0": "2026-12-23 22:20:34 +0700"
+    },
+    "done": true
+  },
+  "create:cross_streams": {
+    "criteria": {
+      "0": "2026-12-23 22:20:34 +0700"
+    },
+    "done": true
+  },
+  "create:spout": {
+    "criteria": {
+      "0": "2026-12-23 22:21:20 +0700"
+    },
+    "done": true
+  },
+  "create:mechanical_arm": {
+    "criteria": {
+      "0": "2026-12-23 22:40:37 +0700"
     },
     "done": true
   },

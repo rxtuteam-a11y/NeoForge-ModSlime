@@ -31879,21 +31879,9 @@
     },
     "done": true
   },
-  "morevillagers:master_trade": {
+  "create:deployer": {
     "criteria": {
-      "villagertrade": "2026-12-23 19:21:23 +0700"
-    },
-    "done": true
-  },
-  "create:mechanical_mixer": {
-    "criteria": {
-      "0": "2026-12-23 20:09:24 +0700"
-    },
-    "done": true
-  },
-  "create:funnel": {
-    "criteria": {
-      "0": "2026-12-23 20:22:43 +0700"
+      "0": "2026-12-23 19:17:40 +0700"
     },
     "done": true
   },
@@ -31903,27 +31891,9 @@
     },
     "done": true
   },
-  "chromeware:recipes/ice_blue": {
+  "morevillagers:master_trade": {
     "criteria": {
-      "has_1": "2026-12-23 20:14:54 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/cyber_torso": {
-    "criteria": {
-      "has_0": "2026-12-23 19:37:20 +0700"
-    },
-    "done": true
-  },
-  "create:brass": {
-    "criteria": {
-      "0": "2026-12-23 20:04:20 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/cyber_head": {
-    "criteria": {
-      "has_0": "2026-12-23 19:37:20 +0700"
+      "villagertrade": "2026-12-23 19:21:23 +0700"
     },
     "done": true
   },
@@ -31933,27 +31903,21 @@
     },
     "done": false
   },
-  "chromeware:recipes/mantis_wallclimber": {
+  "create:crafter_lazy_000": {
     "criteria": {
-      "has_0": "2026-12-23 20:14:54 +0700"
+      "0": "2026-12-23 19:36:50 +0700"
     },
     "done": true
   },
-  "born_in_chaos_v1:squireofthe_dark_lord": {
+  "chromeware:recipes/cyber_torso": {
     "criteria": {
-      "squireofthe_dark_lord_6": "2026-12-23 19:56:21 +0700"
-    },
-    "done": false
-  },
-  "create:millstone": {
-    "criteria": {
-      "0": "2026-12-23 20:22:43 +0700"
+      "has_0": "2026-12-23 19:37:20 +0700"
     },
     "done": true
   },
-  "chromeware:recipes/ice_purple": {
+  "chromeware:recipes/cyber_head": {
     "criteria": {
-      "has_1": "2026-12-23 20:14:54 +0700"
+      "has_0": "2026-12-23 19:37:20 +0700"
     },
     "done": true
   },
@@ -31966,24 +31930,6 @@
   "chromeware:recipes/cyberdeck": {
     "criteria": {
       "has_3": "2026-12-23 19:37:20 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/optical_camo": {
-    "criteria": {
-      "has_3": "2026-12-23 20:11:55 +0700"
-    },
-    "done": true
-  },
-  "create:rose_quartz": {
-    "criteria": {
-      "0": "2026-12-23 20:11:55 +0700"
-    },
-    "done": true
-  },
-  "create:crafter_lazy_000": {
-    "criteria": {
-      "0": "2026-12-23 19:36:50 +0700"
     },
     "done": true
   },
@@ -32005,15 +31951,27 @@
     },
     "done": true
   },
-  "chromeware:recipes/os_automatic_activation": {
+  "chromeware:recipes/pain_editor": {
     "criteria": {
-      "has_3": "2026-12-23 20:08:06 +0700"
+      "has_2": "2026-12-23 19:44:43 +0700"
     },
     "done": true
   },
-  "chromeware:recipes/chitin": {
+  "born_in_chaos_v1:squireofthe_dark_lord": {
     "criteria": {
-      "has_3": "2026-12-23 20:14:54 +0700"
+      "squireofthe_dark_lord_6": "2026-12-23 19:56:21 +0700"
+    },
+    "done": false
+  },
+  "create:brass": {
+    "criteria": {
+      "0": "2026-12-23 20:04:20 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/os_automatic_activation": {
+    "criteria": {
+      "has_3": "2026-12-23 20:08:06 +0700"
     },
     "done": true
   },
@@ -32023,9 +31981,64 @@
     },
     "done": true
   },
-  "chromeware:recipes/pain_editor": {
+  "create:mechanical_mixer": {
     "criteria": {
-      "has_2": "2026-12-23 19:44:43 +0700"
+      "0": "2026-12-23 20:09:24 +0700"
+    },
+    "done": true
+  },
+  "create:compacting": {
+    "criteria": {
+      "0": "2026-12-23 20:11:24 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/optical_camo": {
+    "criteria": {
+      "has_3": "2026-12-23 20:11:55 +0700"
+    },
+    "done": true
+  },
+  "create:rose_quartz": {
+    "criteria": {
+      "0": "2026-12-23 20:11:55 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cockatrice": {
+    "criteria": {
+      "has_3": "2026-12-23 20:11:55 +0700",
+      "has_2": "2026-12-23 20:11:55 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/sandevistan_apogee": {
+    "criteria": {
+      "has_0": "2026-12-23 20:11:55 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ice_blue": {
+    "criteria": {
+      "has_1": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/mantis_wallclimber": {
+    "criteria": {
+      "has_0": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ice_purple": {
+    "criteria": {
+      "has_1": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/chitin": {
+    "criteria": {
+      "has_3": "2026-12-23 20:14:54 +0700"
     },
     "done": true
   },
@@ -32041,34 +32054,9 @@
     },
     "done": true
   },
-  "create:deployer": {
-    "criteria": {
-      "0": "2026-12-23 19:17:40 +0700"
-    },
-    "done": true
-  },
   "chromeware:recipes/sandevistan_blink": {
     "criteria": {
       "has_0": "2026-12-23 20:14:54 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/cockatrice": {
-    "criteria": {
-      "has_3": "2026-12-23 20:11:55 +0700",
-      "has_2": "2026-12-23 20:11:55 +0700"
-    },
-    "done": true
-  },
-  "create:compacting": {
-    "criteria": {
-      "0": "2026-12-23 20:11:24 +0700"
-    },
-    "done": true
-  },
-  "chromeware:recipes/sandevistan_apogee": {
-    "criteria": {
-      "has_0": "2026-12-23 20:11:55 +0700"
     },
     "done": true
   },
@@ -32087,6 +32075,114 @@
   "chromeware:recipes/sandevistan_fast_forward": {
     "criteria": {
       "has_0": "2026-12-23 20:14:54 +0700"
+    },
+    "done": true
+  },
+  "create:funnel": {
+    "criteria": {
+      "0": "2026-12-23 20:22:43 +0700"
+    },
+    "done": true
+  },
+  "create:millstone": {
+    "criteria": {
+      "0": "2026-12-23 20:22:43 +0700"
+    },
+    "done": true
+  },
+  "create:crushing_wheel": {
+    "criteria": {
+      "0": "2026-12-23 20:52:45 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/mantis_long_long_man": {
+    "criteria": {
+      "has_1": "2026-12-23 21:12:14 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/berserk_militech": {
+    "criteria": {
+      "has_1": "2026-12-23 21:12:14 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/lynx_climbing_soles": {
+    "criteria": {
+      "has_1": "2026-12-23 21:12:14 +0700"
+    },
+    "done": true
+  },
+  "create:sturdy_sheet": {
+    "criteria": {
+      "0": "2026-12-23 21:12:14 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/kerenzikov_lore_accurate": {
+    "criteria": {
+      "has_2": "2026-12-23 21:12:14 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/the_oracle": {
+    "criteria": {
+      "has_0": "2026-12-23 21:12:14 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/para_bellum": {
+    "criteria": {
+      "has_1": "2026-12-23 21:12:14 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/cyberdeck_canto": {
+    "criteria": {
+      "has_1": "2026-12-23 21:12:14 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/painducer": {
+    "criteria": {
+      "has_2": "2026-12-23 21:12:14 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ice_black": {
+    "criteria": {
+      "has_2": "2026-12-23 21:12:14 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/ankles_long_jump": {
+    "criteria": {
+      "has_1": "2026-12-23 21:12:14 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/dense_marrow": {
+    "criteria": {
+      "has_2": "2026-12-23 21:12:14 +0700"
+    },
+    "done": true
+  },
+  "chromeware:recipes/relic_together_forever": {
+    "criteria": {
+      "has_0": "2026-12-23 23:49:33 +0700"
+    },
+    "done": true
+  },
+  "create:super_glue": {
+    "criteria": {
+      "0": "2026-12-24 00:02:56 +0700"
+    },
+    "done": true
+  },
+  "create:portable_storage_interface": {
+    "criteria": {
+      "0": "2026-12-24 00:08:57 +0700"
     },
     "done": true
   },
