@@ -29924,7 +29924,8 @@
   },
   "jojoha:part1/the_armoury": {
     "criteria": {
-      "sabre": "2026-12-17 00:38:03 +0700"
+      "sabre": "2026-12-17 00:38:03 +0700",
+      "rapier": "2026-12-24 08:54:59 +0700"
     },
     "done": false
   },
@@ -30573,6 +30574,7 @@
   },
   "farmersdelight:main/plant_all_crops": {
     "criteria": {
+      "wheat": "2026-12-24 13:46:22 +0700",
       "kelp": "2026-12-22 21:40:07 +0700"
     },
     "done": false
@@ -32183,6 +32185,60 @@
   "create:portable_storage_interface": {
     "criteria": {
       "0": "2026-12-24 00:08:57 +0700"
+    },
+    "done": true
+  },
+  "create:crusher_maxed_0000": {
+    "criteria": {
+      "0": "2026-12-24 08:48:09 +0700"
+    },
+    "done": true
+  },
+  "cold_sweat:insulate_armor": {
+    "criteria": {
+      "requirement": "2026-12-24 08:53:41 +0700"
+    },
+    "done": true
+  },
+  "jojoha:part1/a_gentlemans_blade": {
+    "criteria": {
+      "granted": "2026-12-24 08:54:59 +0700"
+    },
+    "done": true
+  },
+  "cold_sweat:full_insulation": {
+    "criteria": {
+      "requirement": "2026-12-24 08:55:45 +0700"
+    },
+    "done": true
+  },
+  "create:mechanical_arm": {
+    "criteria": {
+      "0": "2026-12-24 09:29:39 +0700"
+    },
+    "done": true
+  },
+  "morevillagers:kill_babyvillager": {
+    "criteria": {
+      "killedbabyvillager": "2026-12-24 09:43:21 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:naughty_child": {
+    "criteria": {
+      "naughty_child_0": "2026-12-24 09:57:38 +0700"
+    },
+    "done": true
+  },
+  "born_in_chaos_v1:wrong_santa": {
+    "criteria": {
+      "wrong_santa_0": "2026-12-24 09:58:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/plant_seed": {
+    "criteria": {
+      "wheat": "2026-12-24 13:46:22 +0700"
     },
     "done": true
   },
