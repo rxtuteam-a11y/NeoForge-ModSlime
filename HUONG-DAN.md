@@ -36,7 +36,7 @@ Server mới chưa có ai là OP. Vào mục **Người chơi** trên trang web,
 ## Người chơi cài mod
 
 Tải https://github.com/rxtuteam-a11y/NeoForge-ModSlime/releases/download/client-pack-latest/ModSlime-Client-Full.zip,
-giải nén, **thay hẳn** thư mục `mods` cũ của bản NeoForge 1.21.1 (21.1.267 trở lên).
+giải nén, **thay hẳn** thư mục `mods` cũ của bản NeoForge 1.21.1 (21.1.267 trở lên), rồi chép thư mục `tacz` vào cạnh thư mục `mods`.
 
 Thêm hoặc gỡ mod: xem `HUONG-DAN-MOD.md`.
 
@@ -45,4 +45,5 @@ Thêm hoặc gỡ mod: xem `HUONG-DAN-MOD.md`.
 - `server-mods/`: mod chạy ở cả server và máy người chơi.
 - `server-mods/chi-may-choi/`: chỉ máy người chơi (Sodium, Iris...).
 - `server-mods/chi-server/`: chỉ server.
+- `server-mods/goi-sung/`: gói súng TaCZ (file .zip), được chép vào thư mục `tacz` của server và của người chơi.
 - `fix-mod-server/`: bản vá nhỏ chống crash của Improved Mobs, tự build khi bật server.

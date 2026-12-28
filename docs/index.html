@@ -319,7 +319,7 @@ dialog .row{justify-content:flex-end;margin-top:20px}
           </div>
           <a class="box get" id="packLink" href="https://github.com/rxtuteam-a11y/NeoForge-ModSlime/releases/download/client-pack-latest/ModSlime-Client-Full.zip">
             <svg class="ic"><use href="#i-down"/></svg>
-            <span><b>Tải gói mod cho người chơi</b><small id="packNote">Minecraft Java 1.21.1, NeoForge. Thay hẳn thư mục mods cũ bằng thư mục trong gói.</small></span>
+            <span><b>Tải gói mod cho người chơi</b><small id="packNote">Minecraft Java 1.21.1, NeoForge. Thay hẳn thư mục mods cũ, rồi chép thêm thư mục tacz vào cạnh nó.</small></span>
           </a>
           <div class="box">
             <h3><svg class="ic"><use href="#i-term"/></svg>Vừa xảy ra<button class="btn sm" style="margin-left:auto" data-go="console">Mở console</button></h3>
@@ -793,7 +793,7 @@ $("plForm").onsubmit = (e) => { e.preventDefault(); const a = e.submitter && e.s
 /* ===== Mod ===== */
 let mods = null, modJob = null;
 async function loadMods() {
-  try { const r = await raw("main", "docs/mods.json"); if (!r.ok) throw 0; mods = await r.json(); setText($("iMods"), `${mods.server} server, ${mods.client} máy chơi`); setText($("packNote"), `Gồm ${mods.client} mod cho Minecraft Java 1.21.1, NeoForge ${mods.neoforge}. Thay hẳn thư mục mods cũ bằng thư mục trong gói.`); }
+  try { const r = await raw("main", "docs/mods.json"); if (!r.ok) throw 0; mods = await r.json(); setText($("iMods"), `${mods.server} server, ${mods.client} máy chơi`); setText($("packNote"), `Gồm ${mods.client} mod cho Minecraft Java 1.21.1, NeoForge ${mods.neoforge}. Thay hẳn thư mục mods cũ, rồi chép thêm thư mục tacz vào cạnh nó.`); }
   catch { setText($("iMods"), "chưa đọc được"); }
   renderMods();
 }

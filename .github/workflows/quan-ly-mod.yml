@@ -98,6 +98,7 @@ jobs:
           rm -rf mods world && mkdir mods
           cp server-mods/*.jar mods/
           cp server-mods/chi-server/*.jar mods/ 2>/dev/null || true
+          mkdir -p tacz; cp server-mods/goi-sung/*.zip tacz/ 2>/dev/null || true  # gói súng TaCZ
           bash fix-mod-server/build.sh libraries mods/modslime-serverfix-1.0.0.jar
           echo "Số mod trên server: $(ls mods | wc -l)"
           echo "eula=true" > eula.txt

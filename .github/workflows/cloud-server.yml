@@ -106,6 +106,7 @@ jobs:
             # Mod tối ưu chỉ chạy trên server (không đưa vào gói người chơi)
             extra=(server-mods/chi-server/*.jar); [ ${#extra[@]} -gt 0 ] && cp -f "${extra[@]}" mods/
             echo "Dùng ${#jars[@]} mod từ server-mods/ + ${#extra[@]} mod tối ưu chỉ cho server."
+            mkdir -p tacz; cp server-mods/goi-sung/*.zip tacz/ 2>/dev/null || true  # gói súng TaCZ
             # Mod vá phía server (chống crash do mod khác), build từ mã nguồn trong fix-mod-server/
             if [ -f fix-mod-server/build.sh ]; then
               bash fix-mod-server/build.sh libraries mods/modslime-serverfix-1.0.0.jar || echo "::warning::Không build được mod vá server"

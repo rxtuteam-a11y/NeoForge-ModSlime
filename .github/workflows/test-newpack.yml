@@ -33,6 +33,7 @@ jobs:
         run: |
           rm -rf mods
           mkdir mods; cp server-mods/*.jar mods/; { cp server-mods/chi-server/*.jar mods/ 2>/dev/null || true; }
+          mkdir -p tacz; cp server-mods/goi-sung/*.zip tacz/ 2>/dev/null || true  # gói súng TaCZ
           bash fix-mod-server/build.sh libraries mods/modslime-serverfix-1.0.0.jar
           echo "Số mod: $(ls mods | wc -l)"
       - name: Khởi động, chờ Done, chạy thêm rồi tắt
@@ -69,6 +70,8 @@ jobs:
           grep -n "ModSlime ServerFix\|AbstractArrowMixin\|modslime_serverfix" server.out | head -10
           grep -n -A70 'Encountered an unexpected exception\|Exception in server tick loop' server.out | head -120 || true
           for f in crash-reports/*.txt; do [ -f "$f" ] && { echo "### $f"; head -n 120 "$f"; }; done
+          echo "===== Gói súng TaCZ ====="
+          grep -aE "GunPackFinder|Failed to load data file|Parsing error loading recipe|Loaded [0-9]+ recipes|createimmersivetacz.*(not installed|ERROR)" server.out | cut -c1-250 | head -40 || true
           echo "===== Lỗi/cảnh báo đáng chú ý ====="
           grep -nE 'ERROR|Exception|FATAL|Crash|crash' server.out | grep -vE 'Advancement|recipe|Recipe|loot_table|Couldn.t parse' | head -80 || true
           echo "===== Cuối log ====="
