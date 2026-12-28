@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Đóng gói MỘT file cho người chơi: bộ mod Vampires + JOJO = mod của server (server-mods/*.jar)
+# Đóng gói MỘT file cho người chơi: mod của server (server-mods/*.jar)
 # + mod chỉ dành cho máy chơi (server-mods/chi-may-choi/*.jar: Sodium, hiệu ứng, tối ưu đồ hoạ...).
 # Phát hành qua GitHub Release client-pack-latest (link tải cố định trên trang web).
 # Dùng: package-client.sh xem       -> chỉ liệt kê mod sẽ đóng gói
@@ -16,7 +16,7 @@ ls "$WORK/final/mods"
 [ "$MODE" = "xem" ] && exit 0
 
 cat > "$WORK/final/DOC-TRUOC-KHI-CAI.txt" <<TXT
-GÓI MOD CHO NGƯỜI CHƠI MODSLIME (VAMPIRES + JOJO)
+GÓI MOD CHO NGƯỜI CHƠI MODSLIME (SUPER FUTURE MECHANIC)
 ==================================================
 Minecraft Java 1.21.1, NeoForge 21.1.267 (hoặc mới hơn trong dòng 21.1), Java 21.
 

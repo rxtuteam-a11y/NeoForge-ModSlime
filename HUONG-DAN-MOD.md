@@ -3,7 +3,12 @@
 Làm được trên điện thoại hay máy tính, chỉ cần đăng nhập GitHub. **Tắt server trước khi thêm hay gỡ mod.**
 Mod mới có hiệu lực từ lần bật server tiếp theo.
 
-## Cách 1: mod có trên Modrinth (nhanh nhất)
+## Cách nhanh nhất: ngay trên trang web
+
+Mở https://rxtuteam-a11y.github.io/NeoForge-ModSlime/, vào mục **Mod**: dán link Modrinth rồi bấm **Thêm mod**,
+hoặc bấm **Gỡ** ở mod muốn bỏ. Trang tự báo kết quả sau khoảng 5 đến 8 phút. Hai cách dưới đây làm trực tiếp trên GitHub.
+
+## Cách 1: mod có trên Modrinth (làm trên GitHub)
 
 1. Mở https://github.com/rxtuteam-a11y/NeoForge-ModSlime/actions/workflows/quan-ly-mod.yml
 2. Bấm **Run workflow** (trên điện thoại: bấm nút ⋯ hoặc chuyển sang "Desktop site" nếu không thấy nút).
@@ -50,6 +55,6 @@ Token GitHub lưu trong trình duyệt đã hết hạn hoặc bị xoá. Mỗi 
 trong Messenger, Zalo hay Chrome là các nơi khác nhau. Cách sửa:
 
 1. Tạo token mới tại https://github.com/settings/personal-access-tokens/new (cách tạo xem HUONG-DAN.md, mục "GitHub token").
-2. Trên trang web, bấm **⚙ Cài đặt**, dán token mới, bấm Lưu.
+2. Trên trang web, vào mục **Cài đặt**, dán token mới, bấm Lưu.
 
 Nên mở trang bằng Chrome/Safari thay vì trình duyệt trong Messenger, để token không bị mất.

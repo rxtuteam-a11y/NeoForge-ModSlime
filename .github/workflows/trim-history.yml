@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       so_phien:
-        description: "Số phiên server gần nhất cần giữ"
+        description: "Số phiên server gần nhất cần giữ (0 = chỉ giữ bản hiện tại)"
         required: true
         default: "5"
       chi_xem:

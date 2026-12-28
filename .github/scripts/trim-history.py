@@ -9,7 +9,7 @@ Mọi bản auto-save giữa phiên và các phiên cũ hơn bị bỏ khỏi l�
 - Tạo commit mới bằng GitHub API trên các "tree" đã có sẵn trên GitHub -> không tải/đẩy dữ liệu world.
 - Cập nhật main bằng force có kiểm tra: nếu main đổi trong lúc chạy thì huỷ, không ghi đè.
 
-Biến môi trường: GITHUB_TOKEN, GITHUB_REPOSITORY, KEEP_SESSIONS (mặc định 5), BRANCH (main),
+Biến môi trường: GITHUB_TOKEN, GITHUB_REPOSITORY, KEEP_SESSIONS (mặc định 5; 0 = chỉ giữ bản hiện tại), BRANCH (main),
 DRY_RUN=1 để chỉ in kế hoạch.
 """
 import json
@@ -24,7 +24,7 @@ import urllib.request
 
 TOKEN = os.environ["GITHUB_TOKEN"]
 REPO = os.environ["GITHUB_REPOSITORY"]
-KEEP = int(os.environ.get("KEEP_SESSIONS", "5") or 5)
+KEEP = int(os.environ.get("KEEP_SESSIONS") or 5)
 BRANCH = os.environ.get("BRANCH", "main")
 DRY = os.environ.get("DRY_RUN", "") == "1"
 API = os.environ.get("GITHUB_API_URL", "https://api.github.com").rstrip("/")
@@ -87,12 +87,12 @@ def main():
         print("Lịch sử đã gọn, không cần cắt.")
         return 0
     keep = list(reversed(ends[:KEEP]))  # cũ -> mới
-    if not keep:
+    if not keep and KEEP > 0:
         print("Chưa có phiên nào kết thúc -> bỏ qua.")
         return 0
     commits = [parse_commit(git("cat-file", "commit", sha, cwd=work)) for sha in keep]
     tip_info = parse_commit(git("cat-file", "commit", tip, cwd=work))
-    if tip_info["tree"] != commits[-1]["tree"]:
+    if not commits or tip_info["tree"] != commits[-1]["tree"]:
         commits.append(tip_info)  # thay đổi sau phiên cuối (code mới...) vẫn được giữ nguyên
     print(f"Lịch sử mới: {len(commits)} commit (trước đây {total_old}).")
     for c in commits:

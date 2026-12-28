@@ -96,7 +96,7 @@ jobs:
             libraries
           key: modslime-mods-${{ env.GDRIVE_MODS_ID }}-v1
 
-      - name: 3d. Dùng bộ mod server mới (server-mods/ - Vampires + JOJO)
+      - name: 3d. Dùng bộ mod server mới (server-mods/)
         if: steps.dup.outputs.skip != 'true'
         run: |
           # Cache/Drive chỉ còn dùng cho libraries NeoForge 21.1.267; mod lấy từ thư mục server-mods/ trong repo.
