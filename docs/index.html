@@ -1,0 +1,1042 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0e22">
+<title>ModSlime Server</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 29 9v14l-13 7L3 23V9z' fill='%23151a3d'/%3E%3Cpath d='M16 2 29 9l-13 7L3 9z' fill='%238fb4ff'/%3E%3Cpath d='M3 9l13 7v14L3 23z' fill='%234a63d8'/%3E%3Cpath d='M29 9 16 16v14l13-7z' fill='%237a4fe0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Saira+Semi+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0d20;--panel:#11152f;--panel2:#171c3d;--line:#262d5a;--line2:#3a4482;
+  --ink:#eef1ff;--mut:#a3acd6;--dim:#7d86b4;
+  --blue:#86adff;--violet:#b48bff;--mint:#62f0a0;--amber:#ffbd66;--red:#ff7d8b;
+  --accent:var(--blue);
+  --ui:"Saira Semi Condensed","Segoe UI",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+body[data-s=on]{--accent:var(--mint)}
+body[data-s=boot],body[data-s=queued],body[data-s=stopping],body[data-s=saving]{--accent:var(--amber)}
+body[data-s=error]{--accent:var(--red)}
+*{box-sizing:border-box}
+html{color-scheme:dark;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 var(--ui);min-height:100dvh}
+h1,h2,h3,p,ul,ol,pre{margin:0;padding:0}ul,ol{list-style:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+a{color:var(--blue)}
+.hide{display:none!important}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.num{font-variant-numeric:tabular-nums}
+
+/* ---- Khung ---- */
+.shell{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100dvh}
+.side{position:sticky;top:0;height:100dvh;background:#0c1026;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:20px 14px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;padding:0 6px}
+.brand svg{width:38px;height:38px;flex:none}
+.brand b{display:block;font-size:22px;line-height:1.1;font-weight:700}
+.brand small{color:var(--mut);font-size:13.5px}
+.nav{position:relative;display:grid;gap:4px}
+.nav button{position:relative;z-index:1;display:flex;align-items:center;gap:12px;height:46px;padding:0 14px;border-radius:8px;color:var(--mut);font-weight:600;text-align:left;transition:color .2s}
+.nav button:hover{color:var(--ink)}
+.nav button[aria-current=page]{color:var(--ink)}
+.nav .glide{position:absolute;z-index:0;left:0;top:0;width:100%;height:46px;border-radius:8px;background:var(--panel2);border:1px solid var(--line2);transition:transform .38s var(--ease),width .38s var(--ease)}
+.nav .n{margin-left:auto;min-width:22px;padding:0 6px;border-radius:6px;background:var(--line);font-size:13px;text-align:center;color:var(--ink)}
+.who{margin-top:auto;display:flex;gap:10px;align-items:center;width:100%;text-align:left;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:14px;color:var(--mut);line-height:1.35}
+.who:hover{border-color:var(--line2)}
+.who b{display:block;color:var(--ink);font-size:15px}
+.who i{width:10px;height:10px;border-radius:3px;background:var(--dim);flex:none}
+.who.ok i{background:var(--mint)}.who.bad i{background:var(--red)}
+main{min-width:0;padding:24px clamp(16px,2.6vw,36px) 40px;max-width:1420px;width:100%}
+.view{display:none}
+.view.on{display:block;animation:viewIn .36s var(--ease)}
+@keyframes viewIn{from{opacity:0;transform:translateX(var(--from,18px))}}
+.vh{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.vh h2{font-size:28px;line-height:1.15;font-weight:700}
+.vh p{color:var(--mut);max-width:62ch}
+
+/* ---- Thành phần ---- */
+.box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.box>h3{font-size:18px;font-weight:700;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.box>h3 .ic{color:var(--blue)}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line2);background:var(--panel2);font-weight:600;transition:border-color .2s,background .2s,transform .12s}
+.btn:hover:not(:disabled){border-color:var(--blue);background:#1d2450}
+.btn:active:not(:disabled){transform:translateY(1px) scale(.985)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:#0a1030}
+.btn.pri:hover:not(:disabled){background:#a5c2ff;border-color:#a5c2ff}
+.btn.bad{color:var(--red);border-color:#6b3350}
+.btn.bad:hover:not(:disabled){border-color:var(--red);background:#35182f}
+.btn.sm{min-height:38px;padding:4px 12px;font-size:15px}
+.btn .ic{width:18px;height:18px}
+.btn.busy{pointer-events:none}
+.btn.busy::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:linear-gradient(90deg,transparent,currentColor,transparent);animation:sweep 1s linear infinite}
+@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+input:not([type=checkbox]),select,textarea{width:100%;min-height:44px;padding:9px 12px;background:#0a0d22;border:1px solid var(--line2);border-radius:8px}
+input::placeholder,textarea::placeholder{color:var(--dim)}
+label.f{display:block;margin-top:14px;font-weight:600}
+label.f small,.note{display:block;color:var(--mut);font-weight:400;font-size:14.5px}
+label.f input,label.f select,label.f textarea{margin-top:6px;font-weight:500}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.sw{appearance:none;width:46px;height:26px;border-radius:13px;background:var(--line2);position:relative;cursor:pointer;transition:background .25s;flex:none}
+.sw::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:10px;background:#fff;transition:transform .25s var(--ease)}
+.sw:checked{background:#2fae6e}.sw:checked::after{transform:translateX(20px)}
+.empty{color:var(--mut);padding:18px 0}
+
+/* ---- Băng thông báo ---- */
+.banner{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:12px 16px;margin-bottom:16px;border-radius:10px;border:1px solid #6d5426;background:#2a2113;animation:drop .35s var(--ease)}
+.banner.red{border-color:#6b3350;background:#2c1428}
+.banner p{flex:1 1 260px}
+@keyframes drop{from{opacity:0;transform:translateY(-10px)}}
+
+/* ---- Sân khấu ---- */
+.stage{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0c1030;min-height:372px;display:flex;transition:border-color .6s}
+body[data-s=on] .stage{border-color:#2c7c5a}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.stage .in{position:relative;z-index:1;display:flex;flex-direction:column;gap:14px;padding:clamp(20px,3vw,34px);width:min(100%,520px);justify-content:center}
+.state{display:flex;align-items:center;gap:10px;color:var(--accent);font-weight:600;font-size:17px;transition:color .4s}
+.beat{width:12px;height:12px;border-radius:3px;background:var(--accent);transition:background .4s}
+body[data-s=on] .beat{animation:beat 2s infinite}
+body[data-s=boot] .beat,body[data-s=queued] .beat,body[data-s=stopping] .beat,body[data-s=saving] .beat{animation:spin 1.4s var(--ease) infinite}
+@keyframes beat{0%{box-shadow:0 0 0 0 rgba(98,240,160,.55)}70%,100%{box-shadow:0 0 0 12px rgba(98,240,160,0)}}
+@keyframes spin{to{transform:rotate(180deg)}}
+.stage h1{font-size:clamp(32px,4.6vw,52px);line-height:1.04;font-weight:700;letter-spacing:-.01em;overflow-wrap:anywhere}
+.stage .say{color:#c9d0f2;max-width:44ch;min-height:3em}
+.swap{animation:swap .4s var(--ease)}
+@keyframes swap{from{opacity:0;transform:translateY(9px)}}
+.power{min-height:56px;padding:0 26px;border-radius:10px;font-size:19px;font-weight:700;background:var(--mint);color:#06281a;display:inline-flex;align-items:center;justify-content:center;gap:12px;position:relative;overflow:hidden;transition:background .35s,color .35s,transform .12s;flex:1 1 220px}
+.power:hover:not(:disabled){background:#8bf7ba}
+.power:active:not(:disabled){transform:scale(.98)}
+.power.stop{background:#ff8b97;color:#3a0713}.power.stop:hover:not(:disabled){background:#ffa5ae}
+.power.wait{background:#2a3164;color:var(--ink);cursor:progress}
+.power.wait::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 16px,rgba(255,255,255,.07) 16px 32px);background-size:200% 100%;animation:belt 1.2s linear infinite}
+@keyframes belt{to{background-position:-70px 0}}
+.power>*{position:relative}
+.dur{width:auto;flex:1 1 150px}
+/* Tiến trình bật/tắt */
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}
+.track li{font-size:13.5px;line-height:1.3;color:var(--dim);transition:color .3s}
+.track li::before{content:"";display:block;height:6px;border-radius:2px;margin-bottom:7px;background:var(--line);transition:background .4s}
+.track li.done{color:var(--mut)}.track li.done::before{background:var(--accent)}
+.track li.now{color:var(--ink)}
+.track li.now::before{background:linear-gradient(90deg,var(--accent) 0 50%,var(--line) 50% 100%) 100% 0/200% 100%;animation:fill 1.5s ease-in-out infinite}
+@keyframes fill{to{background-position:0 0}}
+
+/* ---- Tổng quan ---- */
+.over{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;margin-top:16px}
+.stack{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-content:start}
+.join{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 18px;align-items:center}
+.join .addr{font:600 clamp(19px,2.3vw,26px)/1.2 var(--mono);overflow-wrap:anywhere}
+.join .note{margin-top:2px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin:16px -18px -18px}
+.facts div{padding:12px 18px}.facts div+div{border-left:1px solid var(--line)}
+.facts small{display:block;color:var(--mut);font-size:14px}
+.facts b{font-size:21px;line-height:1.25}
+.get{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--ink);transition:border-color .2s}
+.get:hover{border-color:var(--blue)}
+.get .ic{width:28px;height:28px;color:var(--violet);transition:transform .3s var(--ease)}
+.get:hover .ic{transform:translateY(4px)}
+.get span{flex:1}.get b{display:block;font-size:18px}.get small{color:var(--mut);font-size:14.5px;display:block;line-height:1.4}
+.gauges{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.g{text-align:center;font-size:13.5px;color:var(--mut);line-height:1.35}
+.g svg{width:100%;max-width:92px;display:block;margin:0 auto 6px}
+.g circle{fill:none;stroke-width:8;stroke:var(--line)}
+.g .v{stroke:var(--c);stroke-dasharray:100;stroke-dashoffset:100;transform:rotate(-90deg);transform-origin:50% 50%;transition:stroke-dashoffset .9s var(--ease)}
+.g text{fill:var(--ink);font:700 19px var(--ui);text-anchor:middle;dominant-baseline:central}
+.g b{display:block;color:var(--ink);font-size:15px}
+.mini{font:400 13.5px/1.65 var(--mono);color:#b9c2ea;overflow:hidden}
+.mini div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kv{display:grid;gap:0}
+.kv li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.kv li:first-child{border-top:0;padding-top:0}.kv li:last-child{padding-bottom:0}
+.kv span{color:var(--mut)}.kv b{text-align:right;font-weight:600}
+
+/* ---- Console ---- */
+.term{display:flex;flex-direction:column;height:calc(100dvh - 150px);min-height:420px;padding:0;overflow:hidden}
+.term .bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid var(--line)}
+.seg{display:flex;border:1px solid var(--line2);border-radius:8px;overflow:hidden}
+.seg button{min-height:36px;padding:0 13px;color:var(--mut);font-weight:600;font-size:15px;transition:background .2s,color .2s}
+.seg button[aria-pressed=true]{background:var(--line2);color:var(--ink)}
+#log{flex:1;overflow:auto;padding:14px;background:#070917;font:400 13.5px/1.6 var(--mono);color:#c3cbee;overscroll-behavior:contain;position:relative}
+#log div{white-space:pre-wrap;overflow-wrap:anywhere}
+#log .fresh{animation:line .45s ease-out}
+@keyframes line{from{background:#25306b;opacity:.3}}
+.l-e{color:#ff97a2}.l-w{color:#ffd08a}.l-j{color:#8cf5bb}.l-d{color:var(--mint);font-weight:600}.l-p{color:#c3a6ff}.l-c{color:#9dbdff;font-weight:600}
+.down{position:absolute;right:18px;bottom:14px;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+.logwrap{position:relative;flex:1;display:flex;min-height:0}
+.quick{display:flex;gap:8px;overflow-x:auto;padding:10px 14px;border-top:1px solid var(--line);scrollbar-width:thin}
+.quick button{flex:none;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:7px;color:var(--mut);font-size:14.5px;font-weight:600}
+.quick button:hover:not(:disabled){color:var(--ink);border-color:var(--line2)}.quick button:disabled{opacity:.45}
+.cmd{display:flex;gap:10px;padding:0 14px 14px}
+.cmd input{font-family:var(--mono);font-size:16px}
+
+/* ---- Danh sách ---- */
+.two{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:start}
+.list li{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--line);animation:rowIn .35s var(--ease) both;animation-delay:calc(min(var(--i,0),12)*28ms)}
+.list.still li{animation:none}
+.list li:first-child{border-top:0}
+@keyframes rowIn{from{opacity:0;transform:translateY(8px)}}
+.list canvas{width:36px;height:36px;border-radius:6px;image-rendering:pixelated;flex:none}
+.list .t{flex:1;min-width:0}.list .t b{display:block;overflow-wrap:anywhere;line-height:1.3}
+.list .t small{color:var(--mut);font-size:14px;display:block;line-height:1.4}
+.tag{display:inline-block;padding:0 7px;border-radius:5px;background:var(--line);color:var(--blue);font-size:13px;font-weight:600;margin-left:6px;vertical-align:1px}
+.tag.srv{color:var(--amber)}.tag.cli{color:var(--violet)}
+.names{display:flex;flex-wrap:wrap;gap:8px}
+.names li{display:flex;align-items:center;gap:4px;border:1px solid var(--line);border-radius:7px;padding-left:10px}
+.names button{width:36px;height:36px;color:var(--mut);font-size:18px}.names button:hover{color:var(--red)}
+.hist li .m{width:12px;height:12px;border-radius:3px;background:var(--mint);flex:none}.hist li.no .m{background:var(--red)}
+.job{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px;padding:12px;border-radius:8px;background:var(--panel2);animation:drop .35s var(--ease)}
+.job span{flex:1 1 200px}
+
+/* ---- Cài đặt ---- */
+.set{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.set ol{list-style:decimal;padding-left:20px;margin-top:12px;color:var(--mut);font-size:15px;display:grid;gap:4px}
+.props{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}
+.props label.f.ck{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px}
+.props label.f.ck input{margin:0}
+#shareQr{margin-top:12px;background:#fff;padding:10px;border-radius:8px;width:max-content}
+
+/* ---- Hộp thoại & toast ---- */
+dialog{border:1px solid var(--line2);border-radius:14px;background:var(--panel);color:var(--ink);padding:24px;width:min(440px,calc(100vw - 32px))}
+dialog[open]{animation:pop .28s var(--ease)}
+dialog::backdrop{background:rgba(5,7,20,.72)}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}}
+dialog h3{font-size:21px;margin-bottom:6px}dialog p{color:var(--mut)}
+dialog .row{justify-content:flex-end;margin-top:20px}
+#toasts{position:fixed;z-index:50;right:18px;bottom:18px;display:grid;gap:10px;width:min(400px,calc(100vw - 32px))}
+.toast{padding:13px 16px;border-radius:10px;background:#1c2350;border:1px solid var(--line2);border-left:4px solid var(--blue);animation:tin .35s var(--ease);box-shadow:0 10px 30px rgba(0,0,0,.45);overflow-wrap:anywhere}
+.toast.bad{border-left-color:var(--red)}.toast.ok{border-left-color:var(--mint)}
+.toast.bye{opacity:0;transform:translateX(30px);transition:.25s}
+@keyframes tin{from{opacity:0;transform:translateX(40px)}}
+
+.top{display:none}
+@media (max-width:1120px){
+  .over,.two{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:860px){
+  .shell{display:block}
+  .side{position:fixed;z-index:20;inset:auto 0 0 0;height:auto;padding:6px 6px calc(6px + env(safe-area-inset-bottom));border-right:0;border-top:1px solid var(--line);display:block}
+  .side .brand,.side .who{display:none}
+  .nav{grid-template-columns:repeat(6,1fr);gap:0}
+  .nav button{flex-direction:column;justify-content:center;gap:2px;height:54px;padding:0;font-size:11.5px;white-space:nowrap}
+  .nav .glide{height:54px;width:calc(100%/6)}
+  .nav .n{position:absolute;top:3px;left:calc(50% + 6px);margin:0;min-width:17px;padding:0 4px;font-size:11px;line-height:17px}
+  .top{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);background:#0c1026;position:sticky;top:0;z-index:15}
+  .top svg.logo{width:28px;height:28px}.top b{font-size:19px;flex:1}
+  .top .state{font-size:15px;min-width:0}
+  main{padding:16px 16px 100px}
+  .stage{min-height:0;flex-direction:column}
+  .stage canvas{position:relative;height:210px;inset:auto}
+  .stage .in{padding:4px 18px 20px;width:100%}
+  .stage .say{min-height:0}
+  .stage .row .btn:not(.sm){flex:1 1 100%}
+  .set,.props{grid-template-columns:minmax(0,1fr)}
+  .facts{grid-template-columns:repeat(3,auto)}
+  .facts div{padding:12px 12px}.facts b{font-size:18px}
+  .term{height:calc(100dvh - 226px)}
+  .vh h2{font-size:25px}
+  #toasts{bottom:86px;right:16px}
+  .track li{font-size:12.5px}
+}
+@media (max-width:370px){.nav button{font-size:10px}.facts div{padding:12px 8px}.facts b{font-size:16px}}
+@media (max-width:520px){
+  .join{grid-template-columns:minmax(0,1fr)}
+  .list.pl li{flex-wrap:wrap}.list.pl .row{width:100%}.list.pl .row .btn{flex:1}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body data-s="check">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 32 32"><path d="M16 2 29 9l-13 7L3 9z" fill="#8fb4ff"/><path d="M3 9l13 7v14L3 23z" fill="#4a63d8"/><path d="M29 9 16 16v14l13-7z" fill="#7a4fe0"/><path d="M6.5 15l2.4 1.3v3L6.500 18zM11 17.400l2.400 1.300v3L11 20.400z" fill="#0b0e22"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M12 3 20 7.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></symbol>
+  <symbol id="i-term" viewBox="0 0 24 24"><path d="M4 6l6 6-6 6M12 19h8"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 20v-2a4 4 0 0 0-3-3.870M16 4.130a4 4 0 0 1 0 7.750"/><circle cx="9" cy="8" r="4"/></symbol>
+  <symbol id="i-mod" viewBox="0 0 24 24"><path d="M10 4a2 2 0 1 1 4 0v2h4v4h2a2 2 0 1 1 0 4h-2v5H6v-5H4a2 2 0 1 1 0-4h2V6h4z"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.700L3 8M3 3v5h5M12 7v5l3 2"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H3V3h12v2"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12M7 11l5 5 5-5M4 21h16"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.500"/></symbol>
+  <symbol id="i-redo" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></symbol>
+</svg>
+
+<div class="shell">
+  <header class="top"><svg class="logo"><use href="#logo"/></svg><b>ModSlime</b><span class="state"><i class="beat"></i><span data-label>Đang kiểm tra</span></span></header>
+  <aside class="side">
+    <div class="brand"><svg><use href="#logo"/></svg><div><b>ModSlime</b><small>Bảng điều khiển server</small></div></div>
+    <nav class="nav" id="nav" aria-label="Mục">
+      <span class="glide" id="glide"></span>
+      <button data-v="home"><svg class="ic"><use href="#i-home"/></svg>Server</button>
+      <button data-v="console"><svg class="ic"><use href="#i-term"/></svg>Console</button>
+      <button data-v="players"><svg class="ic"><use href="#i-users"/></svg>Người chơi<span class="n hide" id="nPlayers"></span></button>
+      <button data-v="mods"><svg class="ic"><use href="#i-mod"/></svg>Mod</button>
+      <button data-v="backup"><svg class="ic"><use href="#i-save"/></svg>Sao lưu</button>
+      <button data-v="settings"><svg class="ic"><use href="#i-gear"/></svg>Cài đặt</button>
+    </nav>
+    <button class="who" id="who"><i></i><span><b id="whoT">Chỉ xem</b><span id="whoD">Bấm để nhập token</span></span></button>
+  </aside>
+
+  <main>
+    <div id="banners"></div>
+
+    <!-- SERVER -->
+    <section class="view" id="v-home">
+      <div class="stage">
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <div class="in">
+          <div class="state" role="status"><i class="beat"></i><span data-label id="label">Đang kiểm tra</span></div>
+          <h1>Super Future Mechanic</h1>
+          <p class="say" id="say">Đang hỏi GitHub xem server có chạy không.</p>
+          <ol class="track hide" id="track"></ol>
+          <div class="row">
+            <button class="power wait" id="btnPower" disabled><span>Đang kiểm tra</span></button>
+            <button class="btn hide" id="btnRestart" style="min-height:56px"><svg class="ic"><use href="#i-redo"/></svg>Khởi động lại</button>
+            <select id="duration" class="dur" aria-label="Thời gian mở server" style="min-height:56px">
+              <option value="120">Mở 2 giờ</option><option value="240">Mở 4 giờ</option><option value="340" selected>Mở 5 giờ 40 phút</option>
+            </select>
+          </div>
+          <div class="row hide" id="runRow"><a id="runLink" target="_blank" rel="noopener">Xem phiên này trên GitHub</a><button class="btn sm bad" id="btnCancel">Huỷ phiên</button></div>
+        </div>
+      </div>
+
+      <div class="over">
+        <div class="stack">
+          <div class="box">
+            <div class="join">
+              <div><span class="note">Địa chỉ vào game</span><div class="addr" id="mcAddr">Đang lấy địa chỉ</div><span class="note" id="addrNote"></span></div>
+              <button class="btn" id="btnCopy" disabled><svg class="ic"><use href="#i-copy"/></svg><span>Chép</span></button>
+            </div>
+            <div class="facts num">
+              <div><small>Người chơi</small><b id="fPlayers">0</b></div>
+              <div><small>Đã chạy</small><b id="fUp">chưa bật</b></div>
+              <div><small>Tự tắt sau</small><b id="fLeft">chưa bật</b></div>
+            </div>
+          </div>
+          <a class="box get" id="packLink" href="https://github.com/rxtuteam-a11y/NeoForge-ModSlime/releases/download/client-pack-latest/ModSlime-Client-Full.zip">
+            <svg class="ic"><use href="#i-down"/></svg>
+            <span><b>Tải gói mod cho người chơi</b><small id="packNote">Minecraft Java 1.21.1, NeoForge. Thay hẳn thư mục mods cũ bằng thư mục trong gói.</small></span>
+          </a>
+          <div class="box">
+            <h3><svg class="ic"><use href="#i-term"/></svg>Vừa xảy ra<button class="btn sm" style="margin-left:auto" data-go="console">Mở console</button></h3>
+            <div class="mini" id="mini"></div>
+          </div>
+        </div>
+        <div class="stack">
+          <div class="box">
+            <h3>Máy chủ</h3>
+            <div class="gauges num">
+              <div class="g" style="--c:var(--blue)"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34"/><circle class="v" pathLength="100" cx="40" cy="40" r="34" id="gCpu"/><text x="40" y="41" id="tCpu">0%</text></svg><b>CPU</b><span id="dCpu">đang tắt</span></div>
+              <div class="g" style="--c:var(--violet)"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34"/><circle class="v" pathLength="100" cx="40" cy="40" r="34" id="gRam"/><text x="40" y="41" id="tRam">0%</text></svg><b>RAM</b><span id="dRam">đang tắt</span></div>
+              <div class="g" style="--c:var(--mint)"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34"/><circle class="v" pathLength="100" cx="40" cy="40" r="34" id="gDisk"/><text x="40" y="41" id="tDisk">0%</text></svg><b>Ổ đĩa</b><span id="dDisk">đang tắt</span></div>
+            </div>
+          </div>
+          <div class="box">
+            <h3>Thông tin</h3>
+            <ul class="kv">
+              <li><span>Phiên bản</span><b>Java 1.21.1, NeoForge</b></li>
+              <li><span>Số mod</span><b id="iMods">đang đếm</b></li>
+              <li><span>World</span><b id="iWorld">hiện khi server chạy</b></li>
+              <li><span>Lưu gần nhất</span><b id="iSync">hiện khi server chạy</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONSOLE -->
+    <section class="view" id="v-console">
+      <div class="vh"><h2>Console</h2><p id="conNote"></p></div>
+      <div class="box term">
+        <div class="bar">
+          <div class="seg" id="filter"><button data-f="all" aria-pressed="true">Tất cả</button><button data-f="chat" aria-pressed="false">Người chơi</button><button data-f="err" aria-pressed="false">Lỗi</button></div>
+          <button class="btn sm" id="btnClear" style="margin-left:auto">Xoá màn hình</button>
+        </div>
+        <div class="logwrap"><div id="log" tabindex="0" aria-label="Nhật ký server"></div><button class="btn sm down hide" id="btnDown">Xuống dòng mới nhất</button></div>
+        <div class="quick" id="quick"></div>
+        <form class="cmd" id="cmdForm" autocomplete="off"><input id="cmdInput" aria-label="Lệnh server" placeholder="Gõ lệnh, ví dụ: list" spellcheck="false" autocapitalize="off"><button class="btn pri">Gửi</button></form>
+      </div>
+    </section>
+
+    <!-- NGƯỜI CHƠI -->
+    <section class="view" id="v-players">
+      <div class="vh"><h2>Người chơi</h2><p>Cấp quyền, mời ra hoặc cấm ngay tại đây, không cần nhớ lệnh.</p></div>
+      <div class="two">
+        <div class="box"><h3>Đang trong server</h3><ul class="list pl" id="plOn"></ul></div>
+        <div class="stack">
+          <form class="box" id="plForm"><h3>Theo tên</h3>
+            <input id="plName" aria-label="Tên người chơi" placeholder="Tên trong game" spellcheck="false" autocapitalize="off" autocomplete="off">
+            <div class="row" style="margin-top:10px"><button class="btn sm" data-a="op">Cho OP</button><button class="btn sm" data-a="whitelist add">Whitelist</button><button class="btn sm bad" data-a="ban">Cấm</button></div>
+          </form>
+          <div class="box"><h3>OP</h3><ul class="names" id="plOps"></ul></div>
+          <div class="box"><h3>Đang bị cấm</h3><ul class="names" id="plBan"></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOD -->
+    <section class="view" id="v-mods">
+      <div class="vh"><h2>Mod</h2><p>GitHub chạy thử server với bộ mod mới trước. Chỉ khi chạy ổn, thay đổi mới được lưu.</p></div>
+      <div class="two">
+        <div class="box"><div class="row" style="margin-bottom:8px"><input id="modQ" type="search" aria-label="Tìm mod" placeholder="Tìm trong danh sách mod" style="flex:1 1 200px"><span class="note" id="modCount"></span></div><ul class="list" id="modList"></ul></div>
+        <div class="stack">
+          <form class="box" id="modForm"><h3>Thêm mod từ Modrinth</h3>
+            <input id="modUrl" aria-label="Link hoặc tên mod" placeholder="https://modrinth.com/mod/..." spellcheck="false" autocomplete="off">
+            <span class="note" style="margin-top:8px">Bản NeoForge 1.21.1 và thư viện đi kèm được tải tự động. Server phải đang tắt.</span>
+            <button class="btn pri" style="margin-top:12px;width:100%">Thêm mod</button>
+            <div id="modJob"></div>
+          </form>
+          <div class="box"><h3>File .jar có sẵn</h3><p class="note">Mod chỉ có trên CurseForge: tải file .jar về rồi đưa vào thư mục server-mods. GitHub sẽ tự chạy thử.</p><a class="btn" style="margin-top:12px;width:100%;text-decoration:none;color:var(--ink)" id="modUpload" target="_blank" rel="noopener">Mở trang upload</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAO LƯU -->
+    <section class="view" id="v-backup">
+      <div class="vh"><h2>Sao lưu</h2><p>World tự lưu lên GitHub mỗi 10 phút và khi tắt server. GitHub giữ lại 5 phiên gần nhất.</p></div>
+      <div class="two">
+        <div class="box"><h3>Các lần lưu trong phiên này</h3><ul class="list hist" id="hist"></ul></div>
+        <div class="stack">
+          <div class="box"><h3>GitHub</h3><p class="note" id="gitNote"></p><button class="btn pri" id="btnGit" style="margin-top:12px;width:100%">Lưu ngay lên GitHub</button></div>
+          <div class="box"><h3>Google Drive</h3><p class="note" id="drvNote"></p><button class="btn" id="btnDrive" style="margin-top:12px;width:100%">Lưu ngay lên Drive</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÀI ĐẶT -->
+    <section class="view" id="v-settings">
+      <div class="vh"><h2>Cài đặt</h2><p>Token chỉ lưu trong trình duyệt này. Không có token vẫn xem được trạng thái và log.</p></div>
+      <div class="set">
+        <div class="stack">
+          <form class="box" id="tokForm"><h3>Quyền điều khiển</h3>
+            <div class="seg" id="modeSeg" style="width:max-content"><button type="button" data-m="cloud" aria-pressed="true">GitHub</button><button type="button" data-m="local" aria-pressed="false">Máy riêng</button></div>
+            <div id="cloudBox">
+              <label class="f">GitHub token<input type="password" id="ghToken" placeholder="github_pat_..." autocomplete="off" data-lpignore="true" data-1p-ignore></label>
+              <span class="note" id="tokState" style="margin-top:6px"></span>
+              <ol><li>Mở <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">trang tạo token</a>.</li><li>Chọn Only select repositories, rồi chọn repo server.</li><li>Cấp Actions: Read and write, Contents: Read-only. Muốn sửa Playit và Drive ở đây thì thêm Secrets và Variables: Read and write.</li><li>Bấm Generate, chép token rồi dán vào ô trên.</li></ol>
+              <label class="f">Repo<input id="ghRepo" spellcheck="false" autocapitalize="off"></label>
+            </div>
+            <div id="localBox" class="hide"><label class="f">Địa chỉ Web Panel<small>Máy đang chạy app.py. Trang https không gọi được địa chỉ http, nên hãy mở thẳng địa chỉ này nếu không kết nối được.</small><input id="localUrl" placeholder="http://26.x.x.x:8080" autocapitalize="off"></label></div>
+            <button class="btn pri" style="margin-top:16px">Lưu</button>
+          </form>
+          <div class="box" id="shareBox"><h3>Cho người khác bật server</h3>
+            <p class="note">Tạo link chứa quyền điều khiển. Ai có link đều bật, tắt và gõ lệnh được, nên chỉ gửi cho người bạn tin.</p>
+            <label class="f">Token cho link<small>Để trống thì dùng token của máy này. An toàn hơn là tạo token riêng chỉ có Actions: Read and write và Contents: Read-only.</small><input type="password" id="shareToken" autocomplete="off" data-lpignore="true" data-1p-ignore></label>
+            <div class="row" style="margin-top:12px"><button class="btn" id="btnMakeShare">Tạo link</button><button class="btn hide" id="btnCopyShare">Chép link</button></div>
+            <input id="shareLink" class="hide" readonly aria-label="Link chia sẻ" style="margin-top:10px;font-family:var(--mono);font-size:13px"><div id="shareQr" class="hide"></div>
+          </div>
+        </div>
+        <div class="stack">
+          <form class="box" id="propForm"><h3>Luật chơi</h3><p class="note" id="propNote"></p><div class="props" id="props"></div><button class="btn pri" id="btnProps" style="margin-top:16px">Lưu luật chơi</button></form>
+          <form class="box" id="srvForm"><h3>Kết nối Playit và Drive</h3><p class="note" id="srvState">Cần token có quyền Secrets và Variables.</p>
+            <label class="f">Địa chỉ vào game<small>Địa chỉ tunnel Minecraft Java trên playit.gg.</small><input id="sMcAddr" autocapitalize="off" autocomplete="off"></label>
+            <label class="f">Playit SECRET_KEY<small>Để trống thì giữ nguyên key đang dùng.</small><input type="password" id="sPlayit" autocomplete="new-password" data-lpignore="true" data-1p-ignore></label>
+            <label class="f">rclone.conf cho Google Drive<small>Không bắt buộc. Để trống thì giữ nguyên.</small><textarea id="sRclone" rows="3" style="font-family:var(--mono);font-size:14px"></textarea></label>
+            <label class="f">Thư mục trên Drive<input id="sDrivePath" placeholder="gdrive:ModSlime-Backups" autocapitalize="off"></label>
+            <button class="btn" id="btnSaveSrv" style="margin-top:16px">Lưu kết nối</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<dialog id="dlg"><h3 id="dlgT"></h3><p id="dlgP"></p><div class="row"><button class="btn" id="dlgNo">Thôi</button><button class="btn pri" id="dlgYes"></button></div></dialog>
+<div id="toasts" aria-live="polite"></div>
+<script>
+(() => {
+"use strict";
+const $ = (id) => document.getElementById(id);
+const LS = {
+  get(k, d = "") { try { return localStorage.getItem("ms_" + k) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("ms_" + k, v); } catch {} },
+};
+const WORKFLOW = "cloud-server.yml", MODFLOW = "quan-ly-mod.yml";
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+const setText = (el, t) => { if (el.textContent !== t) el.textContent = t; };
+const setHTML = (el, h) => { if (el._h !== h) { el._h = h; el.innerHTML = h; return true; } return false; };
+const show = (el, on) => el.classList.toggle("hide", !on);
+
+/* ===== Cấu hình (giữ nguyên khoá lưu cũ nên không ai phải nhập lại token) ===== */
+function defaultRepo() {
+  const h = location.hostname, seg = location.pathname.split("/").filter(Boolean)[0];
+  return h.endsWith(".github.io") && seg ? h.split(".")[0] + "/" + seg : "rxtuteam-a11y/NeoForge-ModSlime";
+}
+const servedByPanel = location.protocol.startsWith("http") && !location.hostname.endsWith("github.io");
+const cfg = { mode: LS.get("mode", "cloud"), token: LS.get("gh_token"), repo: LS.get("gh_repo") || defaultRepo(), localUrl: LS.get("local_url") };
+let imported = false;
+(() => { // link chia sẻ: #k=<token>&r=<repo>; phần sau dấu # không gửi lên máy chủ nào
+  const h = new URLSearchParams(location.hash.slice(1)), k = h.get("k");
+  if (!k) return;
+  try {
+    const tok = atob(k.replace(/-/g, "+").replace(/_/g, "/"));
+    if (!/^(github_pat_|ghp_)[A-Za-z0-9_]+$/.test(tok)) throw 0;
+    cfg.token = tok; cfg.mode = "cloud"; LS.set("gh_token", tok); LS.set("mode", "cloud");
+    if (/^[\w.-]+\/[\w.-]+$/.test(h.get("r") || "")) { cfg.repo = h.get("r"); LS.set("gh_repo", cfg.repo); }
+    imported = true;
+  } catch {}
+  history.replaceState(null, "", location.pathname + location.search);
+})();
+
+/* ===== Trạng thái ===== */
+let panelBase = servedByPanel ? location.origin : "", panel = null, panelOk = false, panelFails = 0;
+let cloud = { state: "unknown", run: null, status: null, job: null }, cloudFails = 0, cloudAt = 0;
+let tokenBad = "";            // "" | "expired" | "scope"
+let srvCfg = null, busy = "", dispatchedAt = 0, hostSeen = false;
+let lastKey = "check", stateSince = Date.now();
+const cloudMode = () => cfg.mode === "cloud" && !servedByPanel;
+const hasToken = () => !!cfg.token && tokenBad !== "expired";
+const canCtl = () => !!(panel && panelOk && panel.can_control);
+
+/* ===== Thông báo, hộp thoại, chép ===== */
+function toast(msg, kind = "") {
+  const t = document.createElement("div"); t.className = "toast " + kind; t.textContent = msg;
+  const box = $("toasts"); box.append(t); while (box.children.length > 3) box.firstChild.remove();
+  setTimeout(() => { t.classList.add("bye"); setTimeout(() => t.remove(), 260); }, kind === "bad" ? 7000 : 4200);
+}
+function ask(title, text, yes, danger) { // thay confirm(): trình duyệt trong Messenger hay chặn confirm()
+  return new Promise((res) => {
+    const d = $("dlg"); $("dlgT").textContent = title; $("dlgP").textContent = text;
+    $("dlgYes").textContent = yes; $("dlgYes").className = "btn " + (danger ? "bad" : "pri");
+    let ans = false;
+    $("dlgYes").onclick = () => { ans = true; d.close(); }; $("dlgNo").onclick = () => d.close();
+    d.onclose = () => res(ans); d.showModal();
+  });
+}
+async function copy(text, ok) {
+  try { await navigator.clipboard.writeText(text); }
+  catch {
+    const t = document.createElement("textarea"); t.value = text; t.style.cssText = "position:fixed;opacity:0"; document.body.append(t); t.select();
+    const done = document.execCommand("copy"); t.remove();
+    if (!done) { toast("Trình duyệt không cho chép. Hãy nhấn giữ để chép tay.", "bad"); return; }
+  }
+  toast(ok, "ok");
+}
+const dur = (s) => {
+  s = Math.max(0, Math.floor(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60);
+  return h ? `${h} giờ ${m} phút` : m ? `${m} phút` : `${s} giây`;
+};
+
+/* ===== GitHub ===== */
+function friendly(e) {
+  const m = String(e && e.message || e);
+  if (/rate limit/i.test(m)) return "GitHub đang giới hạn lượt hỏi từ mạng này. Trang sẽ tự thử lại, bạn không cần làm gì.";
+  if (/Failed to fetch|NetworkError|Load failed/i.test(m)) return "Mất kết nối mạng. Trang sẽ tự thử lại.";
+  if (/Resource not accessible|Must have admin/i.test(m)) return "Token thiếu quyền cho việc này. Xem các quyền cần cấp trong Cài đặt.";
+  return m;
+}
+async function gh(path, opts = {}) {
+  const headers = { Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", ...(opts.headers || {}) };
+  if (hasToken()) headers.Authorization = "Bearer " + cfg.token;
+  const r = await fetch("https://api.github.com/repos/" + cfg.repo + path, { ...opts, headers, cache: "no-store" });
+  if (r.status === 401) { tokenBad = "expired"; const e = new Error("Token GitHub đã hết hạn hoặc bị xoá."); e.status = 401; throw e; }
+  if (r.status === 204) return null;
+  const body = await r.text(); let d = null; try { d = body ? JSON.parse(body) : null; } catch { d = body; }
+  if (!r.ok) { const e = new Error(d && d.message || "GitHub báo lỗi " + r.status); e.status = r.status; throw e; }
+  return d;
+}
+const raw = (branch, path) => fetch(`https://raw.githubusercontent.com/${cfg.repo}/${branch}/${path}?t=${Date.now()}`, { cache: "no-store" });
+async function pollCloud() {
+  try {
+    const r = await raw("server-status", "status.json"); // không tính vào giới hạn 60 lần/giờ của API
+    if (r.ok) cloud.status = await r.json(); else if (r.status === 404) cloud.status = null; else throw new Error("GitHub báo lỗi " + r.status);
+    if (cloud.status && cloud.status.mc_address) LS.set("mc_addr", cloud.status.mc_address);
+    cloud.run = cloud.job = null;
+    if (hasToken()) {
+      try {
+        const runs = await gh(`/actions/workflows/${WORKFLOW}/runs?per_page=1`); tokenBad = "";
+        cloud.run = runs.workflow_runs && runs.workflow_runs[0] || null;
+        if (cloud.run && cloud.run.status !== "completed") cloud.job = ((await gh(`/actions/runs/${cloud.run.id}/jobs`)).jobs || [])[0] || null;
+      } catch (e) {
+        if (e.status === 401) {} // đã đánh dấu hết hạn, dùng tiếp trạng thái công khai
+        else if ((e.status === 403 || e.status === 404) && !/rate limit/i.test(e.message)) tokenBad = "scope";
+        else throw e;
+      }
+    }
+    const s = cloud.status, now = Date.now() / 1000, run = cloud.run, active = run && run.status !== "completed";
+    let online = !!(s && s.state === "online" && s.panel_url);
+    if (online) online = run ? active && s.run_id === run.id : !s.deadline || now < s.deadline + 300;
+    if (online) { if (panelBase !== s.panel_url) { panelBase = s.panel_url; resetLog(); } cloud.state = "online"; }
+    else { panelBase = ""; cloud.state = active ? (run.status === "in_progress" ? "booting" : "queued") : "offline"; }
+    cloudFails = 0; cloud.error = "";
+  } catch (e) { cloudFails++; cloud.error = friendly(e); if (cloud.state === "unknown" && cloudFails > 1) cloud.state = "error"; }
+}
+
+/* ===== Web Panel ===== */
+async function api(path, body) {
+  if (!panelBase) throw new Error("Server đang tắt.");
+  const headers = { "Content-Type": "application/json" };
+  if (hasToken()) headers["X-GitHub-Token"] = cfg.token;
+  const r = await fetch(panelBase + path, { method: body === undefined ? "GET" : "POST", headers, cache: "no-store", body: body === undefined ? undefined : JSON.stringify(body) });
+  const d = await r.json().catch(() => null);
+  if (!d) throw new Error("Máy chủ chưa trả lời, thử lại sau vài giây.");
+  return d;
+}
+async function pollPanel() {
+  if (!panelBase) { panel = null; panelOk = false; panelFails = 0; return; }
+  try { const d = await api("/api/status"); if (!("server_state" in d)) throw 0; panel = d; panelOk = true; panelFails = 0; }
+  catch { if (++panelFails > 2) panelOk = false; } // chịu được vài lần rớt mạng, không nháy lỗi ngay
+}
+
+/* ===== Một nơi duy nhất quyết định trạng thái ===== */
+const justSent = () => Date.now() - dispatchedAt < 90000;
+function now() {
+  const p = panelOk ? panel : null;
+  if (p) {
+    if (p.stopping) return ["stopping", p.restarting ? "Đang khởi động lại" : "Đang tắt", p.world_saved ? "World đã lưu xong. Đang đóng Minecraft." : "Minecraft đang ghi world ra đĩa. Bản đồ càng lớn thì càng lâu, đừng đóng phiên lúc này."];
+    if (p.server_state === "running") return ["on", "Đang chạy", p.player_count ? `${p.player_count} người đang chơi. World tự lưu mỗi ${p.autosave_interval_min} phút.` : "Server sẵn sàng, chưa có ai vào. Chép địa chỉ bên dưới để vào game."];
+    if (p.server_state === "starting") return ["boot", "Đang khởi động", "Minecraft đang nạp mod và mở world, thường mất 1 đến 3 phút."];
+    if (p.backup_in_progress || p.gdrive_in_progress) return ["saving", "Đang lưu world", "Đang đẩy world lên " + (p.gdrive_in_progress ? "Google Drive." : "GitHub.")];
+    if (p.cloud_mode) return ["idle", "Đã tắt, world đã lưu", p.idle_exit_sec > 0 ? `Máy còn mở ${dur(p.idle_exit_sec)} nữa. Bật lại lúc này sẽ nhanh vì không phải dựng máy mới.` : "Máy đang đóng. Đợi khoảng một phút rồi bật lại."];
+    return ["off", "Đang tắt", "Bấm nút bên dưới để bật server."];
+  }
+  if (!cloudMode()) return cfg.mode === "local" && !servedByPanel && !cfg.localUrl ? ["off", "Chưa có địa chỉ", "Nhập địa chỉ Web Panel của máy riêng trong Cài đặt."] : ["error", "Không thấy Web Panel", "Kiểm tra máy chạy server còn mở app.py không."];
+  if (cloud.state === "online") return ["boot", "Đang kết nối", "Máy chủ đã mở, đang nối tới bảng điều khiển."];
+  if (cloud.state === "booting") return ["boot", "Đang dựng máy", "GitHub đang chuẩn bị máy, world và mod. Trang tự cập nhật, bạn cứ để mở."];
+  if (cloud.state === "queued" || justSent()) return ["queued", "Đang xin máy", "GitHub đang cấp máy cho server, thường dưới một phút."];
+  if (cloud.state === "error") return ["error", "Chưa đọc được trạng thái", cloud.error];
+  if (cloud.state === "offline") return ["off", "Đang tắt", hasToken() ? "Bấm nút bên dưới. Khoảng 3 đến 5 phút sau là vào được game." : "Bạn đang ở chế độ xem. Cần token hoặc link chia sẻ của chủ server để bật."];
+  return ["check", "Đang kiểm tra", "Đang hỏi GitHub xem server có chạy không."];
+}
+const BOOT = ["Xin máy", "Tải world", "Nạp mod", "Mở cổng", "Minecraft"], STOP = ["Lưu world", "Đóng game", "Đẩy GitHub", "Xong"];
+function bootStep(key) {
+  if (panelOk && panel && panel.server_state === "starting") return 4;
+  if (key === "queued") return 0;
+  const cur = cloud.job && (cloud.job.steps || []).find((s) => s.status === "in_progress"), n = cur ? parseInt(cur.name) : NaN;
+  return cloud.state === "online" ? 4 : n === 1 ? 1 : n >= 2 && n <= 4 ? 2 : n >= 5 ? 3 : 0;
+}
+
+/* ===== Vẽ giao diện ===== */
+function render() {
+  let [key, label, say] = now();
+  if (key !== lastKey) onChange(lastKey, key);
+  document.body.dataset.s = key === "idle" ? "off" : key;
+  document.querySelectorAll("[data-label]").forEach((e) => setText(e, label));
+  if ($("say").textContent !== say) { const same = $("say").dataset.k === key; $("say").textContent = say; $("say").dataset.k = key; if (!same) replay($("say"), "swap"); }
+
+  // tiến trình
+  const steps = key === "boot" || key === "queued" ? BOOT : key === "stopping" || key === "saving" ? STOP : null;
+  let at = -1;
+  if (steps) {
+    at = steps === BOOT ? bootStep(key) : key === "saving" ? 2 : panel.world_saved ? 1 : 0;
+    setHTML($("track"), steps.map((t, i) => `<li class="${i < at ? "done" : i === at ? "now" : ""}">${t}</li>`).join(""));
+  }
+  show($("track"), !!steps && !(key === "saving" && panel.server_state === "running"));
+  scene.set(key === "idle" ? "off" : key, steps === BOOT ? (at + .5) / BOOT.length : 1);
+
+  // nút
+  const run = key === "on" || (key === "boot" && panelOk), pw = $("btnPower");
+  const [cls, icon, text, dis] = busy === "power" ? ["wait", "", "Đang gửi lệnh", true]
+    : key === "on" ? ["stop", "stop", "Tắt server", false]
+    : key === "boot" && panelOk ? ["stop", "stop", "Dừng khởi động", false]
+    : key === "off" || key === "idle" ? ["", "play", key === "idle" ? "Bật lại ngay" : "Bật server", key === "idle" && panel.idle_exit_sec === 0]
+    : key === "error" ? ["", "redo", "Thử lại", false]
+    : ["wait", "", label, true];
+  pw.className = "power " + cls; pw.disabled = dis;
+  setHTML(pw, (icon ? `<svg class="ic"><use href="#i-${icon}"/></svg>` : "") + `<span>${esc(text)}</span>`);
+  show($("btnRestart"), key === "on"); $("btnRestart").disabled = !!busy;
+  show($("duration"), key === "off" && cloudMode());
+  const runOn = cloudMode() && cloud.run && cloud.run.status !== "completed";
+  show($("runRow"), !!runOn && hasToken()); if (runOn) $("runLink").href = cloud.run.html_url;
+
+  // vào game
+  const p = panelOk ? panel : null, live = p && (key === "on" || key === "boot" || key === "stopping");
+  const addr = p && (p.cloud_mc_address || p.playit_address || (!p.cloud_mode && (p.radmin_mc_address || p.lan_mc_address))) || cloud.status && cloud.status.mc_address || LS.get("mc_addr");
+  setText($("mcAddr"), addr || (cloud.state === "unknown" ? "Đang lấy địa chỉ" : "Chưa có địa chỉ"));
+  setText($("addrNote"), !addr ? "Nhập địa chỉ Playit trong Cài đặt." : key === "on" ? "Mở Minecraft, vào Multiplayer, chọn Add Server rồi dán." : "Địa chỉ này cố định. Vào được khi server đang chạy.");
+  $("btnCopy").disabled = !addr; $("btnCopy").dataset.a = addr || "";
+  setText($("fPlayers"), live ? `${p.player_count}/${p.max_players}` : "0");
+  setText($("fUp"), live && p.uptime_sec ? dur(p.uptime_sec) : "chưa bật");
+  setText($("fLeft"), live ? (p.cloud_deadline ? dur(p.cloud_deadline - 480 - p.server_time) : "không giới hạn") : "chưa bật");
+  const n = p ? p.player_count : 0; show($("nPlayers"), n > 0); setText($("nPlayers"), String(n));
+
+  // máy
+  const h = p && p.host || {};
+  gauge("Cpu", p && h.cpu_percent, p ? `${h.cpu_count || "?"} nhân` : "đang tắt");
+  gauge("Ram", p && h.mem_total_mb && 100 * h.mem_used_mb / h.mem_total_mb, p && h.mem_total_mb ? `${(h.mem_used_mb / 1024).toFixed(1)}/${Math.round(h.mem_total_mb / 1024)} GB` : "đang tắt");
+  gauge("Disk", p && h.disk_total_gb && 100 * h.disk_used_gb / h.disk_total_gb, p && h.disk_total_gb ? `${Math.round(h.disk_used_gb)}/${Math.round(h.disk_total_gb)} GB` : "đang tắt");
+  setText($("iWorld"), p ? (p.world_size_mb > 1024 ? (p.world_size_mb / 1024).toFixed(2) + " GB" : Math.round(p.world_size_mb) + " MB") : "hiện khi server chạy");
+  setText($("iSync"), p ? (p.last_sync_time !== "-" ? p.last_sync_time : "chưa lưu trong phiên") : "hiện khi server chạy");
+
+  renderLog(p); renderPlayers(p); renderBackup(p); renderBanners(p, key); renderAccess(p);
+}
+function replay(el, c) { el.classList.remove(c); void el.offsetWidth; el.classList.add(c); }
+function gauge(k, v, sub) {
+  v = v == null || isNaN(v) ? 0 : Math.max(0, Math.min(100, v));
+  $("g" + k).style.strokeDashoffset = 100 - v; setText($("d" + k), sub); countTo($("t" + k), Math.round(v));
+}
+function countTo(el, to) {
+  if (el._to === to) return; const from = el._v || 0; el._to = to; cancelAnimationFrame(el._r);
+  if (calm.matches || document.hidden) { el._v = to; el.textContent = to + "%"; return; }
+  const t0 = performance.now();
+  (function f(t) { const k = Math.min(1, Math.max(0, (t - t0) / 700)), v = el._v = from + (to - from) * (1 - (1 - k) ** 3); el.textContent = Math.round(v) + "%"; if (k < 1) el._r = requestAnimationFrame(f); })(t0);
+}
+function onChange(a, b) {
+  lastKey = b; stateSince = Date.now(); replay($("label"), "swap");
+  if (a === "check") return;
+  if (b === "on") { toast("Server đã sẵn sàng. Vào game thôi!", "ok"); scene.burst(); }
+  if (b === "idle") toast("Server đã tắt, world đã lưu.", "ok");
+  if (b === "off" && a !== "idle") toast("Server đang tắt.");
+}
+function renderBanners(p, key) {
+  const out = [];
+  if (tokenBad === "expired") out.push(["red", "Token trong máy này đã hết hạn. Bạn vẫn xem được, nhưng muốn bật hay tắt thì cần token mới hoặc link chia sẻ mới từ chủ server.", "Nhập token", "settings"]);
+  else if (tokenBad === "scope") out.push(["red", "Token thiếu quyền Actions: Read and write cho repo này nên chưa bật được server.", "Xem cách cấp quyền", "settings"]);
+  if (/FBAN|FBAV|Messenger|Instagram|Zalo/i.test(navigator.userAgent) && !LS.get("inapp_ok")) out.push(["", "Bạn đang mở trong Messenger hoặc Zalo. Trình duyệt này hay quên token, nên mở bằng Chrome hoặc Safari.", "Đã hiểu", "@inapp"]);
+  if (p && p.crash_restarts > 0 && key !== "off") out.push(["", `Server bị crash và đã tự bật lại ${p.crash_restarts} lần trong 30 phút qua. Báo cáo lỗi có trong Console.`, "Xem lỗi", "@err"]);
+  if (cloudFails > 2 && cloudMode() && !panelOk) out.push(["", cloud.error || "Đang mất liên lạc với GitHub.", "Thử ngay", "@retry"]);
+  setHTML($("banners"), out.map(([c, t, b, a]) => `<div class="banner ${c}"><p>${esc(t)}</p><button class="btn sm" data-b="${a}">${b}</button></div>`).join(""));
+}
+$("banners").onclick = (e) => {
+  const a = e.target.dataset.b; if (!a) return;
+  if (a === "@inapp") { LS.set("inapp_ok", "1"); render(); } else if (a === "@retry") { cloudAt = 0; tick(); } else if (a === "@err") { go("console"); setFilter("err"); } else go(a);
+};
+function renderAccess(p) {
+  const w = $("who"), ok = p ? p.can_control : hasToken() && !tokenBad;
+  w.className = "who " + (ok ? "ok" : tokenBad ? "bad" : "");
+  setText($("whoT"), ok ? "Được điều khiển" : tokenBad ? "Token có vấn đề" : "Chỉ xem");
+  setText($("whoD"), ok ? (p && p.username && p.username !== "local" ? p.username : "Token đang dùng tốt") : tokenBad ? "Bấm để sửa" : "Bấm để nhập token");
+  setText($("tokState"), !cfg.token ? "Chưa nhập token." : tokenBad === "expired" ? "Token đã hết hạn, hãy tạo token mới." : tokenBad === "scope" ? "Token thiếu quyền Actions: Read and write." : "Token đang dùng tốt.");
+}
+
+/* ===== Console: chỉ thêm dòng mới, không vẽ lại toàn bộ ===== */
+let logSeq = 0, clearSeq = 0, filter = "all", stick = true; const lines = [];
+function resetLog() { logSeq = clearSeq = 0; lines.length = 0; $("log").textContent = ""; }
+function kind(l) {
+  if (/^> /.test(l)) return "c"; if (/Done \(.*\)!/.test(l)) return "d";
+  if (/\/(ERROR|FATAL)\]|Exception\b|Caused by:|crash/i.test(l)) return "e"; if (/\/WARN\]/.test(l)) return "w";
+  if (/joined the game|left the game|\]: (\[Not Secure\] )?<[^>]+>|made the advancement|\]: \[.*\] </.test(l)) return "j";
+  return /^\[(Panel|Cloud|GitHub|Google|Auto)/.test(l) ? "p" : "";
+}
+const pass = (k) => filter === "all" || (filter === "chat" ? k === "j" || k === "c" : k === "e");
+function lineEl(o, fresh) { const d = document.createElement("div"); d.className = (o.k ? "l-" + o.k : "") + (fresh ? " fresh" : ""); d.textContent = o.t; return d; }
+function redrawLog() {
+  const f = document.createDocumentFragment(); lines.filter((o) => o.s > clearSeq && pass(o.k)).forEach((o) => f.append(lineEl(o)));
+  $("log").replaceChildren(f); if (!$("log").children.length) emptyLog(); toEnd();
+}
+function emptyLog() {
+  const d = document.createElement("div"); d.className = "empty"; d.dataset.e = 1;
+  d.textContent = filter !== "all" ? "Chưa có dòng nào thuộc nhóm này." : panelOk ? "Màn hình trống, dòng mới sẽ hiện ở đây." : "Server đang tắt. Bật server để xem log trực tiếp."; $("log").replaceChildren(d);
+}
+function toEnd() { const b = $("log"); b.scrollTop = b.scrollHeight; stick = true; show($("btnDown"), false); }
+function renderLog(p) {
+  const src = p ? p.logs || [] : [];
+  if (!p) { if (!lines.length) emptyLog(); }
+  else {
+    const seq = p.log_seq || src.length;
+    if (seq < logSeq) resetLog();
+    const add = Math.min(seq - logSeq, src.length);
+    if (add > 0) {
+      const first = !logSeq, f = document.createDocumentFragment();
+      src.slice(src.length - add).forEach((t, i) => { const o = { t, k: kind(t), s: seq - add + i + 1 }; lines.push(o); if (o.s > clearSeq && pass(o.k)) f.append(lineEl(o, !first)); });
+      if (lines.length > 1500) lines.splice(0, lines.length - 1500);
+      const b = $("log"); if (f.childNodes.length) { b.querySelector("[data-e]")?.remove(); b.append(f); while (b.children.length > 1500) b.firstChild.remove(); if (stick) toEnd(); else show($("btnDown"), true); }
+      logSeq = seq;
+    }
+    if (!$("log").children.length) emptyLog();
+  }
+  const last = lines.filter((o) => o.k && o.k !== "w").slice(-6);
+  setHTML($("mini"), last.length ? last.map((o) => `<div class="l-${o.k}">${esc(o.t.replace(/^\[[^\]]*?(\d\d:\d\d:\d\d)[^\]]*\] \[[^\]]*\] \[[^\]]*\]: /, "$1  "))}</div>`).join("") : `<div class="empty">${p ? "Chưa có gì đáng chú ý." : "Server đang tắt nên chưa có gì mới."}</div>`);
+  const can = p && p.can_control && p.running;
+  $("cmdInput").disabled = !can; $("cmdForm").querySelector("button").disabled = !can; document.querySelectorAll("#quick button").forEach((b) => (b.disabled = !can));
+  setText($("conNote"), !p ? "Bật server để gõ lệnh." : p.can_control ? "Mũi tên lên, xuống để gọi lại lệnh cũ." : "Bạn đang xem. Cần token của chủ server để gõ lệnh.");
+}
+$("log").onscroll = () => { const b = $("log"); stick = b.scrollHeight - b.scrollTop - b.clientHeight < 40; if (stick) show($("btnDown"), false); };
+$("btnDown").onclick = toEnd;
+$("btnClear").onclick = () => { clearSeq = logSeq; redrawLog(); };
+function setFilter(f) { filter = f; document.querySelectorAll("#filter button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.f === f)); redrawLog(); }
+$("filter").onclick = (e) => { if (e.target.dataset.f) setFilter(e.target.dataset.f); };
+const QUICK = [["Ai đang chơi", "list"], ["Lưu world", "save-all"], ["Trời sáng", "time set day"], ["Tạnh mưa", "weather clear"], ["Đo TPS", "neoforge tps"], ["Nhắn mọi người", "say "], ["Giữ đồ khi chết", "gamerule keepInventory true"]];
+$("quick").innerHTML = QUICK.map(([t], i) => `<button type="button" data-i="${i}">${t}</button>`).join("");
+$("quick").onclick = (e) => { const q = QUICK[e.target.dataset.i]; if (!q) return; if (q[1].endsWith(" ")) { $("cmdInput").value = q[1]; $("cmdInput").focus(); } else command(q[1]); };
+let hist = []; try { hist = JSON.parse(LS.get("cmd_hist", "[]")) || []; } catch {} let hi = hist.length;
+async function command(c) {
+  try {
+    const d = await api("/api/command", { command: c }); if (!d.ok) toast(d.message || "Không gửi được lệnh.", "bad");
+    if (hist[hist.length - 1] !== c) { hist.push(c); hist = hist.slice(-50); LS.set("cmd_hist", JSON.stringify(hist)); } hi = hist.length; setTimeout(tick, 400); return d.ok;
+  } catch (e) { toast(friendly(e), "bad"); return false; }
+}
+$("cmdForm").onsubmit = async (e) => { e.preventDefault(); const c = $("cmdInput").value.trim().replace(/^\//, ""); if (!c) return; if (/^(stop|end)$/i.test(c)) { stop(); $("cmdInput").value = ""; return; } if (await command(c)) $("cmdInput").value = ""; };
+$("cmdInput").onkeydown = (e) => { if (e.key === "ArrowUp" && hi > 0) { e.target.value = hist[--hi]; e.preventDefault(); } if (e.key === "ArrowDown") { hi = Math.min(hist.length, hi + 1); e.target.value = hist[hi] || ""; e.preventDefault(); } };
+
+/* ===== Người chơi ===== */
+function face(cv, name) { // khuôn mặt 8x8 sinh từ tên
+  let h = 2166136261; for (const c of name) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0;
+  const r = () => (h = Math.imul(h ^ (h >>> 13), 1540483477) >>> 0) / 4294967296, hue = Math.floor(r() * 360), g = cv.getContext("2d");
+  const skin = `hsl(${20 + r() * 18} 45% ${45 + r() * 27}%)`, hair = `hsl(${hue} 45% 30%)`;
+  g.fillStyle = skin; g.fillRect(0, 0, 8, 8); g.fillStyle = hair; g.fillRect(0, 0, 8, 2); for (let x = 0; x < 8; x++) if (r() > .5) g.fillRect(x, 2, 1, 1); g.fillRect(0, 2, 1, 2); g.fillRect(7, 2, 1, 2);
+  g.fillStyle = "#fff"; g.fillRect(1, 4, 1, 1); g.fillRect(6, 4, 1, 1); g.fillStyle = `hsl(${(hue + 180) % 360} 60% 38%)`; g.fillRect(2, 4, 1, 1); g.fillRect(5, 4, 1, 1); g.fillStyle = "rgba(60,20,20,.55)"; g.fillRect(3, 6, 2, 1);
+}
+function renderPlayers(p) {
+  const on = p && p.online_players || [], acc = p && p.access || { ops: [], banned: [] }, can = p && p.can_control && p.running;
+  if (setHTML($("plOn"), on.length ? on.map((n, i) => { const op = acc.ops.includes(n); return `<li style="--i:${i}"><canvas width="8" height="8" data-n="${esc(n)}"></canvas><span class="t"><b>${esc(n)}${op ? '<span class="tag">OP</span>' : ""}</b></span>${can ? `<span class="row"><button class="btn sm" data-a="${op ? "deop" : "op"}" data-n="${esc(n)}">${op ? "Bỏ OP" : "Cho OP"}</button><button class="btn sm" data-a="kick" data-n="${esc(n)}">Mời ra</button><button class="btn sm bad" data-a="ban" data-n="${esc(n)}">Cấm</button></span>` : ""}</li>`; }).join("")
+    : `<li class="empty">${p && p.running ? "Chưa có ai trong server. Gửi địa chỉ cho bạn bè để họ vào." : "Server đang tắt."}</li>`)) $("plOn").querySelectorAll("canvas").forEach((c) => face(c, c.dataset.n));
+  const chips = (a, cmd, none) => a.length ? a.map((n) => `<li>${esc(n)}${can ? `<button data-a="${cmd}" data-n="${esc(n)}" aria-label="Bỏ ${esc(n)}">×</button>` : "<span style='width:10px'></span>"}</li>`).join("") : `<li style="border:0;padding:0" class="note">${none}</li>`;
+  setHTML($("plOps"), p ? chips(acc.ops, "deop", "Chưa ai có quyền OP.") : '<li style="border:0;padding:0" class="note">Hiện khi server chạy.</li>');
+  setHTML($("plBan"), p ? chips(acc.banned, "pardon", "Không ai bị cấm.") : '<li style="border:0;padding:0" class="note">Hiện khi server chạy.</li>');
+  $("plForm").querySelectorAll("button,input").forEach((b) => (b.disabled = !can));
+}
+const DONE = { op: "Đã cho OP: ", deop: "Đã bỏ OP: ", kick: "Đã mời ra: ", ban: "Đã cấm: ", pardon: "Đã bỏ cấm: ", "whitelist add": "Đã thêm vào whitelist: " };
+async function playerAct(a, n) {
+  if (!/^[A-Za-z0-9_.]{1,32}$/.test(n)) { toast("Tên chỉ gồm chữ không dấu, số và dấu gạch dưới.", "bad"); return; }
+  if (a === "ban" && !await ask(`Cấm ${n}?`, "Người này sẽ bị đưa ra khỏi server và không vào lại được cho tới khi bạn bỏ cấm.", "Cấm", true)) return;
+  if (await command(`${a} ${n}`)) toast(DONE[a] + n, "ok");
+}
+$("v-players").addEventListener("click", (e) => { const b = e.target.closest("button[data-a][data-n]"); if (b) playerAct(b.dataset.a, b.dataset.n); });
+$("plForm").onsubmit = (e) => { e.preventDefault(); const a = e.submitter && e.submitter.dataset.a, n = $("plName").value.trim(); if (!a) return; if (!n) { $("plName").focus(); return; } playerAct(a, n); $("plName").value = ""; };
+
+/* ===== Mod ===== */
+let mods = null, modJob = null;
+async function loadMods() {
+  try { const r = await raw("main", "docs/mods.json"); if (!r.ok) throw 0; mods = await r.json(); setText($("iMods"), `${mods.server} server, ${mods.client} máy chơi`); setText($("packNote"), `Gồm ${mods.client} mod cho Minecraft Java 1.21.1, NeoForge ${mods.neoforge}. Thay hẳn thư mục mods cũ bằng thư mục trong gói.`); }
+  catch { setText($("iMods"), "chưa đọc được"); }
+  renderMods();
+}
+function renderMods() {
+  if (!mods) { setHTML($("modList"), '<li class="empty">Chưa đọc được danh sách mod. Tải lại trang để thử lại.</li>'); return; }
+  const q = $("modQ").value.trim().toLowerCase(), a = mods.mods.filter((m) => !q || (m.name + m.file).toLowerCase().includes(q));
+  setText($("modCount"), q ? `${a.length} kết quả` : `${mods.mods.length} mod`); $("modList").classList.toggle("still", !!q);
+  setHTML($("modList"), a.map((m, i) => `<li style="--i:${i}"><span class="t"><b>${esc(m.name)}${m.side === "server" ? '<span class="tag srv">chỉ server</span>' : m.side === "client" ? '<span class="tag cli">chỉ máy chơi</span>' : ""}</b><small>${esc(m.version || m.file)}</small></span>${hasToken() ? `<button class="btn sm bad" data-f="${esc(m.file)}" data-n="${esc(m.name)}">Gỡ</button>` : ""}</li>`).join("") || '<li class="empty">Không có mod nào khớp.</li>');
+}
+$("modQ").oninput = renderMods; $("modForm").onsubmit = (e) => { e.preventDefault(); const v = $("modUrl").value.trim(); if (!v) { $("modUrl").focus(); return; } if (/curseforge\.com/.test(v)) { toast("CurseForge chặn tải tự động. Tải file .jar về rồi dùng ô upload bên dưới.", "bad"); return; } modRun("them", v, `thêm ${v.replace(/.*\//, "")}`); };
+$("modList").onclick = async (e) => { const b = e.target.closest("button[data-f]"); if (b && await ask(`Gỡ ${b.dataset.n}?`, "Khối, vật phẩm và quái của mod này trong world sẽ mất vĩnh viễn.", "Gỡ mod", true)) modRun("go", b.dataset.f, `gỡ ${b.dataset.n}`); };
+async function modRun(act, mod, text) {
+  if (!hasToken()) { toast("Cần token để đổi mod.", "bad"); go("settings"); return; }
+  if (!["off", "error"].includes(lastKey)) { toast("Hãy tắt server và đợi phiên đóng hẳn rồi mới đổi mod.", "bad"); return; }
+  if (modJob && !modJob.end) { toast("Đang có một lần đổi mod chạy, đợi xong đã."); return; }
+  try { const t = Date.now(); await gh(`/actions/workflows/${MODFLOW}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main", inputs: { hanh_dong: act, mod } }) }); modJob = { t, text }; $("modUrl").value = ""; toast(`Đã gửi yêu cầu ${text}.`, "ok"); drawJob(); setTimeout(pollMod, 6000); }
+  catch (e) { toast(friendly(e), "bad"); }
+}
+async function pollMod() {
+  if (!modJob || modJob.end) return;
+  try {
+    const r = ((await gh(`/actions/workflows/${MODFLOW}/runs?per_page=3&event=workflow_dispatch`)).workflow_runs || []).find((x) => new Date(x.created_at) > modJob.t - 15000);
+    if (r) { modJob.url = r.html_url; if (r.status === "completed") { modJob.end = r.conclusion === "success" ? "ok" : "bad"; toast(modJob.end === "ok" ? `Xong: ${modJob.text}. Gói cho người chơi đang được làm lại.` : `Không ${modJob.text} được. Chưa có gì bị thay đổi.`, modJob.end); if (modJob.end === "ok") loadMods(); } }
+  } catch {}
+  drawJob(); if (!modJob.end) setTimeout(pollMod, 10000);
+}
+function drawJob() { const j = modJob; setHTML($("modJob"), j ? `<div class="job"><span>${j.end === "ok" ? "Đã " + esc(j.text) + "." : j.end ? "Chưa " + esc(j.text) + " được, server giữ nguyên." : "Đang " + esc(j.text) + " và chạy thử, khoảng 5 đến 8 phút."}</span>${j.url ? `<a href="${esc(j.url)}" target="_blank" rel="noopener">Xem chi tiết</a>` : ""}</div>` : ""); $("modForm").querySelector("button").classList.toggle("busy", !!j && !j.end); }
+
+/* ===== Sao lưu ===== */
+function renderBackup(p) {
+  const h = p && p.backup_history || [], can = p && p.can_control && !busy;
+  setHTML($("hist"), h.length ? h.map((x, i) => `<li class="${x.ok ? "" : "no"}" style="--i:${i}"><i class="m"></i><span class="t"><b>${esc(x.reason)}</b><small>${esc(x.time)}. ${esc(x.message)}</small></span></li>`).join("") : `<li class="empty">${p ? "Chưa lưu lần nào trong phiên này." : "Server đang tắt. World của phiên trước đã nằm trên GitHub."}</li>`);
+  setText($("gitNote"), p ? `${p.last_sync_status}${p.last_sync_time !== "-" ? " (" + p.last_sync_time + ")" : ""}` : "Bật server để lưu thủ công.");
+  setText($("drvNote"), !p ? "Bật server để lưu thủ công." : p.gdrive_enabled ? `${p.gdrive_status}${p.gdrive_last_time !== "-" ? " (" + p.gdrive_last_time + ")" : ""}` : "Chưa kết nối Drive. Thêm rclone.conf trong Cài đặt nếu muốn dùng.");
+  $("btnGit").disabled = !can; $("btnDrive").disabled = !can || !p.gdrive_enabled;
+  $("btnGit").classList.toggle("busy", busy === "git" || !!(p && p.backup_in_progress)); $("btnDrive").classList.toggle("busy", busy === "drive" || !!(p && p.gdrive_in_progress));
+}
+async function backup(path, tag) { busy = tag; render(); try { const d = await api(path, {}); toast(d.message || "Xong.", d.ok ? "ok" : "bad"); } catch (e) { toast(friendly(e), "bad"); } finally { busy = ""; tick(); } }
+$("btnGit").onclick = () => backup("/api/backup", "git"); $("btnDrive").onclick = () => backup("/api/backup-gdrive", "drive");
+
+/* ===== Bật, tắt, khởi động lại ===== */
+function needToken() { toast("Cần token hoặc link chia sẻ của chủ server.", "bad"); go("settings"); }
+async function start() {
+  if (panelOk && panel) { if (!panel.can_control) return needToken(); const d = await api("/api/start", {}); toast(d.message, d.ok ? "ok" : "bad"); return; }
+  if (!cloudMode()) { toast("Không thấy Web Panel. Mở app.py trên máy chạy server trước.", "bad"); return; }
+  if (!hasToken()) return needToken();
+  const act = ((await gh(`/actions/workflows/${WORKFLOW}/runs?per_page=5`)).workflow_runs || []).find((r) => r.status !== "completed");
+  cloudAt = 0;
+  if (act) { toast("Đang có một phiên chạy hoặc đang đóng. Đợi khoảng một phút rồi thử lại."); return; }
+  dispatchedAt = Date.now();
+  try { await gh(`/actions/workflows/${WORKFLOW}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main", inputs: { duration_minutes: $("duration").value } }) }); }
+  catch (e) { dispatchedAt = 0; throw e; }
+  toast("Đã gửi yêu cầu bật. Khoảng 3 đến 5 phút nữa là vào được.", "ok");
+}
+async function stop() {
+  if (!canCtl()) return needToken();
+  const n = panel.player_count;
+  if (!await ask("Tắt server?", (n ? `${n} người đang chơi sẽ bị ngắt. ` : "") + "World được lưu lên GitHub trước khi tắt.", "Tắt server", true)) return;
+  const d = await api("/api/stop", {}); toast(d.ok ? "Đang lưu world rồi tắt." : d.message, d.ok ? "" : "bad");
+}
+$("btnPower").onclick = async () => {
+  if (busy) return; const k = lastKey;
+  if (k === "error") { cloudAt = 0; cloudFails = 0; tick(); return; }
+  try { if (k === "on" || k === "boot") await stop(); else { busy = "power"; render(); await start(); } } catch (e) { toast(friendly(e), "bad"); } finally { busy = ""; tick(); }
+};
+$("btnRestart").onclick = async () => {
+  if (!canCtl()) return needToken();
+  if (!await ask("Khởi động lại server?", "World được lưu trước, rồi server bật lại ngay trên máy này sau khoảng 1 đến 2 phút.", "Khởi động lại")) return;
+  try { const d = await api("/api/restart", {}); toast(d.message, d.ok ? "ok" : "bad"); } catch (e) { toast(friendly(e), "bad"); } tick();
+};
+$("btnCancel").onclick = async () => {
+  if (!await ask("Huỷ phiên này?", "Chỉ dùng khi server bị treo. Tiến trình chưa lưu trong khoảng 10 phút gần nhất có thể mất.", "Huỷ phiên", true)) return;
+  try { await gh(`/actions/runs/${cloud.run.id}/cancel`, { method: "POST" }); toast("Đã gửi lệnh huỷ."); } catch (e) { toast(friendly(e), "bad"); }
+};
+$("btnCopy").onclick = (e) => copy(e.currentTarget.dataset.a, "Đã chép địa chỉ.");
+
+/* ===== Cài đặt ===== */
+let mode = cfg.mode;
+function drawMode() { document.querySelectorAll("#modeSeg button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.m === mode)); show($("cloudBox"), mode === "cloud"); show($("localBox"), mode === "local"); }
+$("modeSeg").onclick = (e) => { if (e.target.dataset.m) { mode = e.target.dataset.m; drawMode(); } };
+$("ghToken").value = cfg.token; $("ghRepo").value = cfg.repo; $("localUrl").value = cfg.localUrl; drawMode();
+$("tokForm").onsubmit = async (e) => {
+  e.preventDefault(); const t = $("ghToken").value.trim();
+  if (mode === "cloud" && t && !/^(github_pat_|ghp_|gho_)[A-Za-z0-9_]+$/.test(t)) { toast("Token phải bắt đầu bằng github_pat_ hoặc ghp_.", "bad"); return; }
+  cfg.mode = mode; cfg.token = t; cfg.repo = $("ghRepo").value.trim() || defaultRepo(); cfg.localUrl = $("localUrl").value.trim().replace(/\/+$/, "");
+  LS.set("mode", mode); LS.set("gh_token", t); LS.set("gh_repo", cfg.repo); LS.set("local_url", cfg.localUrl);
+  tokenBad = ""; cloudAt = 0; cloudFails = 0; srvCfg = null; if (!servedByPanel) panelBase = "";
+  await tick(); renderMods(); loadSrv();
+  toast(tokenBad === "expired" ? "GitHub không nhận token này." : tokenBad ? "Token thiếu quyền Actions: Read and write." : "Đã lưu.", tokenBad ? "bad" : "ok");
+};
+const PROPS = [["motd", "Tên hiện trong danh sách server", "text"], ["max-players", "Số người tối đa", "num", 1, 100], ["difficulty", "Độ khó", { peaceful: "Yên bình", easy: "Dễ", normal: "Thường", hard: "Khó" }], ["gamemode", "Chế độ chơi", { survival: "Sinh tồn", creative: "Sáng tạo", adventure: "Phiêu lưu" }], ["view-distance", "Tầm nhìn (chunk)", "num", 4, 16], ["simulation-distance", "Tầm hoạt động (chunk)", "num", 4, 12], ["pvp", "Đánh nhau giữa người chơi", "ck"], ["white-list", "Chỉ người trong whitelist", "ck"]];
+$("props").innerHTML = PROPS.map(([k, t, y, a, b]) => y === "ck" ? `<label class="f ck">${t}<input type="checkbox" class="sw" data-p="${k}"></label>` : `<label class="f">${t}${typeof y === "object" ? `<select data-p="${k}">${Object.entries(y).map(([v, n]) => `<option value="${v}">${n}</option>`).join("")}</select>` : `<input data-p="${k}" ${y === "num" ? `type="number" min="${a}" max="${b}"` : 'maxlength="80"'}>`}</label>`).join("");
+let propBase = null, propDirty = false; $("propForm").oninput = () => (propDirty = true);
+const pv = (el) => el.type === "checkbox" ? String(el.checked) : el.value.trim();
+function renderProps() {
+  const p = panelOk && panel, q = p && p.properties, can = p && p.can_control;
+  setText($("propNote"), !p ? "Bật server để xem và sửa." : can ? "Có hiệu lực sau khi khởi động lại server." : "Bạn đang xem. Cần token để sửa.");
+  $("propForm").querySelectorAll("input,select,button").forEach((e) => (e.disabled = !can));
+  if (q && !propDirty) { propBase = q; document.querySelectorAll("[data-p]").forEach((e) => { const v = q[e.dataset.p]; if (v == null) return; if (e.type === "checkbox") e.checked = v === "true"; else if (document.activeElement !== e) e.value = v; }); }
+}
+$("propForm").onsubmit = async (e) => {
+  e.preventDefault(); const ch = {}; document.querySelectorAll("[data-p]").forEach((x) => { if (pv(x) !== (propBase || {})[x.dataset.p]) ch[x.dataset.p] = pv(x); });
+  if (!Object.keys(ch).length) { toast("Chưa có gì thay đổi."); return; }
+  try { const d = await api("/api/properties", ch); if (d.ok) { propDirty = false; panel.properties = d.properties; } toast(d.message, d.ok ? "ok" : "bad"); } catch (x) { toast(friendly(x), "bad"); }
+};
+const script = (src) => new Promise((ok, no) => { const t = document.createElement("script"); t.src = src; t.onload = ok; t.onerror = () => no(new Error("Không tải được thư viện cần thiết.")); document.head.append(t); });
+async function putSecret(name, value) { // mã hoá ngay trong trình duyệt rồi mới gửi
+  const k = await gh("/actions/secrets/public-key");
+  if (!window.sodium) { await script("https://cdn.jsdelivr.net/npm/libsodium@0.7.13/dist/modules/libsodium.js"); await script("https://cdn.jsdelivr.net/npm/libsodium-wrappers@0.7.13/dist/modules/libsodium-wrappers.js"); }
+  await window.sodium.ready; const so = window.sodium, V = so.base64_variants.ORIGINAL;
+  await gh("/actions/secrets/" + name, { method: "PUT", body: JSON.stringify({ encrypted_value: so.to_base64(so.crypto_box_seal(so.from_string(value), so.from_base64(k.key, V)), V), key_id: k.key_id }) });
+}
+async function putVar(name, value) {
+  try { await gh("/actions/variables/" + name, { method: "PATCH", body: JSON.stringify({ name, value }) }); }
+  catch (e) { if (e.status !== 404) throw e; await gh("/actions/variables", { method: "POST", body: JSON.stringify({ name, value }) }); }
+}
+async function loadSrv() {
+  if (!hasToken() || !cloudMode()) { setText($("srvState"), "Cần token có quyền Secrets và Variables để xem và sửa."); return; }
+  try {
+    const [s, v] = await Promise.all([gh("/actions/secrets?per_page=100"), gh("/actions/variables?per_page=100")]);
+    const n = (s.secrets || []).map((x) => x.name), m = Object.fromEntries((v.variables || []).map((x) => [x.name, x.value]));
+    $("sMcAddr").value = m.MC_ADDRESS || ""; $("sDrivePath").value = m.GDRIVE_BACKUP_PATH || "";
+    setText($("srvState"), `Playit: ${n.includes("PLAYIT_SECRET") ? "đã kết nối" : "chưa có key"}. Google Drive: ${n.includes("RCLONE_CONFIG") ? "đã kết nối" : "chưa kết nối"}.`);
+  } catch (e) { setText($("srvState"), e.status === 403 ? "Token này bật được server nhưng không có quyền sửa kết nối. Kết nối hiện tại vẫn giữ nguyên." : friendly(e)); }
+}
+$("srvForm").onsubmit = async (e) => {
+  e.preventDefault(); const b = $("btnSaveSrv"), pl = $("sPlayit").value.trim(), rc = $("sRclone").value.trim(), mc = $("sMcAddr").value.trim(), dp = $("sDrivePath").value.trim();
+  if (!hasToken()) return needToken();
+  if (pl && !/^[A-Za-z0-9]{20,}$/.test(pl)) { toast("SECRET_KEY chỉ gồm chữ và số. Chỉ dán phần sau SECRET_KEY=.", "bad"); return; }
+  if (rc && !/^\s*\[/.test(rc)) { toast("rclone.conf phải bắt đầu bằng [tên-remote].", "bad"); return; }
+  b.classList.add("busy");
+  try { if (pl) await putSecret("PLAYIT_SECRET", pl); if (rc) await putSecret("RCLONE_CONFIG", rc); if (mc) await putVar("MC_ADDRESS", mc); if (dp) await putVar("GDRIVE_BACKUP_PATH", dp); $("sPlayit").value = $("sRclone").value = ""; toast("Đã lưu. Có hiệu lực từ lần bật server tới.", "ok"); loadSrv(); }
+  catch (x) { toast(friendly(x), "bad"); } finally { b.classList.remove("busy"); }
+};
+$("btnMakeShare").onclick = async () => {
+  const t = $("shareToken").value.trim() || (hasToken() ? cfg.token : "");
+  if (!/^(github_pat_|ghp_)[A-Za-z0-9_]+$/.test(t)) { toast("Cần một token còn hạn để tạo link.", "bad"); return; }
+  const [o, r] = cfg.repo.split("/"), base = location.hostname.endsWith("github.io") ? location.origin + location.pathname : `https://${o}.github.io/${r}/`;
+  $("shareLink").value = `${base}#k=${btoa(t).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "")}&r=${encodeURIComponent(cfg.repo)}`;
+  show($("shareLink"), true); show($("btnCopyShare"), true);
+  try { if (!window.QRCode) await script("https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"); $("shareQr").textContent = ""; show($("shareQr"), true); new window.QRCode($("shareQr"), { text: $("shareLink").value, width: 200, height: 200, correctLevel: window.QRCode.CorrectLevel.L }); } catch { show($("shareQr"), false); }
+};
+$("btnCopyShare").onclick = () => copy($("shareLink").value, "Đã chép link. Chỉ gửi cho người bạn tin.");
+$("modUpload").href = `https://github.com/${cfg.repo}/upload/main/server-mods`;
+
+/* ===== Chuyển mục ===== */
+const VIEWS = [...document.querySelectorAll("#nav button")].map((b) => b.dataset.v); let view = "";
+function go(v, first) {
+  if (!VIEWS.includes(v)) v = "home"; if (v === view) return;
+  const a = VIEWS.indexOf(view), b = VIEWS.indexOf(v), wide = innerWidth > 860;
+  document.querySelectorAll(".view").forEach((s) => { const on = s.id === "v-" + v; s.style.setProperty("--from", first ? "0px" : (b > a ? 26 : -26) + "px"); s.classList.toggle("on", on); });
+  document.querySelectorAll("#nav button").forEach((x) => x.dataset.v === v ? x.setAttribute("aria-current", "page") : x.removeAttribute("aria-current"));
+  $("glide").style.transform = wide ? `translateY(${b * 50}px)` : `translateX(${b * 100}%)`;
+  view = v; LS.set("view", v); if (!first) scrollTo(0, 0); if (v === "console") toEnd(); scene.wake();
+}
+$("nav").onclick = (e) => { const b = e.target.closest("button"); if (b) go(b.dataset.v); };
+document.addEventListener("click", (e) => { const g = e.target.closest("[data-go]"); if (g) go(g.dataset.go); });
+$("who").onclick = () => go("settings");
+addEventListener("resize", () => { const v = view; view = ""; go(v, true); });
+
+/* ===== Cảnh voxel: một cỗ máy mở cổng. Tắt thì tối, đang bật thì xây dần từng khối, chạy thì sáng ===== */
+const scene = (() => {
+  const cv = $("scene"), g = cv.getContext("2d"), V = [];
+  const C = { stone: [58, 66, 122], dark: [34, 39, 84], brass: [214, 150, 84], steel: [120, 136, 206], grass: [46, 128, 118], core: [150, 92, 255], lamp: [255, 186, 96], leaf: [112, 74, 190], wood: [92, 66, 88] };
+  const put = (x, y, z, c, o = {}) => V.push({ x, y, z, c: C[c], glow: c === "core" || c === "lamp" ? c : "", ...o });
+  const N = 11;
+  for (let x = 0; x < N; x++) for (let y = 0; y < N; y++) {
+    const d = Math.hypot(x - 5, y - 5); if (d > 5.7) continue;
+    put(x, y, 0, d > 4.6 ? "grass" : (x + y) % 2 ? "stone" : "dark");
+    if (d > 3.7 && (x * 7 + y * 13) % 5 === 0) put(x, y, -1, "dark");
+  }
+  for (let z = 1; z <= 7; z++) { put(2, 3, z, z % 3 ? "steel" : "brass"); put(8, 3, z, z % 3 ? "steel" : "brass"); }   // khung cổng
+  for (let x = 2; x <= 8; x++) { put(x, 3, 8, x % 3 === 2 ? "brass" : "steel"); if (x > 2 && x < 8) put(x, 3, 1, "brass"); }
+  for (let x = 3; x <= 7; x++) for (let z = 2; z <= 7; z++) put(x, 3, z, "core", { thin: 1 });
+  for (const [x, p] of [[1, 0], [9, 2.1]]) { put(x, 5, 1, "dark"); put(x, 5, 2, "brass", { pis: p }); put(x, 5, 3, "steel", { pis: p }); }       // piston
+  for (const [x, y] of [[3, 7], [7, 7], [9, 7]]) { put(x, y, 1, "wood"); put(x, y, 2, "lamp"); }
+  put(1, 8, 1, "wood"); put(1, 8, 2, "wood"); for (const [x, y, z] of [[1, 8, 3], [0, 8, 3], [1, 7, 3], [2, 8, 3], [1, 9, 3], [1, 8, 4]]) put(x, y, z, "leaf");
+  put(4, 9, 1, "steel"); put(6, 9, 1, "brass");
+  V.sort((a, b) => a.x + a.y - b.x - b.y || a.z - b.z);
+  const top = Math.max(...V.map((v) => v.z)); V.forEach((v, i) => (v.o = (v.z + 1) / (top + 2) * .86 + (i * 37 % 100) / 100 * .14));
+  const parts = []; let W = 0, H = 0, dpr = 1, u = 20, cx = 0, cy = 0, st = "check", lum = .3, want = .3, prog = 1, wprog = 1, raf = 0, last = 0, visible = true;
+  function size() {
+    const r = cv.getBoundingClientRect(); if (!r.width) return false; const d = Math.min(2, devicePixelRatio || 1);
+    if (r.width !== W || r.height !== H || d !== dpr) { W = r.width; H = r.height; dpr = d; cv.width = W * d; cv.height = H * d; }
+    const wide = W > 640; u = Math.min(H / 19.6, (wide ? W * .5 : W) / 14.5); cx = wide ? W - Math.min(W * .27, 330) : W / 2; cy = H * .5 + u * 2.1; return true;
+  }
+  const mix = (c, l, s) => `rgb(${c.map((v, i) => Math.round((v * s) * l + [13, 17, 50][i] * (1 - l))).join(",")})`;
+  function cube(v, t, l, off) {
+    const a = u, b = u / 2, x = cx + (v.x - v.y) * a * .5 * 1.72, y = cy + (v.x + v.y - 10) * b * .5 * 1.98 - (v.z + off) * a * .98, w = a * .86, h = b, z = a;
+    const p = (...q) => { g.beginPath(); q.forEach(([i, j], n) => n ? g.lineTo(x + i, y + j) : g.moveTo(x + i, y + j)); g.closePath(); };
+    const f = [[[0, -h], [w, 0], [0, h], [-w, 0]], [[-w, 0], [0, h], [0, h + z], [-w, z]], [[w, 0], [0, h], [0, h + z], [w, z]]];
+    if (v.o > prog) { if (v.o < prog + .3) { g.globalAlpha = .55 * (1 - (v.o - prog) / .3); g.strokeStyle = "#86adff"; g.lineWidth = 1; f.forEach((q) => { p(...q); g.stroke(); }); g.globalAlpha = 1; } return; }
+    const lit = v.glow ? Math.min(1, l * 1.25) : l, pulse = v.glow === "core" ? .82 + .18 * Math.sin(t * 2.4 + v.x * 1.3 + v.z * .9) : 1;
+    if (v.thin) { g.globalAlpha = .28 + .62 * l; g.fillStyle = mix(v.c, lit, pulse * 1.08); p([-w * .5, -h * .5 + 0], [w * .5, h * .5], [w * .5, h * .5 + z], [-w * .5, -h * .5 + z]); g.fill(); g.globalAlpha = 1; return; }
+    [1.12, .8, .56].forEach((s, i) => { g.fillStyle = mix(v.c, lit, v.glow ? 1.1 - i * .12 : s); p(...f[i]); g.fill(); });
+  }
+  function halo(x, y, r, c, a) { if (a <= 0) return; const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${c},${a})`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2); }
+  function draw(ms) {
+    raf = 0; if (!size()) return; const dt = Math.min(.05, (ms - last) / 1000 || .016), t = ms / 1000; last = ms;
+    const k = calm.matches ? 1 : 1 - Math.exp(-dt * 2.6); lum += (want - lum) * k; prog += (wprog - prog) * (calm.matches ? 1 : 1 - Math.exp(-dt * 1.6));
+    g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+    halo(cx, cy, u * 11, "88,70,220", .1 + .22 * lum);
+    const moving = st === "on" || st === "boot" || st === "queued" || st === "stopping" || st === "saving", wave = st === "boot" || st === "queued";
+    for (const v of V) {
+      let off = 0; if (moving && !calm.matches) { if (v.pis != null) off = Math.max(0, Math.sin(t * 2.6 + v.pis)) * .75; else if (wave && v.o <= prog) off = Math.max(0, Math.sin(t * 2.2 - (v.x + v.y) * .5)) ** 6 * .35; }
+      cube(v, t, lum, off);
+    }
+    g.globalCompositeOperation = "lighter";
+    if (prog > .85) { halo(cx + u * 1.6, cy - u * 5.4, u * 4.6, "140,90,255", .42 * (lum - .25)); for (const v of V) if (v.glow === "lamp") halo(cx + (v.x - v.y) * u * .86, cy + (v.x + v.y - 10) * u * .495 - v.z * u, u * 2.3, "255,176,90", .4 * (lum - .25)); }
+    if (st === "on" && !calm.matches && parts.length < 34 && Math.random() < .35) parts.push({ x: cx + u * (Math.random() * 4 - .4), y: cy - u * (2.5 + Math.random() * 5), vx: (Math.random() - .5) * 12, vy: -8 - Math.random() * 16, l: 1, s: 2 + Math.random() * 3 });
+    for (let i = parts.length - 1; i >= 0; i--) { const p = parts[i]; p.x += p.vx * dt; p.y += p.vy * dt; if (p.g) p.vy += p.g * dt; p.l -= dt * (p.g ? .7 : .45); if (p.l <= 0) { parts.splice(i, 1); continue; } g.globalAlpha = p.l; g.fillStyle = p.c || "#b48bff"; g.fillRect(p.x, p.y, p.s, p.s); }
+    g.globalAlpha = 1; g.globalCompositeOperation = "source-over";
+    if ((moving && !calm.matches) || parts.length || Math.abs(want - lum) > .004 || Math.abs(wprog - prog) > .004) wake();
+  }
+  function wake() { if (!raf && visible && !document.hidden) raf = requestAnimationFrame(draw); }
+  new IntersectionObserver((e) => { visible = e[0].isIntersecting; wake(); }).observe(cv); new ResizeObserver(wake).observe(cv);
+  return {
+    wake,
+    set(s, p) {
+      if (s !== st && (s === "queued" || s === "boot") && (st === "off" || st === "check") ) prog = 0;
+      if (s === st && p === wprog) return; st = s; wprog = p; want = { on: 1, boot: .62, queued: .5, stopping: .5, saving: .45, off: .3, error: .2 }[s] ?? .3; wake();
+    },
+    burst() { if (calm.matches) return; for (let i = 0; i < 60; i++) { const a = Math.random() * 6.3, s = 60 + Math.random() * 190; parts.push({ x: cx + u, y: cy - u * 4, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 90, g: 260, l: 1.1, s: 4 + Math.random() * 4, c: ["#62f0a0", "#86adff", "#b48bff", "#ffbd66"][i % 4] }); } wake(); },
+  };
+})();
+
+
+/* ===== Vòng lặp ===== */
+let ticking = false;
+async function tick() {
+  if (ticking) return; ticking = true;
+  try {
+    if (!servedByPanel && cfg.mode === "local") panelBase = cfg.localUrl;
+    const gap = (hasToken() ? 6000 : 20000) * Math.min(6, 1 + cloudFails); // lỗi thì hỏi thưa dần
+    if (cloudMode() && Date.now() - cloudAt > gap) { cloudAt = Date.now(); await pollCloud(); }
+    await pollPanel(); render(); renderProps();
+  } finally { ticking = false; }
+}
+async function loop() { try { await tick(); } catch (e) { console.error(e); } setTimeout(loop, document.hidden ? 15000 : panelBase ? 2500 : 3500); }
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { cloudAt = 0; tick(); scene.wake(); } });
+go("home", true); renderMods(); loadMods(); loadSrv(); loop();
+if (imported) setTimeout(() => toast("Thiết bị này đã có quyền bật và tắt server.", "ok"), 500);
+})();
+</script>
+</body>
+</html>

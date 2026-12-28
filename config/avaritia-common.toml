@@ -1,0 +1,194 @@
+#Avaritia Common Config
+[general]
+	#Whether to merge matter cluster
+	is_merge_matter_cluster = true
+	#For develop
+	use_advance_tooltips = false
+	#The speed of Endless ItemEntity
+	# Default: 3.0
+	# Range: 1.0 ~ 10.0
+	endless_item_entity_speed = 3.0
+	#The range of Endless ItemEntity
+	# Default: 1000.0
+	# Range: 1.0 ~ 10000.0
+	endless_item_entity_range = 1000.0
+
+[tools]
+	#Range damage value of the right key of Infinity sword
+	# Default: 10000
+	# Range: 100 ~ 100000
+	sword_range_damage = 10000
+	#Infinity sword right click attack range
+	# Default: 32
+	# Range: 8 ~ 64
+	sword_attack_range = 32
+	#Entity type IDs excluded from both sword right-click AoE modes; does not affect direct attacks or the Infinity Totem
+	sword_attack_entity_blacklist = []
+	#In kill mode does kill item_entity?
+	is_sword_attack_item_entity = false
+	#In kill mode does kill projectile?
+	is_sword_attack_projectile = false
+	#Does the right key spawn lightning with range of attack
+	is_sword_attack_lightning = false
+	#Does the right key cause infinity damage
+	is_sword_attack_endless = true
+	#Infinity bow scattering light arrow damage
+	# Default: 10000
+	# Range: 100 ~ 100000
+	sub_arrow_damage = 10000
+	#Damage of BladeSlash for Crystal Sword
+	# Default: 200
+	# Range: > 0
+	blade_slash_damage = 200
+	#Radius of BladeSlash for Crystal Sword
+	# Default: 10
+	# Range: 5 ~ 100
+	blade_slash_radius = 10
+	#Chain number of endless axe cutting trees
+	# Default: 64
+	# Range: 16 ~ 128
+	axe_chain_count = 64
+	#The range of Infinity PickAxe can break
+	# Default: 8
+	# Range: 2 ~ 32
+	pickaxe_break_range = 8
+	#The range of Infinity Shovel can break
+	# Default: 8
+	# Range: 2 ~ 32
+	shovel_break_range = 8
+
+[black_hole]
+	#Blocks, dropped items and mobs swallowed before the black hole evaporates. One block, item or mob counts as one.
+	# Default: 256
+	# Range: 1 ~ 4096
+	endest_pearl_absorption_limit = 256
+	#Spherical radius for pulling mobs and dropped items, in blocks.
+	# Default: 8
+	# Range: 1 ~ 32
+	endest_pearl_entity_radius = 8
+	#Spherical radius for tearing away eligible blocks. Set to zero to disable block suction.
+	# Default: 8
+	# Range: 0 ~ 12
+	endest_pearl_block_radius = 8
+	#Black hole pull and debris flight speed, in percent.
+	# Default: 160
+	# Range: 25 ~ 300
+	endest_pearl_suction_speed = 160
+
+[machines_storage]
+	#Singularity default time required
+	# Default: 240
+	# Range: > 1
+	singularity_time_required = 240
+	#Maximum channels per player
+	# Default: 16
+	# Range: 4 ~ 64
+	max_channels_pre_player = 16
+	#Maximum public channels
+	# Default: 128
+	# Range: 32 ~ 1024
+	max_public_channels = 128
+	#Automatic channel update interval in ticks (minimum effective interval: 4)
+	# Default: 1
+	# Range: 1 ~ 40
+	channel_fast_update_rate = 1
+	#Legacy setting. Periodic full channel updates have been removed
+	# Default: 40
+	# Range: 20 ~ 1200
+	channel_full_update_rate = 40
+
+[equipment]
+	#Infinity Elytra Flying Speed
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	infinity_elytra_flying_speed = 1.5
+	#Infinity Elytra Flying Range Damage
+	# Default: 100.0
+	# Range: 0.0 ~ 10000.0
+	infinity_elytra_flying_damage_range = 100.0
+	#Infinity Armor Night Vision
+	infinity_helmet_night_vision = true
+	#Whether the Infinity Chestplate also clears vanilla Omen effects
+	infinity_chestplate_clears_omens = false
+	#Infinity Boots Base movement speed for Infinity Boots
+	# Default: 0.1
+	# Range: 0.01 ~ 1.0
+	boot_speed_base = 0.1
+	#Infinity Boots Speed multiplier when flying
+	# Default: 1.1
+	# Range: 0.1 ~ 5.0
+	boot_speed_flying_multiplier = 1.1
+	#Infinity BootsSpeed multiplier when swimming
+	# Default: 1.2
+	# Range: 0.1 ~ 5.0
+	boot_speed_swimming_multiplier = 1.2
+	#Infinity Boots Speed multiplier when sneaking
+	# Default: 0.1
+	# Range: 0.01 ~ 1.0
+	boot_speed_sneaking_multiplier = 0.1
+	#Infinity Boots Speed multiplier when moving backward
+	# Default: 0.25
+	# Range: 0.01 ~ 1.0
+	boot_speed_backward_multiplier = 0.25
+	#Infinity Boots Speed multiplier when strafing
+	# Default: 0.45
+	# Range: 0.01 ~ 1.0
+	boot_speed_strafing_multiplier = 0.45
+	#Infinity Boots Additional speed when sprinting
+	# Default: 0.2
+	# Range: 0.01 ~ 1.0
+	boot_speed_sprinting_multiplier = 0.2
+
+[companions]
+	#Whether the Neutron Wolf Armor grants its guard, bond and totem mechanics
+	wolf_enabled = true
+	#Radius around its owner in which the wolf is unharmed and can absorb a lethal hit
+	# Default: 5.0
+	# Range: 0.0 ~ 64.0
+	wolf_bond_radius = 5.0
+	#Distance at which damage reduction stops decaying
+	# Default: 25.0
+	# Range: 1.0 ~ 128.0
+	wolf_max_range = 25.0
+	#Damage reduction kept at and beyond wolf_max_range
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	wolf_min_reduction = 0.5
+	#Damage reduction cap against armor-bypassing or invulnerability-bypassing damage
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	wolf_hax_reduction = 0.3
+	#Durability the wolf armor must pay to refuse a lethal hit
+	# Default: 500
+	# Range: 0 ~ 100000
+	wolf_totem_durability_cost = 500
+	#Cooldown of the bond that absorbs a lethal hit aimed at the owner
+	# Default: 3
+	# Range: 0 ~ 3600
+	wolf_bond_cooldown_seconds = 3
+	#Extra max health granted to a wolf wearing the armor
+	# Default: 100.0
+	# Range: 0.0 ~ 1024.0
+	wolf_health_bonus = 100.0
+
+[world]
+	#Growth soul farmland rate
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	growth_soul_farmland = 0.8
+
+[emc]
+	#When ProjectE is loaded, raise singularity recipe ingredient counts below 10,000 to 10,000. Requires a recipe reload.
+	enable_projecte_singularity_count_boost = true
+	#Emc of Neutron Pile
+	# Default: 512
+	# Range: > 0
+	neutron_pile_emc = 512
+	#Emc of Blaze Cube
+	# Default: 30568
+	# Range: > 0
+	blaze_cube_emc = 30568
+	#Emc of Totem Of Undying
+	# Default: 1000
+	# Range: > 0
+	vanilla_totem_emc = 1000
