@@ -1,4 +1,4 @@
-name: Thử khởi động server (bộ mod trong server-mods, world thật)
+name: Thử khởi động server (bộ mod trong server-mods)
 on:
   push:
     branches: [claude/minecraft-server-web-launcher-onal90]
@@ -32,7 +32,7 @@ jobs:
       - name: Bộ mod server-mods, config hiện tại, world thử mới
         run: |
           rm -rf mods
-          mkdir mods && cp server-mods/*.jar mods/ && cp server-mods/chi-server/*.jar mods/ 2>/dev/null || true
+          mkdir mods; cp server-mods/*.jar mods/; { cp server-mods/chi-server/*.jar mods/ 2>/dev/null || true; }
           bash fix-mod-server/build.sh libraries mods/modslime-serverfix-1.0.0.jar
           echo "Số mod: $(ls mods | wc -l)"
       - name: Khởi động, chờ Done, chạy thêm rồi tắt
@@ -50,13 +50,13 @@ jobs:
           done
           echo "BOOT_OK=$ok sau ${i}s"
           if [ $ok = 1 ]; then
-            # Nạp đúng các vùng người chơi đang ở trên world thật (nơi server crash)
-            echo "forceload add -6534 -559 -6334 -359" >&3; sleep 60
-            echo "forceload add -10583 -1425 -10383 -1225" >&3; sleep 60
-            echo "time add 6000" >&3; sleep 90
-            echo "execute in minecraft:overworld run summon minecraft:skeleton -6434 80 -459" >&3
-            echo "execute in minecraft:overworld run summon minecraft:arrow -6434 90 -459 {Motion:[0.0,-1.0,0.0]}" >&3; sleep 5
-            echo "execute in minecraft:overworld run data get entity @e[type=minecraft:arrow,limit=1]" >&3; sleep 5
+            # Tạo địa hình ở vài vùng quanh điểm xuất hiện và xa hơn, rồi thả quái để bắt lỗi khi chạy thật
+            for p in "-100 -100 99 99" "1000 1000 1199 1199" "-2200 1500 -2001 1699"; do
+              echo "forceload add $p" >&3; sleep 45
+            done
+            echo "time set night" >&3; sleep 60
+            for e in drowned zombie skeleton creeper spider; do echo "summon minecraft:$e 0 120 0" >&3; done; sleep 60
+            echo "neoforge tps" >&3; sleep 3
             echo "forceload remove all" >&3; sleep 20
             echo "list" >&3; sleep 5
             echo "save-all flush" >&3; sleep 15

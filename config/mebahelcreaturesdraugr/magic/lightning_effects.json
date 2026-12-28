@@ -1,7 +1,0 @@
-{
-  "_info": "Extra effects of the lightning spells (staffs, creatures, traps).",
-  "chargesCreepers": true,
-  "drainsMana": true,
-  "manaDrainedPerDamage": 0.55,
-  "cooksDrops": true
-}

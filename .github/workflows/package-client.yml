@@ -1,6 +1,6 @@
 name: Đóng gói mod cho người chơi
 
-# Gói MỘT file duy nhất (bộ mod Vampires + JOJO: mod của server + mod chỉ dành cho máy chơi) và đăng lên GitHub Release, để người chơi tải một link duy nhất.
+# Gói MỘT file duy nhất (mod của server + mod chỉ dành cho máy chơi) và đăng lên GitHub Release, để người chơi tải một link duy nhất.
 on:
   workflow_dispatch:
     inputs:
@@ -63,4 +63,21 @@ jobs:
             gh release create "$RELEASE_TAG" /tmp/ModSlime-Client-Full.zip \
               --title "ModSlime - Gói mod cho người chơi" --notes "$NOTES"
           fi
+          # Danh sách mod cho trang web (docs/mods.json trên main)
+          python3 .github/scripts/mods-json.py /tmp/mods.json
+          python3 - <<'PY'
+          import base64, json, os, subprocess
+          path = f"repos/{os.environ['GITHUB_REPOSITORY']}/contents/docs/mods.json"
+          new = open("/tmp/mods.json", "rb").read()
+          for _ in range(4):
+              r = subprocess.run(["gh", "api", path + "?ref=main"], capture_output=True, text=True)
+              old = json.loads(r.stdout) if r.returncode == 0 else {}
+              if old and base64.b64decode(old["content"]) == new:
+                  break
+              body = {"message": "Cập nhật danh sách mod trên trang web", "content": base64.b64encode(new).decode(), "branch": "main"}
+              if old:
+                  body["sha"] = old["sha"]
+              if subprocess.run(["gh", "api", "-X", "PUT", path, "--input", "-"], input=json.dumps(body), text=True, stdout=subprocess.DEVNULL).returncode == 0:
+                  break
+          PY
           echo "Link tải: https://github.com/${GITHUB_REPOSITORY}/releases/download/${RELEASE_TAG}/ModSlime-Client-Full.zip" >> "$GITHUB_STEP_SUMMARY"

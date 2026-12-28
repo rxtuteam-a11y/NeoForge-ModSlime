@@ -65,6 +65,7 @@ playit_proc = None
 setup_proc = None
 
 console_lines = []
+console_seq = 0  # tổng số dòng đã ghi (tăng mãi) để trang web chỉ thêm dòng mới
 gdrive_status = "Chưa cấu hình Google Drive" if not RCLONE_REMOTE else "Chưa sao lưu trong phiên này"
 gdrive_last_time = "-"
 gdrive_in_progress = False
@@ -308,8 +309,11 @@ def append_log(buf, line, max_lines=1500):
     clean = line.rstrip("\r\n")
     if CLOUD_MODE and clean.startswith(_PANEL_PREFIXES):
         print(clean, flush=True)  # hiện trong panel.log / log GitHub Actions để dễ kiểm tra lỗi
+    global console_seq
     with lock:
         buf.append(clean)
+        if buf is console_lines:
+            console_seq += 1
         if len(buf) > max_lines:
             del buf[: len(buf) - max_lines]
 
@@ -441,6 +445,123 @@ def get_java_ram_mb():
     return mb
 
 
+_cpu_prev = None
+_host_cache = {"ts": 0.0, "data": {}}
+
+
+def get_host_metrics():
+    """CPU / RAM / ổ đĩa thật của máy đang chạy server (cache 2 giây)."""
+    global _cpu_prev
+    now = time.time()
+    if now - _host_cache["ts"] < 2:
+        return _host_cache["data"]
+    data = dict(_host_cache["data"])
+    try:
+        with open("/proc/stat", "r", encoding="utf-8") as f:
+            v = [int(x) for x in f.readline().split()[1:9]]
+        idle, total = v[3] + v[4], sum(v)
+        if _cpu_prev and total > _cpu_prev[1]:
+            data["cpu_percent"] = round(100.0 * (1 - (idle - _cpu_prev[0]) / (total - _cpu_prev[1])), 1)
+        _cpu_prev = (idle, total)
+        data["cpu_count"] = os.cpu_count()
+        with open("/proc/meminfo", "r", encoding="utf-8") as f:
+            mem = {l.split(":")[0]: int(l.split()[1]) for l in f if ":" in l}
+        data["mem_total_mb"] = mem["MemTotal"] // 1024
+        data["mem_used_mb"] = (mem["MemTotal"] - mem["MemAvailable"]) // 1024
+    except Exception:
+        pass
+    try:
+        du = shutil.disk_usage(ROOT_DIR)
+        data["disk_total_gb"] = round(du.total / 1024 ** 3, 1)
+        data["disk_used_gb"] = round((du.total - du.free) / 1024 ** 3, 1)
+    except Exception:
+        pass
+    _host_cache["ts"], _host_cache["data"] = now, data
+    return data
+
+
+_access_cache = {"ts": 0.0, "data": {"ops": [], "banned": [], "whitelist": []}}
+
+
+def get_access_lists():
+    """Tên trong ops.json / banned-players.json / whitelist.json (cache 3 giây)."""
+    now = time.time()
+    if now - _access_cache["ts"] < 3:
+        return _access_cache["data"]
+    out = {}
+    for key, fn in (("ops", "ops.json"), ("banned", "banned-players.json"), ("whitelist", "whitelist.json")):
+        try:
+            with open(os.path.join(ROOT_DIR, fn), "r", encoding="utf-8") as f:
+                out[key] = sorted({str(e.get("name")) for e in json.load(f) if e.get("name")}, key=str.lower)
+        except Exception:
+            out[key] = []
+    _access_cache["ts"], _access_cache["data"] = now, out
+    return out
+
+
+# Mục trong server.properties được phép sửa từ trang web: tên -> (kiểu, giới hạn)
+EDITABLE_PROPS = {
+    "motd": ("text", 80), "max-players": ("int", (1, 100)),
+    "difficulty": ("enum", ("peaceful", "easy", "normal", "hard")),
+    "gamemode": ("enum", ("survival", "creative", "adventure")),
+    "pvp": ("bool", None), "white-list": ("bool", None), "allow-flight": ("bool", None),
+    "view-distance": ("int", (4, 16)), "simulation-distance": ("int", (4, 12)),
+    "spawn-protection": ("int", (0, 64)),
+}
+
+
+def get_editable_props():
+    out = {}
+    try:
+        with open(os.path.join(ROOT_DIR, "server.properties"), "r", encoding="utf-8", errors="replace") as f:
+            for line in f:
+                k, sep, v = line.rstrip("\r\n").partition("=")
+                if sep and k in EDITABLE_PROPS:
+                    out[k] = v
+    except OSError:
+        pass
+    return out
+
+
+def save_editable_props(changes):
+    clean = {}
+    for k, v in changes.items():
+        if k not in EDITABLE_PROPS:
+            return False, f"Không được sửa mục {k}."
+        kind, lim = EDITABLE_PROPS[k]
+        v = str(v).strip()
+        if kind == "bool":
+            v = v.lower()
+            ok = v in ("true", "false")
+        elif kind == "enum":
+            ok = v in lim
+        elif kind == "int":
+            ok = v.isdigit() and lim[0] <= int(v) <= lim[1]
+        else:
+            v = re.sub(r"[\r\n\\\x00-\x1f]", " ", v)[:lim]
+            ok = True
+        if not ok:
+            return False, f"Giá trị không hợp lệ cho {k}."
+        clean[k] = v
+    if not clean:
+        return False, "Không có gì thay đổi."
+    path = os.path.join(ROOT_DIR, "server.properties")
+    with open(path, "r", encoding="utf-8", errors="replace") as f:
+        lines = f.read().splitlines()
+    left = dict(clean)
+    for i, line in enumerate(lines):
+        k = line.partition("=")[0]
+        if k in left:
+            lines[i] = f"{k}={left.pop(k)}"
+    lines += [f"{k}={v}" for k, v in left.items()]
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    os.replace(tmp, path)
+    _props_cache["ts"] = 0
+    return True, "Đã lưu. Có hiệu lực từ lần khởi động lại server tiếp theo."
+
+
 def get_world_size_mb(force=False) -> float:
     now = time.time()
     if not force and (now - _world_size_cache["ts"]) < 15:
@@ -487,7 +608,7 @@ def ensure_mods_on_linux_bg():
     jar_count = 0
     if os.path.exists(mods_dir):
         jar_count = len([f for f in os.listdir(mods_dir) if f.endswith(".jar")])
-    if jar_count >= 50 and os.path.exists(libs_dir):
+    if jar_count >= 1 and os.path.exists(libs_dir):
         return
     if setup_proc is not None and setup_proc.poll() is None:
         return
@@ -882,7 +1003,7 @@ def start_minecraft_server():
         return False, "Máy chủ Cloud đang tải bộ mod từ Google Drive, vui lòng đợi vài giây!"
     if platform.system() == "Linux":
         mods_dir = os.path.join(ROOT_DIR, "mods")
-        if not os.path.exists(mods_dir) or len([f for f in os.listdir(mods_dir) if f.endswith(".jar")]) < 50:
+        if not os.path.exists(mods_dir) or len([f for f in os.listdir(mods_dir) if f.endswith(".jar")]) < 1:
             ensure_mods_on_linux_bg()
             return False, "Đang tải bộ mod từ Google Drive, hãy xem Console và bấm lại sau 30 giây!"
 
@@ -923,6 +1044,13 @@ def start_minecraft_server():
         if RCLONE_REMOTE:
             backup_to_gdrive("Server Stopped")
         server_stopped_since = time.time()
+        global restart_requested
+        if restart_requested:
+            restart_requested = False
+            append_log(console_lines, "[Panel] World đã lưu — đang bật lại server theo yêu cầu...")
+            ok, msg = start_minecraft_server()
+            append_log(console_lines, f"[Panel] Khởi động lại: {msg}")
+            return
         _maybe_auto_restart()
 
     try:
@@ -968,6 +1096,7 @@ def send_server_command(command_str: str):
 server_stopping = False
 _stop_watchdog_started = False
 crash_detected = False        # log Minecraft có dấu hiệu crash trong phiên chạy hiện tại
+restart_requested = False     # nút KHỞI ĐỘNG LẠI: lưu xong thì bật lại ngay trong phiên
 user_stop_requested = False   # tắt bằng nút TẮT / lệnh stop ở console web / hết giờ phiên
 auto_restart_times = []       # mốc thời gian các lần tự bật lại (chống vòng lặp crash)
 
@@ -1051,6 +1180,22 @@ def stop_minecraft_server():
     start_stop_watchdog()
     ok, msg = send_server_command("stop")
     return ok, "Đã gửi lệnh lưu World & tắt Server an toàn (tự động đồng bộ lên GitHub ngay khi tắt)!"
+
+
+def restart_minecraft_server():
+    global restart_requested
+    if not is_server_running():
+        return start_minecraft_server()
+    if server_stopping:
+        return False, "Server đang tắt, hãy đợi tắt xong."
+    if CLOUD_DEADLINE and time.time() >= CLOUD_DEADLINE - 20 * 60:
+        return False, "Phiên GitHub sắp hết giờ. Hãy TẮT rồi BẬT lại để có phiên mới."
+    restart_requested = True
+    ok, _ = stop_minecraft_server()
+    if not ok:
+        restart_requested = False
+        return False, "Không gửi được lệnh khởi động lại."
+    return True, "Đang lưu world rồi khởi động lại server…"
 
 
 def start_playit():
@@ -1191,6 +1336,7 @@ class PanelHandler(http.server.SimpleHTTPRequestHandler):
                 players_list = sorted(online_players)
                 hist_copy = list(backup_history)
                 logs_tail = console_lines[-400:] if is_auth else []
+                log_seq = console_seq
                 playit_tail = playit_lines[-30:] if is_auth else []
 
             if is_auth and not logs_tail:
@@ -1201,6 +1347,10 @@ class PanelHandler(http.server.SimpleHTTPRequestHandler):
                             logs_tail = [l.rstrip("\r\n") for l in f.readlines()[-120:]]
                     except Exception:
                         pass
+
+            idle_exit_sec = None
+            if CLOUD_MODE and not running and not (backup_in_progress or gdrive_in_progress):
+                idle_exit_sec = max(0, int(IDLE_EXIT_MIN * 60 - (time.time() - server_stopped_since)))
 
             claim_url, tunnel_addr = get_playit_info() if is_auth else (None, None)
             setup_running = setup_proc is not None and setup_proc.poll() is None
@@ -1252,6 +1402,15 @@ class PanelHandler(http.server.SimpleHTTPRequestHandler):
                 "ram_mb": get_java_ram_mb() if is_auth else None,
                 "backup_history": hist_copy if is_auth else [],
                 "logs": logs_tail,
+                "log_seq": log_seq,
+                "stopping": bool(running and server_stopping),
+                "world_saved": world_stop_saved_event.is_set(),
+                "restarting": restart_requested,
+                "crash_restarts": len(auto_restart_times),
+                "idle_exit_sec": idle_exit_sec,
+                "host": get_host_metrics(),
+                "access": get_access_lists(),
+                "properties": get_editable_props(),
                 "playit_logs": playit_tail,
             }
             self._send_json(payload)
@@ -1297,7 +1456,19 @@ class PanelHandler(http.server.SimpleHTTPRequestHandler):
             self._send_json({"ok": ok, "message": msg})
             return
 
+        if parsed.path == "/api/restart":
+            ok, msg = restart_minecraft_server()
+            self._send_json({"ok": ok, "message": msg})
+            return
+
+        if parsed.path == "/api/properties":
+            ok, msg = save_editable_props(payload)
+            self._send_json({"ok": ok, "message": msg, "properties": get_editable_props()}, status=200 if ok else 400)
+            return
+
         if parsed.path == "/api/stop":
+            global restart_requested
+            restart_requested = False
             ok, msg = stop_minecraft_server()
             self._send_json({"ok": ok, "message": msg})
             return
@@ -1308,6 +1479,7 @@ class PanelHandler(http.server.SimpleHTTPRequestHandler):
                 self._send_json({"ok": False, "message": "Lệnh trống!"}, status=400)
             else:
                 if cmd.lstrip("/").strip().lower() in ("stop", "end"):
+                    restart_requested = False
                     ok, msg = stop_minecraft_server()
                 else:
                     ok, msg = send_server_command(cmd)
