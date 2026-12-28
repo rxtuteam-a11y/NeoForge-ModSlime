@@ -36,6 +36,7 @@ CurseForge chặn tải tự động, nên bạn tải file về rồi upload l�
 3. Bấm **Add file → Upload files**, kéo file `.jar` vào, bấm **Commit changes**.
    - Mod chỉ để làm đẹp hoặc tăng FPS ở máy người chơi (shader, minimap, Sodium...): upload vào `server-mods/chi-may-choi`.
    - Mod chỉ tối ưu server: upload vào `server-mods/chi-server`.
+   - Gói súng TaCZ (file `.zip`, không phải `.jar`): upload vào `server-mods/goi-sung`. Gói làm cho 1.20.1 cần chuyển đổi trước.
 4. GitHub tự chạy thử server và làm lại gói cho người chơi. Xem kết quả ở tab **Actions → Quản lý mod**.
    Nếu kết quả báo ❌, hãy xoá file vừa upload (bước dưới), vì lần bật tới server sẽ gặp đúng lỗi đó.
 
