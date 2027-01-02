@@ -275,7 +275,7 @@ dialog .row{justify-content:flex-end;margin-top:20px}
       <button data-v="console"><svg class="ic"><use href="#i-term"/></svg>Console</button>
       <button data-v="players"><svg class="ic"><use href="#i-users"/></svg>Người chơi<span class="n hide" id="nPlayers"></span></button>
       <button data-v="mods"><svg class="ic"><use href="#i-mod"/></svg>Mod</button>
-      <button data-v="backup"><svg class="ic"><use href="#i-save"/></svg>Sao lưu</button>
+      <button data-v="backup"><svg class="ic"><use href="#i-save"/></svg>World</button>
       <button data-v="settings"><svg class="ic"><use href="#i-gear"/></svg>Cài đặt</button>
     </nav>
     <button class="who" id="who"><i></i><span><b id="whoT">Chỉ xem</b><span id="whoD">Bấm để nhập token</span></span></button>
@@ -395,11 +395,25 @@ dialog .row{justify-content:flex-end;margin-top:20px}
       </div>
     </section>
 
-    <!-- SAO LƯU -->
+    <!-- WORLD: sao lưu, điểm spawn, tạo mới -->
     <section class="view" id="v-backup">
-      <div class="vh"><h2>Sao lưu</h2><p>World tự lưu lên GitHub mỗi 10 phút và khi tắt server. GitHub giữ lại 5 phiên gần nhất.</p></div>
+      <div class="vh"><h2>World</h2><p>World tự lưu lên GitHub mỗi 10 phút và khi tắt server. GitHub giữ lại 5 phiên gần nhất.</p></div>
       <div class="two">
-        <div class="box"><h3>Các lần lưu trong phiên này</h3><ul class="list hist" id="hist"></ul></div>
+        <div class="stack">
+          <form class="box" id="wNew"><h3>Tạo world mới</h3>
+            <p class="note">Xoá công trình, đồ đạc và cấp độ của mọi người để chơi lại từ đầu. Mod, OP và danh sách cấm giữ nguyên. World cũ được cất lại một bản.</p>
+            <label class="f">Điểm spawn<select id="wKind"><option value="lang">Gần một ngôi làng</option><option value="dong_bang">Đồng bằng</option><option value="rung">Rừng</option><option value="hoa_anh_dao">Rừng hoa anh đào</option><option value="ngau_nhien">Ngẫu nhiên, không chọn chỗ</option></select></label>
+            <label class="f">Seed<small>Để trống thì mỗi lần ra một world khác nhau.</small><input id="wSeed" maxlength="40" spellcheck="false" autocomplete="off"></label>
+            <div class="row" style="margin-top:16px"><button class="btn bad" id="btnNewWorld">Tạo world mới</button><button type="button" class="btn hide" id="btnOldWorld">Lấy lại world trước</button></div>
+            <span class="note" style="margin-top:10px" id="wNote"></span>
+            <div id="wJob"></div>
+          </form>
+          <form class="box" id="wSpawn"><h3>Dời điểm spawn</h3>
+            <p class="note">Không xoá gì cả. Đứng ở chỗ bạn thích trong game, chọn tên mình rồi bấm nút. Người mới vào và người chưa có giường sẽ xuất hiện ở đó.</p>
+            <div class="row" style="margin-top:12px"><select id="wWho" aria-label="Người chơi" style="flex:1 1 180px"></select><button class="btn pri" id="btnSpawn">Đặt spawn tại đây</button></div>
+          </form>
+          <div class="box"><h3>Các lần lưu trong phiên này</h3><ul class="list hist" id="hist"></ul></div>
+        </div>
         <div class="stack">
           <div class="box"><h3>GitHub</h3><p class="note" id="gitNote"></p><button class="btn pri" id="btnGit" style="margin-top:12px;width:100%">Lưu ngay lên GitHub</button></div>
           <div class="box"><h3>Google Drive</h3><p class="note" id="drvNote"></p><button class="btn" id="btnDrive" style="margin-top:12px;width:100%">Lưu ngay lên Drive</button></div>
@@ -455,7 +469,7 @@ const LS = {
   get(k, d = "") { try { return localStorage.getItem("ms_" + k) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem("ms_" + k, v); } catch {} },
 };
-const WORKFLOW = "cloud-server.yml", MODFLOW = "quan-ly-mod.yml";
+const WORKFLOW = "cloud-server.yml", MODFLOW = "quan-ly-mod.yml", WORLDFLOW = "reset-world.yml";
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 const setText = (el, t) => { if (el.textContent !== t) el.textContent = t; };
@@ -663,7 +677,7 @@ function render() {
   setText($("iWorld"), p ? (p.world_size_mb > 1024 ? (p.world_size_mb / 1024).toFixed(2) + " GB" : Math.round(p.world_size_mb) + " MB") : "hiện khi server chạy");
   setText($("iSync"), p ? (p.last_sync_time !== "-" ? p.last_sync_time : "chưa lưu trong phiên") : "hiện khi server chạy");
 
-  renderLog(p); renderPlayers(p); renderBackup(p); renderBanners(p, key); renderAccess(p);
+  renderLog(p); renderPlayers(p); renderBackup(p); renderWorld(p); renderBanners(p, key); renderAccess(p);
 }
 function replay(el, c) { el.classList.remove(c); void el.offsetWidth; el.classList.add(c); }
 function gauge(k, v, sub) {
@@ -808,6 +822,7 @@ $("modList").onclick = async (e) => { const b = e.target.closest("button[data-f]
 async function modRun(act, mod, text) {
   if (!hasToken()) { toast("Cần token để đổi mod.", "bad"); go("settings"); return; }
   if (!["off", "error"].includes(lastKey)) { toast("Hãy tắt server và đợi phiên đóng hẳn rồi mới đổi mod.", "bad"); return; }
+  if (wBusy()) { toast("Đang đổi world, đợi xong đã.", "bad"); return; }
   if (modJob && !modJob.end) { toast("Đang có một lần đổi mod chạy, đợi xong đã."); return; }
   try { const t = Date.now(); await gh(`/actions/workflows/${MODFLOW}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main", inputs: { hanh_dong: act, mod } }) }); modJob = { t, text }; $("modUrl").value = ""; toast(`Đã gửi yêu cầu ${text}.`, "ok"); drawJob(); setTimeout(pollMod, 6000); }
   catch (e) { toast(friendly(e), "bad"); }
@@ -834,12 +849,57 @@ function renderBackup(p) {
 async function backup(path, tag) { busy = tag; render(); try { const d = await api(path, {}); toast(d.message || "Xong.", d.ok ? "ok" : "bad"); } catch (e) { toast(friendly(e), "bad"); } finally { busy = ""; tick(); } }
 $("btnGit").onclick = () => backup("/api/backup", "git"); $("btnDrive").onclick = () => backup("/api/backup-gdrive", "drive");
 
+/* ===== World: tạo mới, lấy lại, dời spawn ===== */
+let wJob = null, wInfo = null; // wJob được nhớ trong máy để tải lại trang vẫn theo dõi tiếp
+try { const j = JSON.parse(LS.get("world_job", "null")); if (j && Date.now() - j.t < 3600e3) wJob = j; } catch {}
+const wBusy = () => !!wJob && !wJob.end;
+async function loadWorldInfo() { try { const r = await raw("world-truoc", "info.json"); wInfo = r.ok ? await r.json() : null; } catch {} drawWorld(); }
+function drawWorld() {
+  const off = ["off", "error"].includes(lastKey), d = wInfo && new Date(wInfo.luc * 1000).toLocaleString("vi-VN", { dateStyle: "short", timeStyle: "short" });
+  $("btnNewWorld").disabled = $("btnOldWorld").disabled = !off || wBusy(); show($("btnOldWorld"), !!wInfo);
+  setText($("wNote"), !off ? "Tắt server trước rồi mới tạo world mới được." : !wInfo ? "" : wInfo.hanh_dong === "moi" ? `World hiện tại tạo lúc ${d}, seed ${wInfo.seed}${wInfo.spawn ? ", spawn ở " + wInfo.spawn : ""}.` : `Đã đổi lại world trước lúc ${d}.`);
+  const j = wJob, old = j && j.act === "khoi_phuc";
+  setHTML($("wJob"), j ? `<div class="job"><span>${j.end === "ok" ? (old ? "Đã lấy lại world trước." : "World mới đã sẵn sàng. Bấm Bật server để vào chơi.") : j.end ? "Chưa làm được, world giữ nguyên như cũ." : old ? "Đang lấy lại world trước, khoảng 1 phút." : "Đang tạo world và tìm chỗ spawn, khoảng 5 phút. Đóng trang cũng không sao."}</span>${j.url ? `<a href="${esc(j.url)}" target="_blank" rel="noopener">Xem chi tiết</a>` : ""}</div>` : "");
+  $("btnNewWorld").classList.toggle("busy", wBusy() && !old); $("btnOldWorld").classList.toggle("busy", wBusy() && old);
+}
+function renderWorld(p) {
+  const on = p && lastKey === "on" ? p.online_players || [] : [], can = canCtl() && on.length > 0;
+  setHTML($("wWho"), on.length ? on.map((n) => `<option>${esc(n)}</option>`).join("") : `<option value="">${lastKey === "on" ? "Chưa có ai trong game" : "Cần bật server"}</option>`);
+  $("wWho").disabled = $("btnSpawn").disabled = !can; drawWorld();
+}
+async function worldRun(act) {
+  if (!hasToken()) return needToken();
+  if (!["off", "error"].includes(lastKey)) { toast("Hãy tắt server và đợi phiên đóng hẳn đã.", "bad"); return; }
+  if (wBusy()) return;
+  const seed = $("wSeed").value.trim();
+  if (act === "moi" && !/^[-A-Za-z0-9 _]*$/.test(seed)) { toast("Seed chỉ gồm chữ không dấu, số, dấu cách, - và _.", "bad"); return; }
+  if (!await ask(...(act === "moi" ? ["Tạo world mới?", "Công trình, đồ đạc và cấp độ của tất cả người chơi sẽ về 0." + (wInfo ? " World hiện tại được cất lại, thay cho bản đang cất trước đó." : " World hiện tại được cất lại để có thể lấy về."), "Tạo world mới", true] : ["Lấy lại world trước?", "World hiện tại và world đã cất sẽ đổi chỗ cho nhau. Bấm lại lần nữa là đổi ngược lại.", "Lấy lại"]))) return;
+  try {
+    const t = Date.now(); await gh(`/actions/workflows/${WORLDFLOW}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main", inputs: { hanh_dong: act, kieu: $("wKind").value, seed: act === "moi" ? seed : "" } }) });
+    wJob = { t, act }; LS.set("world_job", JSON.stringify(wJob)); drawWorld(); setTimeout(pollWorld, 6000);
+  } catch (e) { toast(friendly(e), "bad"); }
+}
+async function pollWorld() {
+  if (!wBusy()) return;
+  try {
+    const r = ((await gh(`/actions/workflows/${WORLDFLOW}/runs?per_page=3&event=workflow_dispatch`)).workflow_runs || []).find((x) => new Date(x.created_at) > wJob.t - 15000);
+    if (r) { wJob.url = r.html_url; if (r.status === "completed") { wJob.end = r.conclusion === "success" ? "ok" : "bad"; toast(wJob.end === "ok" ? "World đã đổi xong." : "Chưa đổi được world. World giữ nguyên.", wJob.end); loadWorldInfo(); } LS.set("world_job", JSON.stringify(wJob)); }
+  } catch {}
+  drawWorld(); if (wBusy()) setTimeout(pollWorld, 10000);
+}
+$("wNew").onsubmit = (e) => { e.preventDefault(); worldRun("moi"); }; $("btnOldWorld").onclick = () => worldRun("khoi_phuc");
+$("wSpawn").onsubmit = async (e) => {
+  e.preventDefault(); const n = $("wWho").value; if (!/^[A-Za-z0-9_.]{1,32}$/.test(n)) return;
+  if (await ask("Dời điểm spawn?", `Điểm spawn mới là chỗ ${n} đang đứng. ${n} cần đang ở thế giới thường, không phải Nether hay End.`, "Dời spawn") && await command(`execute at ${n} run setworldspawn ~ ~ ~`)) toast("Đã gửi lệnh. Xem kết quả trong Console.", "ok");
+};
+
 /* ===== Bật, tắt, khởi động lại ===== */
 function needToken() { toast("Cần token hoặc link chia sẻ của chủ server.", "bad"); go("settings"); }
 async function start() {
   if (panelOk && panel) { if (!panel.can_control) return needToken(); const d = await api("/api/start", {}); toast(d.message, d.ok ? "ok" : "bad"); return; }
   if (!cloudMode()) { toast("Không thấy Web Panel. Mở app.py trên máy chạy server trước.", "bad"); return; }
   if (!hasToken()) return needToken();
+  if (wBusy()) { toast("Đang đổi world, đợi xong rồi bật.", "bad"); return; }
   const act = ((await gh(`/actions/workflows/${WORKFLOW}/runs?per_page=5`)).workflow_runs || []).find((r) => r.status !== "completed");
   cloudAt = 0;
   if (act) { toast("Đang có một phiên chạy hoặc đang đóng. Đợi khoảng một phút rồi thử lại."); return; }
@@ -1034,7 +1094,7 @@ async function tick() {
 }
 async function loop() { try { await tick(); } catch (e) { console.error(e); } setTimeout(loop, document.hidden ? 15000 : panelBase ? 2500 : 3500); }
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { cloudAt = 0; tick(); scene.wake(); } });
-go("home", true); renderMods(); loadMods(); loadSrv(); loop();
+go("home", true); renderMods(); loadMods(); loadSrv(); loadWorldInfo(); pollWorld(); loop();
 if (imported) setTimeout(() => toast("Thiết bị này đã có quyền bật và tắt server.", "ok"), 500);
 })();
 </script>
