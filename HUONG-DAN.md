@@ -28,6 +28,14 @@ Cho người khác bật server: **Cài đặt**, **Tạo link**. Nên dùng tok
 
 Server mới chưa có ai là OP. Vào mục **Người chơi** trên trang web, gõ tên rồi bấm **Cho OP**, hoặc gõ `op Tên` trong Console.
 
+## World: làm mới, lấy lại, dời spawn
+
+Mục **World** trên trang web:
+
+- **Tạo world mới** (server phải tắt): chọn kiểu điểm spawn, có thể nhập seed. Mất khoảng 5 phút. Mod, OP và danh sách cấm giữ nguyên.
+- **Lấy lại world trước**: world vừa bị thay luôn được cất ở nhánh `world-truoc` (chỉ 1 bản gần nhất). Bấm lần nữa là đổi ngược lại.
+- **Dời điểm spawn** (server đang chạy): đặt spawn tại chỗ một người chơi đang đứng, không mất gì.
+
 ## Kết nối (đã cài sẵn, chỉ làm lại khi đổi tài khoản)
 
 - **Playit.gg**: secret `PLAYIT_SECRET` (SECRET_KEY của agent), biến `MC_ADDRESS` (địa chỉ tunnel Minecraft Java, trỏ về `127.0.0.1:25565`).

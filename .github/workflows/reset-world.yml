@@ -1,0 +1,127 @@
+name: World (tạo mới / lấy lại)
+
+# Nút trên trang web, mục World. Dùng chung khoá với server nên không bao giờ chạy cùng lúc với server.
+# World vừa bị thay luôn được giữ ở nhánh world-truoc để lấy lại được.
+on:
+  workflow_dispatch:
+    inputs:
+      hanh_dong:
+        description: "moi = tạo world mới, khoi_phuc = đổi lại world trước đó"
+        required: true
+        default: moi
+        type: choice
+        options: [moi, khoi_phuc]
+      kieu:
+        description: "Điểm spawn"
+        required: true
+        default: lang
+        type: choice
+        options: [lang, dong_bang, rung, hoa_anh_dao, ngau_nhien]
+      seed:
+        description: "Seed (để trống = ngẫu nhiên)"
+        required: false
+        default: ""
+  push: # chạy thử trên nhánh làm việc, không đổi world thật
+    branches: [claude/minecraft-server-web-launcher-onal90]
+    paths: [".github/workflows/reset-world.yml", ".github/scripts/new-world.sh", ".github/scripts/world-store.py"]
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: ${{ github.event_name == 'push' && format('thu-world-{0}', github.ref) || 'modslime-server' }}
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Ho_Chi_Minh
+  GDRIVE_MODS_ID: 1eKZVfJSo0c49VhZMonpZE5kURegY0V16
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  DRY_RUN: ${{ (github.event_name == 'push' || github.ref_name != 'main') && '1' || '' }}
+
+jobs:
+  world:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        kieu: ${{ fromJSON(github.event_name == 'push' && '["lang","dong_bang","hoa_anh_dao"]' || format('["{0}"]', inputs.kieu)) }}
+    steps:
+      - name: Server phải tắt từ trước khi bấm
+        if: github.event_name != 'push'
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request
+          def get(p):
+              r = urllib.request.Request(f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/actions/{p}",
+                  headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"], "Accept": "application/vnd.github+json"})
+              return json.load(urllib.request.urlopen(r, timeout=30))
+          me = get("runs/" + os.environ["GITHUB_RUN_ID"])
+          # Phiên server kết thúc SAU lúc bấm nghĩa là nút được bấm khi server còn chạy -> không xoá tiến trình vừa chơi
+          late = [r["run_number"] for r in get("workflows/cloud-server.yml/runs?per_page=5")["workflow_runs"]
+                  if r["id"] < me["id"] and (r["status"] != "completed" or r["updated_at"] > me["created_at"])]
+          if late:
+              sys.exit(f"::error::Server (phiên #{late[0]}) còn chạy lúc bấm. World giữ nguyên. Tắt server rồi bấm lại.")
+          PY
+
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/world/
+
+      - name: Lấy lại world trước
+        if: inputs.hanh_dong == 'khoi_phuc' || github.event_name == 'push'
+        run: python3 .github/scripts/world-store.py khoi_phuc
+
+      - uses: actions/setup-java@v4
+        if: inputs.hanh_dong != 'khoi_phuc'
+        with: { distribution: temurin, java-version: "21" }
+
+      - name: Libraries từ cache
+        if: inputs.hanh_dong != 'khoi_phuc'
+        id: modcache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            mods
+            libraries
+          key: modslime-mods-${{ env.GDRIVE_MODS_ID }}-v1
+
+      - name: Libraries từ Drive (khi thiếu cache)
+        if: inputs.hanh_dong != 'khoi_phuc' && steps.modcache.outputs.cache-hit != 'true'
+        run: |
+          python3 -m pip install -q gdown
+          gdown "$GDRIVE_MODS_ID" -O /tmp/m.zip
+          unzip -q -o /tmp/m.zip "NeoForge-ModSlime/libraries/*" -d /tmp/x
+          cp -rn /tmp/x/NeoForge-ModSlime/libraries ./
+
+      - name: Tạo world mới và chọn điểm spawn
+        if: inputs.hanh_dong != 'khoi_phuc'
+        env:
+          KIEU: ${{ matrix.kieu }}
+          SEED: ${{ inputs.seed }}
+        run: |
+          rm -rf mods && mkdir mods
+          cp server-mods/*.jar mods/
+          cp server-mods/chi-server/*.jar mods/ 2>/dev/null || true
+          mkdir -p tacz; cp server-mods/goi-sung/*.zip tacz/ 2>/dev/null || true
+          bash fix-mod-server/build.sh libraries mods/modslime-serverfix-1.0.0.jar
+          bash .github/scripts/new-world.sh
+
+      - name: Đưa world mới lên GitHub (giữ world cũ ở nhánh world-truoc)
+        if: inputs.hanh_dong != 'khoi_phuc'
+        run: python3 .github/scripts/world-store.py moi
+
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: log-world-${{ matrix.kieu }}
+          path: |
+            server.out
+            crash-reports/
+          if-no-files-found: ignore
+          retention-days: 7
